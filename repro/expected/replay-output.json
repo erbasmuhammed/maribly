@@ -1,0 +1,2149 @@
+{
+  "findings": {
+    "label_counts_including_low_confidence": {
+      "ALREADY_MODELLED": 5,
+      "COVERED_BY_EQUIVALENT": 2,
+      "NEW_FOR_COMPONENT": 6,
+      "NEW_TO_MODEL": 10
+    },
+    "label_counts_qualified": {
+      "ALREADY_MODELLED": 5,
+      "COVERED_BY_EQUIVALENT": 2,
+      "NEW_FOR_COMPONENT": 6,
+      "NEW_TO_MODEL": 10
+    },
+    "qualified": [
+      {
+        "component_id": "2.6",
+        "confidence": 0.8,
+        "context_only": false,
+        "covered_by": "T0866",
+        "evidence_type": "vulnerability",
+        "framework": "ATT&CK Enterprise",
+        "item": "01-cisa-icsa-26-265-01-lwip-mqtt",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "COVERED_BY_EQUIVALENT",
+        "technique": "T1190"
+      },
+      {
+        "component_id": "2.6",
+        "confidence": 0.8,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "EMB3D",
+        "item": "01-cisa-icsa-26-265-01-lwip-mqtt",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "TID-327"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": "T0886",
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK Enterprise",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "COVERED_BY_EQUIVALENT",
+        "technique": "T1021.005"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK Enterprise",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "T1110.003"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "ALREADY_MODELLED",
+        "technique": "T0816"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "T0829"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "T0836"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "T0878"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "T0883"
+      },
+      {
+        "component_id": "1.3.1",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "02-cisa-aa25-343a-hacktivists",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "ALREADY_MODELLED",
+        "technique": "T0892"
+      },
+      {
+        "component_id": "1.4.4",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "ATT&CK ICS",
+        "item": "03-cisa-icsa-26-288-02-eseecloud",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "T0846"
+      },
+      {
+        "component_id": "1.4.4",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "ATT&CK ICS",
+        "item": "03-cisa-icsa-26-288-02-eseecloud",
+        "legacy_id": "T0891",
+        "low_confidence": false,
+        "novelty": "ALREADY_MODELLED",
+        "technique": "T1694.002"
+      },
+      {
+        "component_id": "1.4.4",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "EMB3D",
+        "item": "03-cisa-icsa-26-288-02-eseecloud",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "TID-328"
+      },
+      {
+        "component_id": "2.2",
+        "confidence": 0.9,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "ATLAS",
+        "item": "05-nvd-cve-2026-55093",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "AML.T0011.000"
+      },
+      {
+        "component_id": "2.2",
+        "confidence": 0.9,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "EMB3D",
+        "item": "05-nvd-cve-2026-55093",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "TID-327"
+      },
+      {
+        "component_id": "2.7",
+        "confidence": 1,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "ATLAS",
+        "item": "06-nvd-cve-2026-55832",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "ALREADY_MODELLED",
+        "technique": "AML.T0010.003"
+      },
+      {
+        "component_id": "2.7",
+        "confidence": 0.85,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "vulnerability",
+        "framework": "ATT&CK Enterprise",
+        "item": "07-nvd-cve-2026-20728",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "T1068"
+      },
+      {
+        "component_id": "1.3.4",
+        "confidence": 1,
+        "context_only": false,
+        "covered_by": null,
+        "evidence_type": "observed_activity",
+        "framework": "ATT&CK ICS",
+        "item": "10-arxiv-2609-37676-gps-spoofing-ships",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "T0832"
+      },
+      {
+        "component_id": "1.3.2",
+        "confidence": 0.95,
+        "context_only": true,
+        "covered_by": null,
+        "evidence_type": "hypothetical_threat",
+        "framework": "ATT&CK ICS",
+        "item": "11-arxiv-2610-25411-wireless-evidence",
+        "legacy_id": "T0856",
+        "low_confidence": false,
+        "novelty": "NEW_FOR_COMPONENT",
+        "technique": "T1692.002"
+      },
+      {
+        "component_id": "1.3.4",
+        "confidence": 0.95,
+        "context_only": true,
+        "covered_by": null,
+        "evidence_type": "hypothetical_threat",
+        "framework": "ATT&CK ICS",
+        "item": "11-arxiv-2610-25411-wireless-evidence",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "ALREADY_MODELLED",
+        "technique": "T0814"
+      },
+      {
+        "component_id": "1.3.4",
+        "confidence": 0.95,
+        "context_only": true,
+        "covered_by": null,
+        "evidence_type": "hypothetical_threat",
+        "framework": "ATT&CK ICS",
+        "item": "11-arxiv-2610-25411-wireless-evidence",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "T0832"
+      },
+      {
+        "component_id": "2.2",
+        "confidence": 0.9,
+        "context_only": true,
+        "covered_by": null,
+        "evidence_type": "hypothetical_threat",
+        "framework": "ATLAS",
+        "item": "12-arxiv-2610-07510-agent-backdoor",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "AML.T0018.000"
+      },
+      {
+        "component_id": "2.7",
+        "confidence": 0.9,
+        "context_only": true,
+        "covered_by": null,
+        "evidence_type": "hypothetical_threat",
+        "framework": "ATLAS",
+        "item": "12-arxiv-2610-07510-agent-backdoor",
+        "legacy_id": null,
+        "low_confidence": false,
+        "novelty": "NEW_TO_MODEL",
+        "technique": "AML.T0018.000"
+      }
+    ]
+  },
+  "gaps": {
+    "distinct": [
+      {
+        "gap": "1.3.1|ATT&CK Enterprise|T1110.003",
+        "items": [
+          "02-cisa-aa25-343a-hacktivists"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "1.3.1|ATT&CK ICS|T0829",
+        "items": [
+          "02-cisa-aa25-343a-hacktivists"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "1.3.1|ATT&CK ICS|T0836",
+        "items": [
+          "02-cisa-aa25-343a-hacktivists"
+        ],
+        "novelty": "NEW_FOR_COMPONENT"
+      },
+      {
+        "gap": "1.3.1|ATT&CK ICS|T0878",
+        "items": [
+          "02-cisa-aa25-343a-hacktivists"
+        ],
+        "novelty": "NEW_FOR_COMPONENT"
+      },
+      {
+        "gap": "1.3.1|ATT&CK ICS|T0883",
+        "items": [
+          "02-cisa-aa25-343a-hacktivists"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "1.3.4|ATT&CK ICS|T0832",
+        "items": [
+          "10-arxiv-2609-37676-gps-spoofing-ships"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "1.4.4|ATT&CK ICS|T0846",
+        "items": [
+          "03-cisa-icsa-26-288-02-eseecloud"
+        ],
+        "novelty": "NEW_FOR_COMPONENT"
+      },
+      {
+        "gap": "1.4.4|EMB3D|TID-328",
+        "items": [
+          "03-cisa-icsa-26-288-02-eseecloud"
+        ],
+        "novelty": "NEW_FOR_COMPONENT"
+      },
+      {
+        "gap": "2.2|ATLAS|AML.T0011.000",
+        "items": [
+          "05-nvd-cve-2026-55093"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "2.2|EMB3D|TID-327",
+        "items": [
+          "05-nvd-cve-2026-55093"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "2.6|EMB3D|TID-327",
+        "items": [
+          "01-cisa-icsa-26-265-01-lwip-mqtt"
+        ],
+        "novelty": "NEW_TO_MODEL"
+      },
+      {
+        "gap": "2.7|ATT&CK Enterprise|T1068",
+        "items": [
+          "07-nvd-cve-2026-20728"
+        ],
+        "novelty": "NEW_FOR_COMPONENT"
+      }
+    ],
+    "suggested": [],
+    "summary": {
+      "accepted": 0,
+      "findings": 12,
+      "newForComponent": 5,
+      "newToModel": 7,
+      "total": 12
+    }
+  },
+  "inputs": {
+    "baseline_ids_not_in_kb": [],
+    "baseline_records": 1453,
+    "baseline_rows": 1319,
+    "components": 34,
+    "edges": 41,
+    "equivalences": {
+      "curated": 1,
+      "same_name": 37
+    },
+    "items": 12,
+    "kb": [
+      {
+        "framework": "ATLAS",
+        "names_included": true,
+        "techniques": 208,
+        "version": "2026.09"
+      },
+      {
+        "framework": "ATT&CK Enterprise",
+        "names_included": true,
+        "techniques": 867,
+        "version": "20.0"
+      },
+      {
+        "framework": "ATT&CK ICS",
+        "names_included": true,
+        "techniques": 115,
+        "version": "20.0"
+      },
+      {
+        "framework": "EMB3D",
+        "names_included": false,
+        "techniques": 81,
+        "version": "2.0.1"
+      }
+    ]
+  },
+  "items": [
+    {
+      "cves": [
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-87121",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [
+        {
+          "component_id": "2.6",
+          "component_known": true,
+          "confidence": 0.8,
+          "evidence_type": "vulnerability",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 1,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "01-cisa-icsa-26-265-01-lwip-mqtt",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 1,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 1,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "2.6",
+          "path": [
+            "2.6",
+            "2.1",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "2.6"
+      ],
+      "title": "lwIP TCP/IP Stack MQTT Client Application",
+      "ttps": [
+        {
+          "component_ids": [
+            "2.6"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1190",
+          "id_valid": true,
+          "official_name": "Exploit Public-Facing Application",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "2.6"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "EMB3D",
+          "id": "TID-327",
+          "id_valid": true,
+          "official_name": "",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [],
+      "direct_components": [
+        {
+          "component_id": "1.1.3",
+          "component_known": true,
+          "confidence": 0.8,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        },
+        {
+          "component_id": "1.2.1",
+          "component_known": true,
+          "confidence": 0.9,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        },
+        {
+          "component_id": "1.3.1",
+          "component_known": true,
+          "confidence": 0.85,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 1,
+        "threat_actors": 4,
+        "unverified_quotes": 0
+      },
+      "id": "02-cisa-aa25-343a-hacktivists",
+      "propagation": [
+        {
+          "component_id": "1.1.1",
+          "depth": 1,
+          "from": "1.1.3",
+          "path": [
+            "1.1.3",
+            "1.1.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 1,
+          "from": "1.2.1",
+          "path": [
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 1,
+          "from": "1.2.1",
+          "path": [
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "1.3.1",
+          "path": [
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 3,
+          "from": "1.1.3",
+          "path": [
+            "1.1.3",
+            "1.1.1",
+            "2.5",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "2.5",
+          "depth": 2,
+          "from": "1.1.3",
+          "path": [
+            "1.1.3",
+            "1.1.1",
+            "2.5"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 1,
+          "from": "1.3.1",
+          "path": [
+            "1.3.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "1.3.1",
+          "path": [
+            "1.3.1",
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "1.3.1",
+          "path": [
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "1.3.1"
+      ],
+      "title": "Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure",
+      "ttps": [
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1021.005",
+          "id_valid": true,
+          "official_name": "VNC",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1110.003",
+          "id_valid": true,
+          "official_name": "Password Spraying",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0816",
+          "id_valid": true,
+          "official_name": "Device Restart/Shutdown",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0829",
+          "id_valid": true,
+          "official_name": "Loss of View",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0836",
+          "id_valid": true,
+          "official_name": "Modify Parameter",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0878",
+          "id_valid": true,
+          "official_name": "Alarm Suppression",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0883",
+          "id_valid": true,
+          "official_name": "Internet Accessible Device",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.1"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0892",
+          "id_valid": true,
+          "official_name": "Change Credential",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-97858",
+          "status": "NOT_FOUND"
+        },
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-105664",
+          "status": "NOT_FOUND"
+        },
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-107617",
+          "status": "NOT_FOUND"
+        }
+      ],
+      "direct_components": [
+        {
+          "component_id": "1.4.4",
+          "component_known": true,
+          "confidence": 0.85,
+          "evidence_type": "vulnerability",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 2,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "03-cisa-icsa-26-288-02-eseecloud",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 1,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "1.4.4",
+          "path": [
+            "1.4.4",
+            "3.1",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "1.4.4"
+      ],
+      "title": "Guangzhou Juan IoT Technology EseeCloud",
+      "ttps": [
+        {
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0846",
+          "id_valid": true,
+          "official_name": "Remote System Discovery",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T1694.002",
+          "id_valid": true,
+          "official_name": "Hardcoded Credentials",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "EMB3D",
+          "id": "TID-328",
+          "id_valid": true,
+          "official_name": "",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-92817",
+          "status": "VALID"
+        },
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-92817",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "04-cisa-icsa-26-286-01-ignition",
+      "propagation": [],
+      "threat_components": [],
+      "title": "Inductive Automation Ignition Software",
+      "ttps": [
+        {
+          "component_ids": [],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1059",
+          "id_valid": true,
+          "official_name": "Command and Scripting Interpreter",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1068",
+          "id_valid": true,
+          "official_name": "Exploitation for Privilege Escalation",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-55093",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [
+        {
+          "component_id": "2.2",
+          "component_known": true,
+          "confidence": 0.9,
+          "evidence_type": "vulnerability",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 2,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "05-nvd-cve-2026-55093",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 3,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 4,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 4,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 3,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "2.7",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.7"
+          ]
+        },
+        {
+          "component_id": "2.8",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.8"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 2,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 2,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "2.2"
+      ],
+      "title": "CVE-2026-55093 (TensorFlow): Tract is a tiny, no-nonsense, self-contained TensorFlow and ONNX inference toolkit. Prior to 0.21.16…",
+      "ttps": [
+        {
+          "component_ids": [
+            "2.2"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATLAS",
+          "id": "AML.T0011.000",
+          "id_valid": true,
+          "official_name": "Unsafe AI Artifacts",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "2.2"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "EMB3D",
+          "id": "TID-327",
+          "id_valid": true,
+          "official_name": "",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": false,
+          "id": "CVE-2026-55832",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [
+        {
+          "component_id": "2.7",
+          "component_known": true,
+          "confidence": 1,
+          "evidence_type": "vulnerability",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "06-nvd-cve-2026-55832",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "2.2",
+          "depth": 1,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2"
+          ]
+        },
+        {
+          "component_id": "2.8",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.8"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 3,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "2.7"
+      ],
+      "title": "CVE-2026-55832 (TensorFlow): Tract is a tiny, no-nonsense, self-contained TensorFlow and ONNX inference toolkit. Prior to 0.21.17…",
+      "ttps": [
+        {
+          "component_ids": [
+            "2.7"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATLAS",
+          "id": "AML.T0010.003",
+          "id_valid": true,
+          "official_name": "Model",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": true,
+          "id": "CVE-2026-20728",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [
+        {
+          "component_id": "2.7",
+          "component_known": true,
+          "confidence": 0.85,
+          "evidence_type": "vulnerability",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 1,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "07-nvd-cve-2026-20728",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "2.2",
+          "depth": 1,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2"
+          ]
+        },
+        {
+          "component_id": "2.8",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.8"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 3,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "2.7",
+          "path": [
+            "2.7",
+            "2.2",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "2.7"
+      ],
+      "title": "CVE-2026-20728 (TensorFlow): Protection mechanism failure for some Intel Extension for TensorFlow software before version 2.15.0.…",
+      "ttps": [
+        {
+          "component_ids": [
+            "2.7"
+          ],
+          "evidence_type": "vulnerability",
+          "evidence_verified": true,
+          "framework": "ATT&CK Enterprise",
+          "id": "T1068",
+          "id_valid": true,
+          "official_name": "Exploitation for Privilege Escalation",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [
+        {
+          "evidence_verified": false,
+          "id": "CVE-2026-102490",
+          "status": "VALID"
+        }
+      ],
+      "direct_components": [],
+      "entities": {
+        "affected_technologies": 1,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 1
+      },
+      "id": "08-cisa-kev-cve-2026-102490",
+      "propagation": [],
+      "threat_components": [],
+      "title": "KEV: CVE-2026-102490 Zammad GmbH Zammad — Zammad GmbH Zammad Improper Privilege Management Vulnerability",
+      "ttps": []
+    },
+    {
+      "cves": [],
+      "direct_components": [
+        {
+          "component_id": "1.3.4",
+          "component_known": true,
+          "confidence": 0.95,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "09-nga-navarea-a-1484-2021",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 5,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 6,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 6,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 5,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "1.3.1",
+          "depth": 1,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 2,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 3,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 4,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "1.3.4"
+      ],
+      "title": "NAVAREA A 1484/2021: GPS UNRELIABLE IN VICINITY MALTA (35-53N 014-27E).",
+      "ttps": [
+        {
+          "component_ids": [
+            "1.3.4"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0814",
+          "id_valid": true,
+          "official_name": "Denial of Service",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [],
+      "direct_components": [
+        {
+          "component_id": "1.3.2",
+          "component_known": true,
+          "confidence": 0.9,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        },
+        {
+          "component_id": "1.3.4",
+          "component_known": true,
+          "confidence": 1,
+          "evidence_type": "observed_activity",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "10-arxiv-2609-37676-gps-spoofing-ships",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "1.3.1",
+          "depth": 1,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 2,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.3",
+          "depth": 1,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [
+        "1.3.4"
+      ],
+      "title": "She Spoofed Sea Ships by the Sea Shore: Measuring Large-Scale GPS Spoofing in Global Maritime Traffic",
+      "ttps": [
+        {
+          "component_ids": [
+            "1.3.4"
+          ],
+          "evidence_type": "observed_activity",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0832",
+          "id_valid": true,
+          "official_name": "Manipulation of View",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [],
+      "direct_components": [
+        {
+          "component_id": "1.3.2",
+          "component_known": true,
+          "confidence": 0.95,
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true
+        },
+        {
+          "component_id": "1.3.4",
+          "component_known": true,
+          "confidence": 0.95,
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "11-arxiv-2610-25411-wireless-evidence",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 4,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 5,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 5,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 4,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "1.3.1",
+          "depth": 1,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 2,
+          "from": "1.3.4",
+          "path": [
+            "1.3.4",
+            "1.3.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 2,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.3",
+          "depth": 1,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 3,
+          "from": "1.3.2",
+          "path": [
+            "1.3.2",
+            "3.3",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [],
+      "title": "Spectrum of Liability: Forensically Sound Acquisition of Wireless Evidence for the Reconstruction of Maritime Cyber-Physical Incidents",
+      "ttps": [
+        {
+          "component_ids": [
+            "1.3.4"
+          ],
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0814",
+          "id_valid": true,
+          "official_name": "Denial of Service",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.4"
+          ],
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T0832",
+          "id_valid": true,
+          "official_name": "Manipulation of View",
+          "replaced_by": null,
+          "status": "VALID"
+        },
+        {
+          "component_ids": [
+            "1.3.2"
+          ],
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true,
+          "framework": "ATT&CK ICS",
+          "id": "T1692.002",
+          "id_valid": true,
+          "official_name": "Reporting Message",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    },
+    {
+      "cves": [],
+      "direct_components": [
+        {
+          "component_id": "2.2",
+          "component_known": true,
+          "confidence": 0.9,
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true
+        },
+        {
+          "component_id": "2.7",
+          "component_known": true,
+          "confidence": 0.9,
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true
+        }
+      ],
+      "entities": {
+        "affected_technologies": 0,
+        "malware": 0,
+        "threat_actors": 0,
+        "unverified_quotes": 0
+      },
+      "id": "12-arxiv-2610-07510-agent-backdoor",
+      "propagation": [
+        {
+          "component_id": "1.2.1",
+          "depth": 3,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1"
+          ]
+        },
+        {
+          "component_id": "1.2.2",
+          "depth": 4,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.2"
+          ]
+        },
+        {
+          "component_id": "1.2.4",
+          "depth": 4,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.1",
+            "1.2.4"
+          ]
+        },
+        {
+          "component_id": "1.2.5",
+          "depth": 3,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4",
+            "1.2.5"
+          ]
+        },
+        {
+          "component_id": "2.1",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.1"
+          ]
+        },
+        {
+          "component_id": "2.8",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.8"
+          ]
+        },
+        {
+          "component_id": "3.1",
+          "depth": 2,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "component_id": "3.2",
+          "depth": 1,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2"
+          ]
+        },
+        {
+          "component_id": "3.4",
+          "depth": 2,
+          "from": "2.2",
+          "path": [
+            "2.2",
+            "3.2",
+            "3.4"
+          ]
+        }
+      ],
+      "threat_components": [],
+      "title": "Understanding and Enhancing Backdoor Persistency in LLM Agent Post-Training",
+      "ttps": [
+        {
+          "component_ids": [
+            "2.2",
+            "2.7"
+          ],
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true,
+          "framework": "ATLAS",
+          "id": "AML.T0010.003",
+          "id_valid": false,
+          "official_name": "Model",
+          "replaced_by": null,
+          "status": "NAME_MISMATCH"
+        },
+        {
+          "component_ids": [
+            "2.2",
+            "2.7"
+          ],
+          "evidence_type": "hypothetical_threat",
+          "evidence_verified": true,
+          "framework": "ATLAS",
+          "id": "AML.T0018.000",
+          "id_valid": true,
+          "official_name": "Poison AI Model",
+          "replaced_by": null,
+          "status": "VALID"
+        }
+      ]
+    }
+  ],
+  "schema": "maribly-replay-output/1"
+}

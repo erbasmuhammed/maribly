@@ -1,0 +1,21 @@
+{
+  "repo_ref": "phase3/release-candidate",
+  "commit": "f0782bcb303c7435b1e5c4d832762c81305c4c5f",
+  "date_utc": "2026-10-20T13:02:24Z",
+  "machine": {"os": "Linux 6.18.44-fc-v139", "cpus": 2, "bun": "1.4.2", "node": "v22.22.0"},
+  "environment": "env -i, empty HOME, empty Bun cache, fresh shallow clone, no .env",
+  "tests": "Test Files 40 passed (40); Tests 434 passed (434)",
+  "steps": [
+    {"step":"clone","exit":0,"seconds":1.2},
+    {"step":"install","exit":0,"seconds":10.9},
+    {"step":"typecheck","exit":0,"seconds":45.8},
+    {"step":"lint","exit":0,"seconds":12.2},
+    {"step":"test","exit":0,"seconds":59.4},
+    {"step":"replay","exit":0,"seconds":0.2},
+    {"step":"repro-diff-check","exit":0,"seconds":0.0},
+    {"step":"use-case-pages","exit":0,"seconds":0.2},
+    {"step":"build","exit":0,"seconds":23.2},
+    {"step":"migrations","exit":0,"seconds":3.4}
+  ],
+  "passed": true
+}

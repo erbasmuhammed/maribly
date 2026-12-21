@@ -1,0 +1,88 @@
+{
+  "id": "10-arxiv-2609-37676-gps-spoofing-ships",
+  "purpose": "arXiv abstract on maritime GPS spoofing; counted gap",
+  "source": {
+    "name": "arXiv — maritime cyber security",
+    "url": "https://arxiv.org/abs/2609.37676v2",
+    "publisher": "arXiv (arXiv — maritime cyber security)",
+    "licence": "arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included.",
+    "published_date": "2026-09-29",
+    "retrieved_from": "Maribly production database via the owner's dataset export"
+  },
+  "title": "She Spoofed Sea Ships by the Sea Shore: Measuring Large-Scale GPS Spoofing in Global Maritime Traffic",
+  "content": "GPS spoofing has emerged as a serious threat to maritime security, yet its global prevalence, persistence, and structure remain largely unmeasured. In this paper, we present the first large-scale measurement study of maritime GPS spoofing, using global Automatic Identification System (AIS) data, which contain the GPS coordinates broadcasted over time by ships across the world. We focus on large-scale regional spoofing, where external interference displaces many vessels across an area at once, leaving a recognizable signature of physically implausible motion correlated across ships; our motion-aware, marine-specific framework identifies this signature and grades the evidence for GPS spoofing …",
+  "extraction": {
+    "raw": {
+      "cves": [],
+      "ttps": [
+        {
+          "id": "T0832",
+          "name": "Manipulation of View",
+          "framework": "ATT&CK ICS",
+          "rationale": "GPS spoofing manipulates the navigational positioning data (view/perception) of vessels.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "1.3.4"
+          ],
+          "evidence_text": "GPS spoofing has emerged as a serious threat to maritime security, yet its global prevalence, persistence, and structure remain largely unmeasured.",
+          "evidence_type": "observed_activity",
+          "ics_equivalent_id": null
+        }
+      ],
+      "malware": [],
+      "threat_actors": [],
+      "direct_components": [
+        {
+          "rationale": "The report discusses GPS spoofing impacting global maritime traffic and positioning receivers.",
+          "confidence": 1,
+          "component_id": "1.3.4",
+          "evidence_text": "GPS spoofing has emerged as a serious threat to maritime security, yet its global prevalence, persistence, and structure remain largely unmeasured.",
+          "evidence_type": "observed_activity"
+        },
+        {
+          "rationale": "The analysis relies on AIS data which broadcasts positioning derived from GPS.",
+          "confidence": 0.9,
+          "component_id": "1.3.2",
+          "evidence_text": "In this paper, we present the first large-scale measurement study of maritime GPS spoofing, using global Automatic Identification System (AIS) data, which contain the GPS coordinates broadcasted over time by ships across the world.",
+          "evidence_type": "observed_activity"
+        }
+      ],
+      "affected_technologies": []
+    },
+    "model": "gemini-3.5-flash-lite (openai-compatible; reasoning=low); fallback from gemini-3.8-flash",
+    "app_version": "v1.0.0+5663ca0",
+    "created_at": "2026-10-14T22:01:22.348103+00:00",
+    "updated_at": "2026-10-14T22:01:22.068+00:00",
+    "cve_checks": {}
+  },
+  "production_validation": {
+    "ttps": [
+      {
+        "framework": "ATT&CK ICS",
+        "id": "T0832",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "cves": [],
+    "direct_components": [
+      {
+        "component_id": "1.3.4",
+        "component_known": true,
+        "evidence_verified": true
+      },
+      {
+        "component_id": "1.3.2",
+        "component_known": true,
+        "evidence_verified": true
+      }
+    ]
+  },
+  "provenance": {
+    "export_exported_at": "2026-10-20T08:46:58.974Z",
+    "export_sha256": "e32f3e1bd55500b76ec1a19b6988934411957618c3de3f838a1c331b1f51b153",
+    "report_id": "a32213f7-1247-44e8-bc7e-68b713be7a69",
+    "extraction_id": "44935cc7-121f-4209-9ef3-c92b13993811",
+    "content_sha256": "623fe9d7829bdfe8da83514a72c7e460c70820082a5b9d4df14cd9305ab345bf"
+  }
+}

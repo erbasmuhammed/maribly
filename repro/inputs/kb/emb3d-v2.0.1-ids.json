@@ -1,0 +1,586 @@
+{
+ "schema": "maribly-kb-compact/2",
+ "framework": "EMB3D",
+ "version": "2.0.1",
+ "names_included": false,
+ "source": {
+  "repository": "mitre/emb3d",
+  "tag": null,
+  "commit": "0d7c25bb4e2928c516fb5811aaab9ff8bab2896c",
+  "path": "assets/emb3d-stix-2.0.1.json",
+  "url": "https://raw.githubusercontent.com/mitre/emb3d/0d7c25bb4e2928c516fb5811aaab9ff8bab2896c/assets/emb3d-stix-2.0.1.json",
+  "sha256": "3fed4b36a8907cefcfcb2ae051e0dae87bfdb18d23ffa780731e3dda0cebc1d8",
+  "bytes": 785088
+ },
+ "terms": "Identifiers and SHA-256 hashes of the normalised names only (names_included=false). EMB3D names and descriptions are not redistributed here: the EMB3D Terms of Use (https://emb3d.mitre.org/subtabs/terms-of-use.html) cover copies for internal business or commercial use with notice to MITRE; other uses need MITRE's permission. The hash lets the replay check a model-supplied name exactly without containing the name.",
+ "technique_count": 81,
+ "techniques": [
+  {
+   "id": "TID-101",
+   "name_sha256": "7ce21ab4bf1e67d3210810c0f7287c2417d64c40dbe0c670516f136c3ea1ac70",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-102",
+   "name_sha256": "a78c4ac1723ced282b7a48fdf57afd3be4dcb31d7207011e6d4cfb3718477a9e",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-103",
+   "name_sha256": "a1220bbceed25f0f6e261c3f5bf2e9bf15975c102eef1e13b23f9366177bb364",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-105",
+   "name_sha256": "8545eb2cce6c7b7e77495856d4b90a8a7ce0325c4aee6aa5139d0f51fdb59d90",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-106",
+   "name_sha256": "f052b28aa7011261a53dfcd3054bce2bf8823ed8d7883d5f39a12edd4e23dbdf",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-107",
+   "name_sha256": "c8cc9261eb43a05ece86f91dce6694a5a523ff53ebb1dedc7b0be04d20d06d14",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-108",
+   "name_sha256": "61ae8754f4aeb3cfe715c81215d7661761c07beb8ce43c4f84b5c3f1b6ec1f71",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-109",
+   "name_sha256": "9340727bab2d505231f469bafc592bf9aed8869f003f1a9e17c080a6ccace7ce",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-110",
+   "name_sha256": "bc4210143f344e71770d18c311d394a9a5ee794f1e954b1f799a7ac19e4b936b",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-111",
+   "name_sha256": "9c1a0b3483e680e1edd2eef790638b246bda109e1b08f15fcf8a655485b36ba7",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-113",
+   "name_sha256": "1645bbf99e48f8b69f563c4714f6d98b1a499eba15e4c9c2cb40821e5fc40734",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-114",
+   "name_sha256": "3f939ec165a21323d7bb0c53a6d6bfcc3e5333aa696a86bed2a9d8ef8bde5520",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-115",
+   "name_sha256": "ffd5e05ccfe975f92a2727362e5c484b214e4c2a911f611890affaf2eb7db97e",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-116",
+   "name_sha256": "0273cbcddeadbfd19c9cb3887ab6c901a2617eb90aa01d541699fd8e2ef257ce",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-118",
+   "name_sha256": "19eed2e5f63b4dc13fd8df376f7b21edc02c87365db5be2caa75fba79cb12ee1",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-119",
+   "name_sha256": "02bcc716c5ed4c29e39ab36257494258aae0f0849c2bbbf063e65c759f837f57",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-201",
+   "name_sha256": "3b4d33207433f8fe606a88dba324c4a9f69d845f8f57c464f9cfa945fbdb96c1",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-202",
+   "name_sha256": "0f4ad0600349e3f84ce050edc194ff4c4ff5ee84dfdde82c2c6097dd9d6e24fb",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-203",
+   "name_sha256": "ca0d14832fe281edb696aad89ae93711bef7bb57eccb36a0c6a41a5af3c323d8",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-204",
+   "name_sha256": "d3d1556bda9b1a03b68093a1f343a0843a60efe0e113ac566e9218a627cc4297",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-205",
+   "name_sha256": "947bc19ecf955b13a233d1fed1aa29073b26ff5bb35008202f5b279f3fee13a0",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-206",
+   "name_sha256": "d4009787d858499d90ef5de54b74ac9468344c7ea2227e7911eff598a4f87f21",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-207",
+   "name_sha256": "34289e648e3470dd57212d7e4974035c06d1f5b3d3b23dbfe873750f657e8691",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-208",
+   "name_sha256": "bb6664541d27327db0632879adc03d91cb1e58d5590f99d1d359088e2b01ba77",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-209",
+   "name_sha256": "b8aa2ef10a8a33a0076b491f66732effa9ae3c46d7969b754bdd34bb5a173839",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-210",
+   "name_sha256": "05185738b69b616c990ebf691b50fe16634f1192c9e2b67ea28cd1473f898d6b",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-211",
+   "name_sha256": "8ed55687a1aee3bb0b49bfdfeab9e0f1a2de2647bedf602f256438053f774904",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-212",
+   "name_sha256": "b79560e4807c1c64e1b1f70585269fe71bddab6be687b5d0508554ade107441a",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-213",
+   "name_sha256": "afb6104838903133914c8cfde47cf28dd3a7bf6e1353304f9cc02e5fff81b0ab",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-214",
+   "name_sha256": "c1794d91eef2f54ae588b508cd7ece0d9848a7d7638ddd9f428a24b496317800",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-215",
+   "name_sha256": "167aa320ebdd80b64701c030e081a2c139bbde33a3da74406be8cc30d67fa702",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-216",
+   "name_sha256": "56ef069a8bb435fb7fbc1e55a27141a4114da7752207fcdf028b85cf5a483601",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-217",
+   "name_sha256": "88bd20329339492c7fc866044cfcad1f01d59b97b121af657ef68cddf4a10aae",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-218",
+   "name_sha256": "63420d87df104e9ce96dbf202033670d936d1cfc812a48b2b15b9a09d270629d",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-219",
+   "name_sha256": "01cff3483a5889d7acb13d5e8d4a9f3650c4a9004d756e32c01194f2bbbb8596",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-220",
+   "name_sha256": "efd8a3059eca7458b76b0a6dd8de2738bd734a058715722e5377727d061b4c09",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-221",
+   "name_sha256": "adff5203445fb3646edac9bc12041bde41c92095ba5ea7ddbdbbaa06a1b4c3a6",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-222",
+   "name_sha256": "60bc6bfa75451acd41ee1b34413fa0d8b30fa1ee8df6db38bb77e58a69383223",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-223",
+   "name_sha256": "ae8bdb6219aabbefb5c926e18dc0831078f62f54e7bb9078e02a177156770d14",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-224",
+   "name_sha256": "a133104c550d01b6f56d5288ccce4f2d3253c63f455e33961c1f22c7388712f3",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-225",
+   "name_sha256": "9ae642de11073d1cfa16ef7e386a9555de76391b4b9dca403f80d53346e8f852",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-226",
+   "name_sha256": "b4b1803598b1d8bd15f422e49fc978b30070332e100659112b653291651c3b0d",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-301",
+   "name_sha256": "5f7b7083287c114aef0b52f65ef20a409f7155b770cae6cfc09e3463e85f10c1",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-302",
+   "name_sha256": "afbcba92602a05bc62d92c14d8a684aaa3acacb40bb5c4642200b356d3a84d56",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-303",
+   "name_sha256": "3fa252c69cabfbae2054ced20e64fbc40b70c18cdfc2a1cedbc2e4a2d96bd611",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-304",
+   "name_sha256": "ee53f9867c3fc557a5dec7d64375acc062d593d8e956533c2575d1af889b9298",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-305",
+   "name_sha256": "c22a800b440b5f2232422f751cc2923356a51d4f2f3e98a25e4e88a14d76663f",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-306",
+   "name_sha256": "d4093243742f99abfc0daf3fd0c86eda7a61a6398798bf751dd56aabb594741c",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-307",
+   "name_sha256": "81406c99c77d6d87e974af6d9693ed05b0904410105b26a867eff2b9ad75249d",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-308",
+   "name_sha256": "065a3eb38825195e765efef9aa6dcd852bbf2f96975833c55a998801b111ed34",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-309",
+   "name_sha256": "cc37d38b3fec0be051f354924d7fa799873bd5b092c1af412164871f8f06b1ff",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-310",
+   "name_sha256": "9efe4f6630e57a799d2f4758903816d43dae12216910653223dc98f6fa1caee3",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-311",
+   "name_sha256": "fbf4363491863757ab28b80058fff24d28e3752b23b7448b2c34fd5988f3bff0",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-312",
+   "name_sha256": "2289265b26a14afb7f7268e3af0ea9199764e8e728dbabfc16cde6fefff8e44e",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-313",
+   "name_sha256": "5d76dbbbeb0b47efbfaf33c36b8a47ae9395ecbdd7a5f3d14a62ca19d8d07ca7",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-314",
+   "name_sha256": "67bb48e9c9b568e0d7a028bef21964dcca05ab63f91ab2b697b8a16106878207",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-315",
+   "name_sha256": "c8667e9fd82a079ef2e4bb4177764de2c374d8e766931f5e5d23b9ea5711af55",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-316",
+   "name_sha256": "31ac7089b5657b4e5b309839a7ac99f03f470d3f7ec5e39a5103529b7777143e",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-317",
+   "name_sha256": "dd69d7f519944cc326ec4455af53516d16b8d613fc2061494c00e999b1ad09fb",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-318",
+   "name_sha256": "8d234c9d7a55c74185fef0bb562a8c53b9d4795261fac362e6bbfc65b8ea14f7",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-319",
+   "name_sha256": "85997457e6d65927b5d62ebb524e2700b6649707ae061e98ed5ce76f81d98903",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-320",
+   "name_sha256": "0fa499aba8c8ffbe5e3a783601595f78853e54d5dcc46fcbfae275b904e29992",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-321",
+   "name_sha256": "67f97e7de25e37698881175100e0d0a37745ffc3ca4773ae454f1918975ce3bf",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-322",
+   "name_sha256": "12253e360e4e288ef7bdfc4e17a5c16c5df8f4687eef27a1ff2c48047d6e447c",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-323",
+   "name_sha256": "48889f368c09a1c977445b9e5aed72f03394e07276cc7d178420e094592c07ce",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-324",
+   "name_sha256": "c954127438f2ac7b96f443912470491e7d34b0a001a927496564f3252de64d51",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-325",
+   "name_sha256": "5b3141acf853b244ba276e6da854d3f194c61c50417ee69ae73d07ad88670fde",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-326",
+   "name_sha256": "34498bef6c3d66959b9acc51f2cdfd94bd3ed42dca38163391b96eac7fc1b6e8",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-327",
+   "name_sha256": "44507715828544de9253d469309ee71799ec855305a3259ec2b4ca55d71006c2",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-328",
+   "name_sha256": "7327c0f85f28bc7d89f1177853654350b5ea3df444147098b8c744a84bc0071a",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-329",
+   "name_sha256": "9f737e778a89d2d6c1a3ac50555a3e65b47691aa0b19c3575906a8f292f0f528",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-330",
+   "name_sha256": "24782f8e4ced11911c0d4917227fa470153c2285f3cf2e50438862a522fbcbe4",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-401",
+   "name_sha256": "7a79425761772f5e21f18954b3f380ef2c83a416e31e6721cb47015bfc331ffd",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-404",
+   "name_sha256": "58fad49fecef6405f8b747315e83e66415449de06206d81f729ab3d6876d79bc",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-405",
+   "name_sha256": "2f1741f2c0c6bca42005d021f8b40944e6848d2a534d7c6df97b8d353e15a456",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-406",
+   "name_sha256": "03d0ea1364524140736b073e6bc3e08717b5616ad51e8e2af1489b3da5c14ab2",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-407",
+   "name_sha256": "c832bc3cf49488100977cad45a821be4d8dbca90caf10435a24bc8773688ce16",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-408",
+   "name_sha256": "77c096fe294bdfc8f5e28d6c26b86e78bd36c4d03362f3ab475d1b854bae07e0",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-410",
+   "name_sha256": "c85dc188301da4d2edb1aef2ef86e0bc9f2a27d674a722cbfceea19896986ace",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-411",
+   "name_sha256": "25350459c6143865ddfd57ba10462313d9f95cf7b8fe748c6e700244032fa75c",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  },
+  {
+   "id": "TID-412",
+   "name_sha256": "fbf1b33df8fb01ce1f97acbb1f1e780a7dad6b23c2f00c55a1d1f887d4457023",
+   "deprecated": false,
+   "replaced_by": null,
+   "is_subtechnique": false
+  }
+ ]
+}

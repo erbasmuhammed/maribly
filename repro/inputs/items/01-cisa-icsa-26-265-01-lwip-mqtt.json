@@ -1,0 +1,128 @@
+{
+  "id": "01-cisa-icsa-26-265-01-lwip-mqtt",
+  "purpose": "ICS advisory; Enterprise technique covered through an ICS equivalent and an EMB3D threat absent from the baseline (the lwIP/MQTT fixture named in roadmap.md)",
+  "source": {
+    "name": "CISA ICS advisories",
+    "url": "https://cisa.gov/news-events/ics-advisories/icsa-26-265-01",
+    "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "licence": "U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR.",
+    "published_date": "2026-09-22",
+    "retrieved_from": "Maribly production database via the owner's dataset export"
+  },
+  "title": "lwIP TCP/IP Stack MQTT Client Application",
+  "content": "View CSAF \nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to gain full code execution on the device. \nThe following versions of lwIP TCP/IP Stack MQTT Client Application are affected:\nMQTT Client Application >=2.0.1|<=2.2.1 (CVE-2026-87121)\nCVSS \nVendor \nEquipment \nVulnerabilities \nv3 9.8 \nlwIP \nlwIP TCP/IP Stack MQTT Client Application \nOut-of-bounds Write \nBackground\nCritical Infrastructure Sectors: Chemical, Communications, Critical Manufacturing, Energy, Financial Services, Healthcare and Public Health, Transportation Systems, Water and Wastewater Systems\nCountries/Areas Deployed: Worldwide\nCompany Headquarters Location: Sweden\nVulnerabilities\nExpand All + \nCVE-2026-87121 \nThe affected product is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device.\nView CVE Details \nAffected Products\nlwIP TCP/IP Stack MQTT Client Application\nVendor: \nlwIP\nProduct Version: \nlwIP MQTT Client Application: >=2.0.1|<=2.2.1\nProduct Status: \nknown_affected\nRemediations\nMitigation \nUsers of lwIP are encouraged to update their version of lwIP using the repository found at https://savannah.nongnu.org/projects/lwip . The commit identifier that contains the fix is f89407ea711879c04d91c92b35d67be78bbaf0f1.\nRelevant CWE: CWE-787 Out-of-bounds Write \nMetrics\nCVSS Version \nBase Score \nBase Severity \nVector String \n3.1 \n9.8 \nCRITICAL \nCVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H \n4.0 \n9.3 \nCRITICAL \nCVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N \nAcknowledgments\nShahriyar Jalayeri of ByteRay Ltd. reported this vulnerability to CISA.\nLegal Notice and Terms of Use\nThis product is provided subject to this Notification ( https://www.cisa.gov/notification ) and this Privacy & Use policy ( https://www.cisa.gov/privacy-policy ).\nRecommended Practices\nCISA recommends users take defensive measures to minimize the risk of exploitation of this vulnerability.\nMinimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.\nLocate control system networks and remote devices behind firewalls and isolating them from business networks.\nWhen remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.\nCISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.\nCISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.\nCISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.\nAdditional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.\nOrganizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.\nCISA also recommends users take the following measures to protect themselves from social engineering attacks:\nDo not click web links or open attachments in unsolicited email messages.\nRefer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.\nRefer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.\nNo known public exploitation specifically targeting this vulnerability has been reported to CISA at this time.\nRevision History\nInitial Release Date: 2026-09-22\nDate \nRevision \nSummary \n2026-09-22 \n1 \nInitial Publication \nLegal Notice and Terms of Use",
+  "extraction": {
+    "raw": {
+      "cves": [
+        {
+          "id": "CVE-2026-87121",
+          "evidence_text": "The following versions of lwIP TCP/IP Stack MQTT Client Application are affected: MQTT Client Application >=2.0.1|<=2.2.1 (CVE-2026-87121)"
+        }
+      ],
+      "ttps": [
+        {
+          "id": "TID-327",
+          "name": "",
+          "framework": "EMB3D",
+          "rationale": "The vulnerability is explicitly described as an out-of-bounds write (CWE-787) in the lwIP MQTT client stack.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "2.6"
+          ],
+          "evidence_text": "The affected product is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": null,
+          "name_sha256": "44507715828544de9253d469309ee71799ec855305a3259ec2b4ca55d71006c2"
+        },
+        {
+          "id": "T1190",
+          "name": "Exploit Public-Facing Application",
+          "framework": "ATT&CK Enterprise",
+          "rationale": "Exploiting network-exposed application services (MQTT client / network stack) to achieve arbitrary code execution on a device.",
+          "mapping_type": "inferred",
+          "component_ids": [
+            "2.6"
+          ],
+          "evidence_text": "Successful exploitation of this vulnerability could allow an attacker to gain full code execution on the device.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": "T0819"
+        }
+      ],
+      "malware": [],
+      "threat_actors": [],
+      "direct_components": [
+        {
+          "rationale": "lwIP TCP/IP stack and MQTT client protocol implementations form part of the internal data pipeline/integration module supporting network data communications between operational and decision modules.",
+          "confidence": 0.8,
+          "component_id": "2.6",
+          "evidence_text": "The affected product is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device.",
+          "evidence_type": "vulnerability"
+        }
+      ],
+      "affected_technologies": [
+        {
+          "name": "lwIP TCP/IP Stack MQTT Client Application",
+          "evidence_text": "The following versions of lwIP TCP/IP Stack MQTT Client Application are affected: MQTT Client Application >=2.0.1|<=2.2.1 (CVE-2026-87121)"
+        }
+      ]
+    },
+    "model": "gemini-3.6-flash (openai-compatible; reasoning=low); fallback from gemini-3.8-flash",
+    "app_version": "v1.0.0+905a8ec",
+    "created_at": "2026-10-09T17:57:05.480283+00:00",
+    "updated_at": "2026-10-09T17:57:05.411+00:00",
+    "cve_checks": {
+      "CVE-2026-87121": {
+        "status": "VALID",
+        "description": "lwIP TCP/IP Stack MQTT is vulnerable to an out-of-bounds write, which may allow an attacker to gain full code execution on the device."
+      }
+    }
+  },
+  "production_validation": {
+    "ttps": [
+      {
+        "framework": "EMB3D",
+        "id": "TID-327",
+        "status": "VALID",
+        "evidence_verified": true
+      },
+      {
+        "framework": "ATT&CK Enterprise",
+        "id": "T1190",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "cves": [
+      {
+        "id": "CVE-2026-87121",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "direct_components": [
+      {
+        "component_id": "2.6",
+        "component_known": true,
+        "evidence_verified": true
+      }
+    ]
+  },
+  "provenance": {
+    "export_exported_at": "2026-10-20T08:46:58.974Z",
+    "export_sha256": "e32f3e1bd55500b76ec1a19b6988934411957618c3de3f838a1c331b1f51b153",
+    "report_id": "ca8ff5d4-4194-4381-9701-dcb926aae163",
+    "extraction_id": "9db22ce5-ce7d-42d2-87b4-0ee44e26eb07",
+    "content_sha256": "998f6238d410539545c007b0a5888f1ba6b12371a2bab81e8c7b7cf043865642",
+    "redaction": {
+      "rule": "EMB3D technique names in the stored model output replaced by name_sha256 (SHA-256 of the normalised name); everything else unchanged",
+      "emb3d_names_withheld": [
+        {
+          "technique": "TID-327",
+          "field": "extraction.raw.ttps[0].name",
+          "name_sha256": "44507715828544de9253d469309ee71799ec855305a3259ec2b4ca55d71006c2"
+        }
+      ],
+      "raw_sha256_before": "9f456ede7dceef8bbd57a412b1da0ea985e7378310d2abe81809a617d1a16ff5"
+    }
+  }
+}

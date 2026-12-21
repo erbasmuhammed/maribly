@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-20",
+  "compared": {
+    "unredacted": {
+      "dataset": "1.1.1",
+      "expected_sha256": "9f439b9bec12c2b675d3754db7c755d88ae160ea1824cd15ceb25576b3906140"
+    },
+    "redistributable": {
+      "dataset": "1.2.0",
+      "expected_sha256": "bc59986d5cb562c1fe9bc8f108cfc2cd538ebfac373f6197a2b5f13461d31bd9"
+    }
+  },
+  "baseline": {
+    "rows": 1319,
+    "records": 1453,
+    "emb3d_rows": 441,
+    "consequence_values_withheld": 441,
+    "other_values_changed": 0
+  },
+  "items": {
+    "total": 12,
+    "emb3d_names_withheld": 3,
+    "source_texts_changed": 0
+  },
+  "results": {
+    "technique_statuses": "identical",
+    "findings": "identical (16 qualified)",
+    "label_counts": {
+      "ALREADY_MODELLED": 3,
+      "COVERED_BY_EQUIVALENT": 2,
+      "NEW_FOR_COMPONENT": 4,
+      "NEW_TO_MODEL": 7
+    },
+    "gaps": {
+      "findings": 7,
+      "total": 7,
+      "newForComponent": 3,
+      "newToModel": 4,
+      "accepted": 0
+    },
+    "gap_status": {
+      "candidate": 7,
+      "confirmed": 0,
+      "dismissed": 0,
+      "not_counted": 9
+    },
+    "output_fields_changed": [
+      "inputs.baseline_fingerprint.sha256",
+      "inputs.research_baseline_sha256"
+    ]
+  },
+  "problems": []
+}

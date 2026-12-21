@@ -1,0 +1,9 @@
+{
+  "purpose": "EMB3D threat names that may appear in the repository because the same words are redistributable from another source. They are allowed only outside EMB3D-attributed fields: an EMB3D technique's name in stored model output and the consequence of EMB3D baseline rows must always be withheld (checked separately). Names are referred to by EMB3D identifier only.",
+  "allowed": [
+    { "technique": "TID-311", "reason": "Identical to the official name of ATT&CK for ICS technique T0812 (and sub-technique T1694.001), redistributable under the MITRE ATT&CK Terms of Use." },
+    { "technique": "TID-328", "reason": "Identical to the official name of ATT&CK for ICS technique T0891 (and sub-technique T1694.002), redistributable under the MITRE ATT&CK Terms of Use." },
+    { "technique": "TID-320", "reason": "Generic vulnerability-class term, part of the name of CWE-89; used in scenario-selection text and its test, not as an EMB3D reference." },
+    { "technique": "TID-323", "reason": "Generic vulnerability-class term, part of the name of CWE-22; appears in the model's own rationale for an ATLAS technique (item 06)." }
+  ]
+}

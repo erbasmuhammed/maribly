@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "node -e \"process.exit(require('child_process').execFileSync('git', ['log', '-1', '--format=%s'], { encoding: 'utf8' }).includes('[skip vercel]') ? 0 : 1)\""
+}

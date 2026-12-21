@@ -1,0 +1,2127 @@
+{
+  "schema_version": "1.0",
+  "architecture": "Generalized autonomous-vessel reference architecture (3 layers, 34 components)",
+  "source": "Authors' PASTA-based baseline threat model replication package v1.0.3, DOI 10.5281/zenodo.23159723, CC BY 4.0 (components, system graph relations, retained risk instances, component mitigations)",
+  "notes": [
+    "Edges are architectural/functional dependencies, not verified adversarial attack paths.",
+    "Treatment threshold 6.37 is the stored Baseline threat model configuration value.",
+    "Component ids follow the numbering of the architecture figure (1.x.x = Layer 1, 2.x = Layer 2, 3.x = Layer 3)."
+  ],
+  "layers": [
+    {
+      "id": "Layer 1",
+      "name": "Physical Systems and Interfaces",
+      "groups": [
+        "1.1 Communication System",
+        "1.2 Propulsion and Steering System",
+        "1.3 Navigation System",
+        "1.4 Sensor and Data Acquisition System"
+      ]
+    },
+    {
+      "id": "Layer 2",
+      "name": "Decision-Making and Autonomy"
+    },
+    {
+      "id": "Layer 3",
+      "name": "Decision Inputs and Decision-Support Functions"
+    }
+  ],
+  "components": [
+    {
+      "id": "1.1.1",
+      "name": "Remote Control Center Communication Interface",
+      "short_name": "RCC Comms",
+      "layer": "Layer 1",
+      "category": "Communication System",
+      "description": "Connects the vessel with the remote control center for supervision, command exchange, and remote intervention.",
+      "keywords": [
+        "remote control centre",
+        "RCC",
+        "ROC",
+        "shore control",
+        "remote operation"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.1.3",
+        "1.1.5"
+      ],
+      "downstream": [
+        "2.5"
+      ],
+      "risk_summary": {
+        "risk_records": 58,
+        "distinct_threats": 53,
+        "max_residual_risk": 4.916,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Multi-factor Authentication (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Encrypt Network Traffic (ICS, 75%)",
+        "Filter Network Traffic (ICS, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Out-of-Band Communications Channel (ICS, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 58,
+      "tech_profile": {
+        "themes": [
+          "remote access compromise",
+          "VPN vulnerability",
+          "command injection on shore link"
+        ],
+        "products": [
+          "Cisco",
+          "Fortinet",
+          "Palo Alto GlobalProtect",
+          "Teltonika"
+        ],
+        "technologies": [
+          "remote operations centre link",
+          "VPN",
+          "shore-to-ship link",
+          "4G/5G modem"
+        ]
+      }
+    },
+    {
+      "id": "1.1.2",
+      "name": "Vessel Traffic Services Interface",
+      "short_name": "VTS Interface",
+      "layer": "Layer 1",
+      "category": "Communication System",
+      "description": "Supports communication with external maritime traffic services.",
+      "keywords": [
+        "VTS",
+        "vessel traffic service"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.1.4"
+      ],
+      "downstream": [
+        "2.4"
+      ],
+      "risk_summary": {
+        "risk_records": 54,
+        "distinct_threats": 49,
+        "max_residual_risk": 2.918,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Filter Network Traffic (ICS, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 54,
+      "tech_profile": {
+        "themes": [
+          "VTS data manipulation",
+          "traffic message spoofing"
+        ],
+        "products": [
+          "Saab VTS",
+          "Kongsberg Norcontrol",
+          "Frequentis"
+        ],
+        "technologies": [
+          "VTS",
+          "VDES",
+          "shore radar network"
+        ]
+      }
+    },
+    {
+      "id": "1.1.3",
+      "name": "Satellite Communication System",
+      "short_name": "SATCOM",
+      "layer": "Layer 1",
+      "category": "Communication System",
+      "description": "Supports vessel-to-shore and long-range communications.",
+      "keywords": [
+        "VSAT",
+        "satellite",
+        "SATCOM",
+        "Inmarsat",
+        "Iridium",
+        "Starlink",
+        "modem"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.1.1"
+      ],
+      "risk_summary": {
+        "risk_records": 47,
+        "distinct_threats": 42,
+        "max_residual_risk": 4.6,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Encrypt Network Traffic (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Filter Network Traffic (ICS, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 47,
+      "tech_profile": {
+        "themes": [
+          "satellite terminal vulnerability",
+          "modem firmware",
+          "SATCOM hijacking"
+        ],
+        "products": [
+          "Cobham Sailor",
+          "KVH",
+          "Intellian",
+          "Hughes",
+          "iDirect",
+          "Viasat"
+        ],
+        "technologies": [
+          "VSAT",
+          "Inmarsat",
+          "Iridium",
+          "Starlink",
+          "satellite modem"
+        ]
+      }
+    },
+    {
+      "id": "1.1.4",
+      "name": "RF / VHF / UHF Communication Module",
+      "short_name": "RF/VHF/UHF",
+      "layer": "Layer 1",
+      "category": "Communication System",
+      "description": "Supports radio-frequency communications and maritime coordination.",
+      "keywords": [
+        "VHF",
+        "UHF",
+        "RF",
+        "radio",
+        "DSC"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.1.2"
+      ],
+      "risk_summary": {
+        "risk_records": 53,
+        "distinct_threats": 48,
+        "max_residual_risk": 2.83,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Encrypt Network Traffic (ICS, 50%)",
+        "Communication Authenticity (ICS, 50%)",
+        "Filter Network Traffic (ICS, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Out-of-Band Communications Channel (ICS, 75%)",
+        "Operational Information Confidentiality (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 53,
+      "tech_profile": {
+        "themes": [
+          "radio spoofing",
+          "RF jamming"
+        ],
+        "products": [
+          "Icom",
+          "Sailor VHF",
+          "Furuno FM"
+        ],
+        "technologies": [
+          "VHF",
+          "UHF",
+          "DSC",
+          "software-defined radio"
+        ]
+      }
+    },
+    {
+      "id": "1.1.5",
+      "name": "GMDSS",
+      "short_name": "GMDSS",
+      "layer": "Layer 1",
+      "category": "Communication System",
+      "description": "Supports emergency and safety communication functions.",
+      "keywords": [
+        "GMDSS",
+        "distress",
+        "NAVTEX",
+        "EPIRB"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.1.1"
+      ],
+      "risk_summary": {
+        "risk_records": 55,
+        "distinct_threats": 50,
+        "max_residual_risk": 5.229,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Communication Authenticity (ICS, 50%)",
+        "Encrypt Network Traffic (ICS, 50%)",
+        "Out-of-Band Communications Channel (ICS, 75%)",
+        "Network Segmentation (ICS, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 55,
+      "tech_profile": {
+        "themes": [
+          "distress message spoofing"
+        ],
+        "products": [
+          "Sailor 6110",
+          "JRC GMDSS",
+          "Furuno Felcom"
+        ],
+        "technologies": [
+          "GMDSS",
+          "NAVTEX",
+          "EPIRB",
+          "mini-C"
+        ]
+      }
+    },
+    {
+      "id": "1.2.1",
+      "name": "Engine Control Mechanism",
+      "short_name": "Engine Control",
+      "layer": "Layer 1",
+      "category": "Propulsion and Steering System",
+      "description": "Supports propulsion management and actuation in response to vessel control decisions.",
+      "keywords": [
+        "engine control",
+        "PLC",
+        "propulsion control",
+        "ECU"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "3.4"
+      ],
+      "downstream": [
+        "1.2.2",
+        "1.2.4"
+      ],
+      "risk_summary": {
+        "risk_records": 81,
+        "distinct_threats": 74,
+        "max_residual_risk": 6.951,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Authorization Enforcement (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Validate Program Inputs (ICS, 50%)",
+        "Privileged Account Management (ICS, 50%)",
+        "Restrict File and Directory Permissions (ICS, 50%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 81,
+      "tech_profile": {
+        "themes": [
+          "PLC manipulation",
+          "OT ransomware"
+        ],
+        "products": [
+          "Wärtsilä UNIC",
+          "MAN",
+          "Siemens S7",
+          "Rockwell",
+          "Schneider Modicon"
+        ],
+        "technologies": [
+          "engine control system",
+          "PLC",
+          "Modbus",
+          "CAN bus"
+        ]
+      }
+    },
+    {
+      "id": "1.2.2",
+      "name": "Controllable Pitch Propeller",
+      "short_name": "CPP",
+      "layer": "Layer 1",
+      "category": "Propulsion and Steering System",
+      "description": "Supports propulsion and maneuvering.",
+      "keywords": [
+        "propeller",
+        "CPP"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.2.1"
+      ],
+      "downstream": [],
+      "risk_summary": {
+        "risk_records": 58,
+        "distinct_threats": 52,
+        "max_residual_risk": 6.577,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Authorization Enforcement (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Validate Program Inputs (ICS, 50%)",
+        "Mechanical Protection Layers (ICS, 75%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 58,
+      "tech_profile": {
+        "themes": [
+          "actuator manipulation"
+        ],
+        "products": [
+          "Kongsberg",
+          "Wärtsilä propulsion control"
+        ],
+        "technologies": [
+          "controllable pitch propeller control",
+          "PLC"
+        ]
+      }
+    },
+    {
+      "id": "1.2.3",
+      "name": "Rudder Angle Indicator",
+      "short_name": "Rudder Indicator",
+      "layer": "Layer 1",
+      "category": "Propulsion and Steering System",
+      "description": "Provides steering-state information to control and feedback functions.",
+      "keywords": [
+        "rudder",
+        "RAI"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "2.3"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.81,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "sensor data tampering"
+        ],
+        "products": [
+          "Raymarine",
+          "Furuno"
+        ],
+        "technologies": [
+          "rudder angle indicator",
+          "NMEA 0183"
+        ]
+      }
+    },
+    {
+      "id": "1.2.4",
+      "name": "Electric / Hybrid Propulsion System",
+      "short_name": "Electric/Hybrid Propulsion",
+      "layer": "Layer 1",
+      "category": "Propulsion and Steering System",
+      "description": "Provides vessel propulsion capability.",
+      "keywords": [
+        "propulsion",
+        "electric propulsion",
+        "hybrid",
+        "battery",
+        "power management"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.2.1"
+      ],
+      "downstream": [],
+      "risk_summary": {
+        "risk_records": 58,
+        "distinct_threats": 54,
+        "max_residual_risk": 6.577,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Authorization Enforcement (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Validate Program Inputs (ICS, 50%)",
+        "Safety Instrumented Systems (ICS, 75%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 58,
+      "tech_profile": {
+        "themes": [
+          "BMS vulnerability",
+          "power electronics attack"
+        ],
+        "products": [
+          "ABB Azipod",
+          "Siemens BlueDrive",
+          "Corvus"
+        ],
+        "technologies": [
+          "battery management system",
+          "power management system",
+          "inverter"
+        ]
+      }
+    },
+    {
+      "id": "1.2.5",
+      "name": "Steering Gear System",
+      "short_name": "Steering Gear",
+      "layer": "Layer 1",
+      "category": "Propulsion and Steering System",
+      "description": "Executes steering-related control actions derived from navigation and avoidance decisions.",
+      "keywords": [
+        "steering gear",
+        "autopilot",
+        "steering"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "3.4"
+      ],
+      "downstream": [],
+      "risk_summary": {
+        "risk_records": 60,
+        "distinct_threats": 54,
+        "max_residual_risk": 6.766,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Authorization Enforcement (ICS, 75%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Validate Program Inputs (ICS, 50%)",
+        "Safety Instrumented Systems (ICS, 75%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 60,
+      "tech_profile": {
+        "themes": [
+          "autopilot manipulation"
+        ],
+        "products": [
+          "Rolls-Royce",
+          "Kongsberg",
+          "Anschütz"
+        ],
+        "technologies": [
+          "steering gear control",
+          "autopilot",
+          "track control"
+        ]
+      }
+    },
+    {
+      "id": "1.3.1",
+      "name": "Navigation Data Integration Tool",
+      "short_name": "Nav Data Integration",
+      "layer": "Layer 1",
+      "category": "Navigation System",
+      "description": "Integrates multiple navigation inputs for route planning and navigation support.",
+      "keywords": [
+        "INS",
+        "integrated navigation",
+        "ECDIS",
+        "bridge system"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [
+        "1.3.2",
+        "1.3.3",
+        "1.3.4",
+        "1.3.5"
+      ],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 53,
+        "distinct_threats": 48,
+        "max_residual_risk": 5.719,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 53,
+      "tech_profile": {
+        "themes": [
+          "ECDIS vulnerability",
+          "navigation data manipulation"
+        ],
+        "products": [
+          "Wärtsilä FOS",
+          "Kongsberg K-Bridge",
+          "Furuno",
+          "Transas"
+        ],
+        "technologies": [
+          "integrated navigation system",
+          "INS",
+          "ECDIS",
+          "NMEA 2000"
+        ]
+      }
+    },
+    {
+      "id": "1.3.2",
+      "name": "AIS Interface",
+      "short_name": "AIS",
+      "layer": "Layer 1",
+      "category": "Navigation System",
+      "description": "Supports vessel identification and maritime traffic awareness through AIS-related data exchange.",
+      "keywords": [
+        "AIS",
+        "vessel identity",
+        "false targets",
+        "AIS spoofing",
+        "MMSI"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.3.1",
+        "3.3"
+      ],
+      "risk_summary": {
+        "risk_records": 34,
+        "distinct_threats": 31,
+        "max_residual_risk": 4.727,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Communication Authenticity (ICS, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 34,
+      "tech_profile": {
+        "themes": [
+          "AIS spoofing",
+          "ghost vessels"
+        ],
+        "products": [
+          "Saab R5",
+          "Furuno FA",
+          "Em-Trak"
+        ],
+        "technologies": [
+          "AIS transponder",
+          "AIS"
+        ]
+      }
+    },
+    {
+      "id": "1.3.3",
+      "name": "RADAR / ARPA System",
+      "short_name": "RADAR/ARPA",
+      "layer": "Layer 1",
+      "category": "Navigation System",
+      "description": "Supports obstacle detection, target tracking, and navigation support.",
+      "keywords": [
+        "radar",
+        "ARPA",
+        "target tracking"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.3.1",
+        "3.3"
+      ],
+      "risk_summary": {
+        "risk_records": 34,
+        "distinct_threats": 31,
+        "max_residual_risk": 4.727,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 34,
+      "tech_profile": {
+        "themes": [
+          "radar spoofing",
+          "radar jamming"
+        ],
+        "products": [
+          "Furuno",
+          "JRC",
+          "Kelvin Hughes",
+          "Raytheon Anschütz"
+        ],
+        "technologies": [
+          "marine radar",
+          "ARPA"
+        ]
+      }
+    },
+    {
+      "id": "1.3.4",
+      "name": "GNSS / GPS Receiver",
+      "short_name": "GNSS/GPS",
+      "layer": "Layer 1",
+      "category": "Navigation System",
+      "description": "Provides vessel positioning and navigation data used by higher-level decision and navigation functions.",
+      "keywords": [
+        "GNSS",
+        "GPS",
+        "PNT",
+        "spoofing",
+        "jamming",
+        "positioning",
+        "timing"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 31,
+        "distinct_threats": 28,
+        "max_residual_risk": 7.103,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 31,
+      "tech_profile": {
+        "themes": [
+          "GNSS spoofing",
+          "GPS jamming"
+        ],
+        "products": [
+          "u-blox",
+          "Septentrio",
+          "Trimble",
+          "Hemisphere"
+        ],
+        "technologies": [
+          "GNSS",
+          "GPS",
+          "Galileo",
+          "PNT"
+        ]
+      }
+    },
+    {
+      "id": "1.3.5",
+      "name": "ENC Data Service",
+      "short_name": "ENC Service",
+      "layer": "Layer 1",
+      "category": "Navigation System",
+      "description": "Provides chart and route-planning data for route awareness and navigation support.",
+      "keywords": [
+        "ENC",
+        "ECDIS",
+        "electronic chart",
+        "S-57",
+        "S-100"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "1.3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 43,
+        "distinct_threats": 39,
+        "max_residual_risk": 5.646,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Restrict File and Directory Permissions (ICS, 50%)",
+        "Encrypt and Authenticate Non-volatile Storage Contents (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 43,
+      "tech_profile": {
+        "themes": [
+          "chart data tampering",
+          "update supply chain"
+        ],
+        "products": [
+          "ChartWorld",
+          "Navtor",
+          "AVCS"
+        ],
+        "technologies": [
+          "ENC",
+          "S-57",
+          "S-100",
+          "chart update service"
+        ]
+      }
+    },
+    {
+      "id": "1.4.1",
+      "name": "Gyroscope Compass",
+      "short_name": "Gyrocompass",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides directional and heading reference.",
+      "keywords": [
+        "gyrocompass",
+        "heading"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.2",
+        "3.3"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 4.061,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "heading data manipulation"
+        ],
+        "products": [
+          "Anschütz",
+          "Sperry Marine"
+        ],
+        "technologies": [
+          "gyrocompass",
+          "fibre-optic gyro"
+        ]
+      }
+    },
+    {
+      "id": "1.4.2",
+      "name": "LiDAR",
+      "short_name": "LiDAR",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides environmental sensing for perception and awareness.",
+      "keywords": [
+        "LiDAR",
+        "perception"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.934,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "LiDAR spoofing"
+        ],
+        "products": [
+          "Velodyne",
+          "Ouster",
+          "Hesai"
+        ],
+        "technologies": [
+          "LiDAR",
+          "point cloud"
+        ]
+      }
+    },
+    {
+      "id": "1.4.3",
+      "name": "Sonar",
+      "short_name": "Sonar",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides underwater and environmental sensing.",
+      "keywords": [
+        "sonar"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.934,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "acoustic spoofing"
+        ],
+        "products": [
+          "Kongsberg Simrad"
+        ],
+        "technologies": [
+          "sonar"
+        ]
+      }
+    },
+    {
+      "id": "1.4.4",
+      "name": "Infrared Camera System",
+      "short_name": "IR Camera",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Supports low-visibility and night-time sensing.",
+      "keywords": [
+        "infrared",
+        "thermal camera",
+        "camera"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.934,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "camera firmware vulnerability",
+          "adversarial patch"
+        ],
+        "products": [
+          "FLIR",
+          "Teledyne",
+          "Axis"
+        ],
+        "technologies": [
+          "infrared camera",
+          "thermal camera",
+          "IP camera"
+        ]
+      }
+    },
+    {
+      "id": "1.4.5",
+      "name": "Weather Transmission System",
+      "short_name": "Weather Transmission",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides environmental and weather-related data inputs.",
+      "keywords": [
+        "weather",
+        "meteorological"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 35,
+        "distinct_threats": 32,
+        "max_residual_risk": 2.962,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 35,
+      "tech_profile": {
+        "themes": [
+          "weather data manipulation"
+        ],
+        "products": [
+          "StormGeo",
+          "Vaisala"
+        ],
+        "technologies": [
+          "weather routing",
+          "weather data feed"
+        ]
+      }
+    },
+    {
+      "id": "1.4.6",
+      "name": "Echo Sounder",
+      "short_name": "Echo Sounder",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides depth and environment information.",
+      "keywords": [
+        "echo sounder",
+        "depth"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.3"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.829,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "depth data spoofing"
+        ],
+        "products": [
+          "Furuno",
+          "Simrad"
+        ],
+        "technologies": [
+          "echo sounder"
+        ]
+      }
+    },
+    {
+      "id": "1.4.7",
+      "name": "Heading and Speed Sensor",
+      "short_name": "Heading/Speed Sensor",
+      "layer": "Layer 1",
+      "category": "Sensor and Data Acquisition System",
+      "description": "Provides vessel motion-state information.",
+      "keywords": [
+        "speed log",
+        "heading sensor",
+        "motion"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "3.2"
+      ],
+      "risk_summary": {
+        "risk_records": 29,
+        "distinct_threats": 26,
+        "max_residual_risk": 3.883,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 29,
+      "tech_profile": {
+        "themes": [
+          "sensor spoofing"
+        ],
+        "products": [
+          "Furuno",
+          "Skipper"
+        ],
+        "technologies": [
+          "speed log",
+          "Doppler log",
+          "IMU"
+        ]
+      }
+    },
+    {
+      "id": "2.1",
+      "name": "Autonomous Decision-Making Engine",
+      "short_name": "Decision Engine",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Core autonomy logic responsible for route, maneuvering, and control-related reasoning.",
+      "keywords": [
+        "autonomy",
+        "decision-making",
+        "autonomous control"
+      ],
+      "component_class": {
+        "primary": "AI",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "2.2",
+        "2.3",
+        "2.5",
+        "2.6"
+      ],
+      "downstream": [
+        "3.1",
+        "3.2"
+      ],
+      "risk_summary": {
+        "risk_records": 24,
+        "distinct_threats": 22,
+        "max_residual_risk": 8.262,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Adversarial Input Detection (ATLAS, 75%)",
+        "Input Restoration (ATLAS, 50%)",
+        "Use Multi-Modal Sensors (ATLAS, 75%)",
+        "Validate ML Model (ATLAS, 50%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Require Authentication for Privileged Functions (EMB3D, 50%)",
+        "AI Telemetry Logging (ATLAS, 25%)"
+      ],
+      "baseline_risk_record_count": 24,
+      "tech_profile": {
+        "themes": [
+          "decision logic manipulation",
+          "autonomy stack vulnerability"
+        ],
+        "products": [
+          "ROS 2",
+          "Autoware",
+          "MOOS-IvP"
+        ],
+        "technologies": [
+          "ROS 2",
+          "ros2",
+          "rclcpp",
+          "autonomy stack",
+          "path planning",
+          "behaviour tree"
+        ]
+      }
+    },
+    {
+      "id": "2.2",
+      "name": "Machine Learning and Adaptive Algorithm Module",
+      "short_name": "ML Module",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Supports learning-based prediction, adaptation, and AI-assisted decision refinement.",
+      "keywords": [
+        "machine learning",
+        "adversarial ML",
+        "model evasion",
+        "AI"
+      ],
+      "component_class": {
+        "primary": "AI",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "2.7",
+        "2.8"
+      ],
+      "downstream": [
+        "2.1",
+        "2.7",
+        "2.8",
+        "3.2"
+      ],
+      "risk_summary": {
+        "risk_records": 24,
+        "distinct_threats": 22,
+        "max_residual_risk": 6.704,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "AI Bill of Materials (ATLAS, 25%)",
+        "Vulnerability Scanning (ATLAS, 50%)",
+        "Restrict Library Loading (ATLAS, 50%)",
+        "Code Signing (ATLAS, 75%)",
+        "Verify ML Artifacts (ATLAS, 75%)",
+        "Validate ML Model (ATLAS, 50%)",
+        "Model Hardening (ATLAS, 50%)",
+        "AI Telemetry Logging (ATLAS, 25%)"
+      ],
+      "baseline_risk_record_count": 24,
+      "tech_profile": {
+        "themes": [
+          "model evasion",
+          "adversarial examples",
+          "ML framework vulnerability"
+        ],
+        "products": [
+          "PyTorch",
+          "TensorFlow",
+          "NVIDIA Jetson",
+          "TensorRT"
+        ],
+        "technologies": [
+          "PyTorch",
+          "TensorFlow",
+          "ONNX",
+          "ONNX Runtime",
+          "TensorRT",
+          "NVIDIA Jetson",
+          "CUDA"
+        ]
+      }
+    },
+    {
+      "id": "2.3",
+      "name": "Feedback Control Module",
+      "short_name": "Feedback Control",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Continuously refines and adjusts decisions based on observed outcomes and system behavior.",
+      "keywords": [
+        "feedback control",
+        "control loop"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [
+        "1.2.3"
+      ],
+      "downstream": [
+        "2.1"
+      ],
+      "risk_summary": {
+        "risk_records": 59,
+        "distinct_threats": 55,
+        "max_residual_risk": 6.152,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Formal Methods Verification of Critical Functionality Implementation (EMB3D, 75%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Require Authentication for Privileged Functions (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Safety Instrumented Systems (ICS, 75%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 59,
+      "tech_profile": {
+        "themes": [
+          "controller manipulation",
+          "control loop attack"
+        ],
+        "products": [
+          "MATLAB Simulink",
+          "Codesys"
+        ],
+        "technologies": [
+          "control loop",
+          "PID controller",
+          "feedback control"
+        ]
+      }
+    },
+    {
+      "id": "2.4",
+      "name": "Vessel Traffic Services Decision Integration",
+      "short_name": "VTS Decision Integration",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Integrates traffic-management information into decision-making logic.",
+      "keywords": [
+        "VTS integration",
+        "traffic management"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.1.2"
+      ],
+      "downstream": [
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 55,
+        "distinct_threats": 50,
+        "max_residual_risk": 3.104,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Communication Authenticity (ICS, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 55,
+      "tech_profile": {
+        "themes": [
+          "traffic message injection"
+        ],
+        "products": [
+          "Saab VTS"
+        ],
+        "technologies": [
+          "VTS data",
+          "traffic management messages",
+          "VDES"
+        ]
+      }
+    },
+    {
+      "id": "2.5",
+      "name": "Human Override Control Interface",
+      "short_name": "Human Override",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Enables human or supervisory intervention in critical situations.",
+      "keywords": [
+        "human override",
+        "HMI",
+        "operator"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.1.1"
+      ],
+      "downstream": [
+        "2.1"
+      ],
+      "risk_summary": {
+        "risk_records": 74,
+        "distinct_threats": 69,
+        "max_residual_risk": 5.497,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Multi-factor Authentication (ICS, 75%)",
+        "Authorization Enforcement (ICS, 75%)",
+        "Software Process and Device Authentication (ICS, 50%)",
+        "Authentication Attempts Timeouts and Lockouts (EMB3D, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 74,
+      "tech_profile": {
+        "themes": [
+          "authentication bypass",
+          "HMI vulnerability",
+          "remote takeover"
+        ],
+        "products": [
+          "Siemens WinCC",
+          "AVEVA",
+          "Ignition"
+        ],
+        "technologies": [
+          "HMI",
+          "remote operator console",
+          "SCADA HMI",
+          "web HMI"
+        ]
+      }
+    },
+    {
+      "id": "2.6",
+      "name": "Internal Data Pipeline / Integration Module",
+      "short_name": "Data Pipeline",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Manages trusted data exchange between operational and decision-support layers.",
+      "keywords": [
+        "data pipeline",
+        "message bus",
+        "NMEA",
+        "integration"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [],
+      "downstream": [
+        "2.1",
+        "3.1"
+      ],
+      "risk_summary": {
+        "risk_records": 55,
+        "distinct_threats": 50,
+        "max_residual_risk": 4.816,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Validate Program Inputs (ICS, 50%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Segmentation (ICS, 50%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 55,
+      "tech_profile": {
+        "themes": [
+          "middleware vulnerability",
+          "message injection"
+        ],
+        "products": [
+          "eProsima Fast DDS",
+          "Eclipse Cyclone DDS",
+          "RTI Connext",
+          "Eclipse Mosquitto",
+          "Apache Kafka",
+          "open62541"
+        ],
+        "technologies": [
+          "DDS",
+          "Fast DDS",
+          "Cyclone DDS",
+          "RTI Connext",
+          "MQTT",
+          "Mosquitto",
+          "Kafka",
+          "NMEA 0183",
+          "NMEA 2000",
+          "OPC UA",
+          "message bus"
+        ]
+      }
+    },
+    {
+      "id": "2.7",
+      "name": "Target Model",
+      "short_name": "Target Model",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Represents the deployed AI/ML model used in autonomous reasoning.",
+      "keywords": [
+        "ML model",
+        "model theft",
+        "model evasion"
+      ],
+      "component_class": {
+        "primary": "AI",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "2.2"
+      ],
+      "downstream": [
+        "2.2"
+      ],
+      "risk_summary": {
+        "risk_records": 22,
+        "distinct_threats": 21,
+        "max_residual_risk": 5.546,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Control Access to ML Models and Data in Production (ATLAS, 75%)",
+        "Limit Model Artifact Release (ATLAS, 50%)",
+        "Restrict Number of ML Model Queries (ATLAS, 50%)",
+        "Passive ML Output Obfuscation (ATLAS, 50%)",
+        "Verify ML Artifacts (ATLAS, 75%)",
+        "Validate ML Model (ATLAS, 50%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "AI Telemetry Logging (ATLAS, 25%)"
+      ],
+      "baseline_risk_record_count": 22,
+      "tech_profile": {
+        "themes": [
+          "model theft",
+          "model extraction",
+          "model inversion",
+          "backdoored model",
+          "model supply chain"
+        ],
+        "products": [
+          "Hugging Face",
+          "MLflow"
+        ],
+        "technologies": [
+          "model weights",
+          "Hugging Face",
+          "pickle",
+          "safetensors",
+          "model registry"
+        ]
+      }
+    },
+    {
+      "id": "2.8",
+      "name": "Training Data Asset",
+      "short_name": "Training Data",
+      "layer": "Layer 2",
+      "category": "Decision-Making and Autonomy",
+      "description": "Represents training data that supports AI/ML model development and updates.",
+      "keywords": [
+        "training data",
+        "data poisoning"
+      ],
+      "component_class": {
+        "primary": "AI",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "2.2"
+      ],
+      "downstream": [
+        "2.2"
+      ],
+      "risk_summary": {
+        "risk_records": 6,
+        "distinct_threats": 5,
+        "max_residual_risk": 5.066,
+        "above_threshold_6_37": 0
+      },
+      "baseline_mitigations": [
+        "Maintain AI Dataset Provenance (ATLAS, 75%)",
+        "Sanitize Training Data (ATLAS, 50%)",
+        "Control Access to ML Models and Data at Rest (ATLAS, 75%)",
+        "Verify ML Artifacts (ATLAS, 50%)",
+        "Require Authentication for Privileged Functions (EMB3D, 50%)",
+        "AI Bill of Materials (ATLAS, 25%)",
+        "AI Telemetry Logging (ATLAS, 25%)"
+      ],
+      "baseline_risk_record_count": 6,
+      "tech_profile": {
+        "themes": [
+          "data poisoning",
+          "dataset integrity",
+          "label manipulation"
+        ],
+        "products": [
+          "Label Studio",
+          "DVC"
+        ],
+        "technologies": [
+          "training dataset",
+          "data labelling",
+          "data lake"
+        ]
+      }
+    },
+    {
+      "id": "3.1",
+      "name": "Data Integration and Analysis Module",
+      "short_name": "Data Integration & Analysis",
+      "layer": "Layer 3",
+      "category": "Decision Inputs and Decision-Support Functions",
+      "description": "Aggregates and analyzes sensor, communication, and autonomy-related inputs into a unified operational picture.",
+      "keywords": [
+        "sensor fusion",
+        "data integration"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "AI"
+      },
+      "upstream": [
+        "1.3.1",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "1.4.5",
+        "2.1",
+        "2.4",
+        "2.6"
+      ],
+      "downstream": [
+        "3.2"
+      ],
+      "risk_summary": {
+        "risk_records": 21,
+        "distinct_threats": 19,
+        "max_residual_risk": 8.94,
+        "above_threshold_6_37": 3
+      },
+      "baseline_mitigations": [
+        "Adversarial Input Detection (ATLAS, 75%)",
+        "Use Multi-Modal Sensors (ATLAS, 75%)",
+        "Input Restoration (ATLAS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 21,
+      "tech_profile": {
+        "themes": [
+          "perception attack",
+          "sensor fusion spoofing"
+        ],
+        "products": [
+          "OpenCV",
+          "YOLO"
+        ],
+        "technologies": [
+          "sensor fusion",
+          "Kalman filter",
+          "perception pipeline",
+          "OpenCV",
+          "object detection"
+        ]
+      }
+    },
+    {
+      "id": "3.2",
+      "name": "Autonomous Navigation Decision Module",
+      "short_name": "Autonomous Nav Decision",
+      "layer": "Layer 3",
+      "category": "Decision Inputs and Decision-Support Functions",
+      "description": "Computes route adjustments, maneuvering choices, and navigational actions from integrated information.",
+      "keywords": [
+        "route planning",
+        "navigation decision"
+      ],
+      "component_class": {
+        "primary": "AI",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "1.4.1",
+        "1.4.7",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.3"
+      ],
+      "downstream": [
+        "3.4"
+      ],
+      "risk_summary": {
+        "risk_records": 21,
+        "distinct_threats": 19,
+        "max_residual_risk": 10.204,
+        "above_threshold_6_37": 1
+      },
+      "baseline_mitigations": [
+        "Adversarial Input Detection (ATLAS, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Formal Methods Verification of Critical Functionality Implementation (EMB3D, 75%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Require Authentication for Privileged Functions (EMB3D, 50%)",
+        "AI Telemetry Logging (ATLAS, 25%)"
+      ],
+      "baseline_risk_record_count": 21,
+      "tech_profile": {
+        "themes": [
+          "route manipulation",
+          "planner attack"
+        ],
+        "products": [],
+        "technologies": [
+          "route planning",
+          "COLREG compliance logic",
+          "motion planning"
+        ]
+      }
+    },
+    {
+      "id": "3.3",
+      "name": "Navigation Support and Situational Awareness Module",
+      "short_name": "Nav Support & SA",
+      "layer": "Layer 3",
+      "category": "Decision Inputs and Decision-Support Functions",
+      "description": "Maintains situational awareness by interpreting multiple navigation-related inputs.",
+      "keywords": [
+        "situational awareness",
+        "COLREG"
+      ],
+      "component_class": {
+        "primary": "Embedded",
+        "secondary": "ICS"
+      },
+      "upstream": [
+        "1.3.2",
+        "1.3.3",
+        "1.4.1",
+        "1.4.6"
+      ],
+      "downstream": [
+        "3.2"
+      ],
+      "risk_summary": {
+        "risk_records": 62,
+        "distinct_threats": 55,
+        "max_residual_risk": 8.215,
+        "above_threshold_6_37": 2
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Redundancy of Service (ICS, 50%)",
+        "Authenticate Network Messages (EMB3D, 75%)",
+        "Network Timestamps (EMB3D, 50%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 62,
+      "tech_profile": {
+        "themes": [
+          "track injection",
+          "ghost targets"
+        ],
+        "products": [],
+        "technologies": [
+          "situational awareness",
+          "target tracking",
+          "track fusion"
+        ]
+      }
+    },
+    {
+      "id": "3.4",
+      "name": "Collision Avoidance System",
+      "short_name": "Collision Avoidance",
+      "layer": "Layer 3",
+      "category": "Decision Inputs and Decision-Support Functions",
+      "description": "Identifies hazards and generates avoidance actions to maintain safe vessel operation.",
+      "keywords": [
+        "collision avoidance",
+        "COLREG"
+      ],
+      "component_class": {
+        "primary": "ICS",
+        "secondary": "Embedded"
+      },
+      "upstream": [
+        "3.2"
+      ],
+      "downstream": [
+        "1.2.1",
+        "1.2.5"
+      ],
+      "risk_summary": {
+        "risk_records": 73,
+        "distinct_threats": 65,
+        "max_residual_risk": 11.577,
+        "above_threshold_6_37": 9
+      },
+      "baseline_mitigations": [
+        "Validate Program Inputs (ICS, 50%)",
+        "Safety Instrumented Systems (ICS, 75%)",
+        "Network Request Processing Limits (EMB3D, 50%)",
+        "Watchdog Timers (ICS, 25%)",
+        "Runtime System Integrity Checking (EMB3D, 50%)",
+        "Require Authentication for Privileged Functions (EMB3D, 50%)",
+        "Security-relevant Auditing and Logging (EMB3D, 25%)"
+      ],
+      "baseline_risk_record_count": 73,
+      "tech_profile": {
+        "themes": [
+          "sensor spoofing impact",
+          "collision avoidance manipulation"
+        ],
+        "products": [],
+        "technologies": [
+          "collision avoidance algorithm",
+          "COLREG"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "1.3.4",
+      "to": "1.3.1",
+      "relation": "Provides positioning input to",
+      "notes": "Supports route awareness and positioning fusion by providing GNSS/GPS positioning data to the navigation data integration function."
+    },
+    {
+      "from": "1.3.2",
+      "to": "1.3.1",
+      "relation": "Provides vessel identity and traffic-awareness input to",
+      "notes": "Provides AIS-based vessel identity and traffic-awareness data to support navigation integration and situational picture construction."
+    },
+    {
+      "from": "1.3.5",
+      "to": "1.3.1",
+      "relation": "Provides chart and route-planning data to",
+      "notes": "Provides electronic chart and route-planning data to support route planning and chart-based navigation awareness."
+    },
+    {
+      "from": "1.3.3",
+      "to": "3.3",
+      "relation": "Provides obstacle detection and tracking input to",
+      "notes": "Provides obstacle detection and target-tracking information to support situational awareness and hazard interpretation."
+    },
+    {
+      "from": "1.4.2",
+      "to": "3.1",
+      "relation": "Provides environmental sensing input to",
+      "notes": "Provides environmental sensing data to support perception, local awareness, and sensor fusion in the data integration and analysis process."
+    },
+    {
+      "from": "1.4.3",
+      "to": "3.1",
+      "relation": "Provides underwater and environmental sensing input to",
+      "notes": "Provides underwater and environmental sensing data to support environmental perception and integrated situational analysis."
+    },
+    {
+      "from": "1.4.4",
+      "to": "3.1",
+      "relation": "Provides low-visibility sensing input to",
+      "notes": "Provides low-visibility and night-time sensing data to support perception and awareness in degraded visibility conditions."
+    },
+    {
+      "from": "1.4.5",
+      "to": "3.1",
+      "relation": "Provides environmental and weather data to",
+      "notes": "Provides weather and environmental data used for navigation planning, operational awareness, and downstream decision-support functions."
+    },
+    {
+      "from": "1.4.6",
+      "to": "3.3",
+      "relation": "Provides depth and environment data to",
+      "notes": "Provides depth and environmental information to support safe navigation awareness and interpretation of the vessel’s surroundings."
+    },
+    {
+      "from": "1.4.1",
+      "to": "3.3",
+      "relation": "Provides heading reference to",
+      "notes": "Provides directional and heading-reference information to support situational interpretation and navigation awareness."
+    },
+    {
+      "from": "1.4.7",
+      "to": "3.2",
+      "relation": "Provides vessel motion-state input to",
+      "notes": "Provides heading and speed information used by the autonomous navigation decision process for maneuvering and route execution."
+    },
+    {
+      "from": "1.3.1",
+      "to": "3.1",
+      "relation": "Provides integrated navigation inputs to",
+      "notes": "Transfers integrated navigation data from GNSS, AIS, ENC, RADAR, and related sources toward higher decision-support and data-fusion functions."
+    },
+    {
+      "from": "1.1.3",
+      "to": "1.1.1",
+      "relation": "Provides ship-to-shore communication to",
+      "notes": "Supports long-range ship-to-shore communication and connectivity between the autonomous vessel and remote supervision functions."
+    },
+    {
+      "from": "1.1.4",
+      "to": "1.1.2",
+      "relation": "Provides radio communication to",
+      "notes": "Supports maritime coordination and radio-frequency exchanges with traffic-service related communication functions."
+    },
+    {
+      "from": "1.1.2",
+      "to": "2.4",
+      "relation": "Provides external traffic-service data to",
+      "notes": "Transfers external traffic-service information into the decision-making and autonomy layer for use in vessel reasoning."
+    },
+    {
+      "from": "1.1.1",
+      "to": "2.5",
+      "relation": "Provides supervisory communication to",
+      "notes": "Supports remote supervision and intervention by connecting RCC communication with the human override control interface."
+    },
+    {
+      "from": "1.1.5",
+      "to": "1.1.1",
+      "relation": "Provides safety and emergency communication to",
+      "notes": "Supports a safety-critical emergency communication path connected to remote supervision and communication functions."
+    },
+    {
+      "from": "2.5",
+      "to": "2.1",
+      "relation": "Provides override instructions to",
+      "notes": "Represents the human or supervisory intervention path that can influence autonomous decision-making during critical or safety-relevant situations."
+    },
+    {
+      "from": "2.6",
+      "to": "2.1",
+      "relation": "Transfers trusted inter-layer data to",
+      "notes": "Provides trusted internal data exchange to support autonomous reasoning and decision-making processes."
+    },
+    {
+      "from": "2.2",
+      "to": "2.1",
+      "relation": "Refines and supports reasoning of",
+      "notes": "Represents the adaptive AI/ML support relationship that assists autonomous reasoning, prediction, and decision refinement."
+    },
+    {
+      "from": "2.3",
+      "to": "2.1",
+      "relation": "Provides feedback refinement to",
+      "notes": "Supports continuous decision adjustment by feeding operational feedback into the autonomous decision-making process."
+    },
+    {
+      "from": "2.7",
+      "to": "2.2",
+      "relation": "Provides deployed AI model to",
+      "notes": "Represents the deployed AI/ML model used by the machine learning and adaptive algorithm module during autonomous reasoning."
+    },
+    {
+      "from": "2.8",
+      "to": "2.2",
+      "relation": "Provides training and adaptation data to",
+      "notes": "Represents the training or adaptation data source used to support AI/ML model development, validation, or updates."
+    },
+    {
+      "from": "2.1",
+      "to": "3.2",
+      "relation": "Provides route and control reasoning to",
+      "notes": "Transforms autonomy-layer reasoning outputs into navigation decisions, route adjustments, and maneuvering choices."
+    },
+    {
+      "from": "2.6",
+      "to": "3.1",
+      "relation": "Transfers integrated internal data to",
+      "notes": "Supports data continuity between autonomy-layer processing and decision-support data integration."
+    },
+    {
+      "from": "2.2",
+      "to": "3.2",
+      "relation": "Supports navigation decision-making of",
+      "notes": "Provides AI-assisted prediction, adaptation, or decision-refinement support to autonomous navigation decisions."
+    },
+    {
+      "from": "2.4",
+      "to": "3.1",
+      "relation": "Provides traffic-management context to",
+      "notes": "Transfers external traffic-management context into the fused operational picture used by downstream decision-support functions."
+    },
+    {
+      "from": "3.1",
+      "to": "3.2",
+      "relation": "Provides fused operational picture to",
+      "notes": "Provides the fused operational picture used for route adjustment, maneuvering decisions, and autonomous navigation actions."
+    },
+    {
+      "from": "3.3",
+      "to": "3.2",
+      "relation": "Provides situational interpretation to",
+      "notes": "Provides situational awareness and navigation-context interpretation to support autonomous navigation judgment."
+    },
+    {
+      "from": "3.2",
+      "to": "3.4",
+      "relation": "Provides maneuvering decisions to",
+      "notes": "Provides route and maneuvering decisions that support hazard-aware action planning in the collision avoidance function."
+    },
+    {
+      "from": "3.4",
+      "to": "1.2.5",
+      "relation": "Sends steering-related actions to",
+      "notes": "Represents the safety-critical steering actuation path from collision avoidance to steering execution."
+    },
+    {
+      "from": "3.4",
+      "to": "1.2.1",
+      "relation": "Sends propulsion-related actions to",
+      "notes": "Represents the safety-critical propulsion actuation path from collision avoidance to engine control."
+    },
+    {
+      "from": "1.2.1",
+      "to": "1.2.4",
+      "relation": "Controls propulsion behavior of",
+      "notes": "Represents the operational control path where the engine control mechanism influences propulsion behavior."
+    },
+    {
+      "from": "1.3.2",
+      "to": "3.3",
+      "relation": "Provides traffic-awareness input to",
+      "notes": "Provides AIS-based traffic-awareness information to support situational awareness and vessel-context interpretation."
+    },
+    {
+      "from": "1.2.3",
+      "to": "2.3",
+      "relation": "Provides steering-state feedback to",
+      "notes": "Provides steering-state feedback used by the feedback control module for control adjustment and monitoring."
+    },
+    {
+      "from": "1.4.1",
+      "to": "3.2",
+      "relation": "Provides heading reference to",
+      "notes": "Provides directional and heading-reference information used by autonomous navigation decision-making."
+    },
+    {
+      "from": "2.1",
+      "to": "3.1",
+      "relation": "Provides feedback context to",
+      "notes": "Supports coordination between autonomy-layer reasoning and the fused operational picture used by decision-support functions."
+    },
+    {
+      "from": "2.2",
+      "to": "2.7",
+      "relation": "Uses",
+      "notes": "Represents the machine learning module using the deployed target model during autonomous reasoning and adaptation."
+    },
+    {
+      "from": "2.2",
+      "to": "2.8",
+      "relation": "Uses training and adaptation data from",
+      "notes": "Represents the machine learning module using training or adaptation data for model development, validation, or updates."
+    },
+    {
+      "from": "1.2.1",
+      "to": "1.2.2",
+      "relation": "Controls propulsion actuation of",
+      "notes": "Represents the propulsion actuation path where the engine control mechanism influences the controllable pitch propeller for vessel maneuvering and propulsion behavior."
+    },
+    {
+      "from": "1.3.3",
+      "to": "1.3.1",
+      "relation": "Provides obstacle and tracking input to",
+      "notes": "Provides obstacle detection and target-tracking data to support integrated navigation awareness and route-planning context."
+    }
+  ]
+}

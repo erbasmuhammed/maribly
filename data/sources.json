@@ -1,0 +1,1192 @@
+[
+  {
+    "name": "AI Incident Database",
+    "kind": "rss",
+    "url": "https://incidentdatabase.ai/rss.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "Alias Robotics RVD issues",
+    "kind": "rss",
+    "url": "https://github.com/aliasrobotics/RVD/issues.atom",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": false
+  },
+  {
+    "name": "arXiv — adversarial attacks on autonomous ships",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all:adversarial+OR+all:spoofing+OR+all:attack%29+AND+%28all:%22autonomous+ship%22+OR+all:%22maritime+autonomous+surface%22+OR+all:vessel+OR+all:AIS+OR+all:GNSS+OR+all:%22sensor+fusion%22%29&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Australian Cyber Security Centre alerts",
+    "kind": "rss",
+    "url": "https://www.cyber.gov.au/rss/alerts",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": false
+  },
+  {
+    "name": "BleepingComputer",
+    "kind": "rss",
+    "url": "https://www.bleepingcomputer.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Canadian Centre for Cyber Security",
+    "kind": "rss",
+    "url": "https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=en",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "CERT-EU security advisories",
+    "kind": "rss",
+    "url": "https://cert.europa.eu/publications/security-advisories-rss",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "CERT-FR (ANSSI)",
+    "kind": "rss",
+    "url": "https://www.cert.ssi.gouv.fr/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "CERT/CC vulnerability notes",
+    "kind": "rss",
+    "url": "https://www.kb.cert.org/vuls/atomfeed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "Check Point Research",
+    "kind": "rss",
+    "url": "https://research.checkpoint.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "CISA Alerts",
+    "kind": "rss",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "CISA all cybersecurity advisories",
+    "kind": "rss",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 6,
+    "category": "Government · CERT",
+    "enabled": true
+  },
+  {
+    "name": "CISA Cybersecurity Advisories",
+    "kind": "rss",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "CISA ICS advisories",
+    "kind": "rss",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+    "fallback_url": "https://api.github.com/repos/cisagov/CSAF/contents/csaf_files/OT/white",
+    "content_policy": "full",
+    "schedule_hours": 6,
+    "category": "Government · CERT",
+    "enabled": true
+  },
+  {
+    "name": "CISA Known Exploited Vulnerabilities",
+    "kind": "cisa_kev",
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 6,
+    "category": "Vulnerabilities",
+    "enabled": true
+  },
+  {
+    "name": "CISA Vulnerability bulletins",
+    "kind": "rss",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/bulletins.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 24,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "Cisco Talos",
+    "kind": "rss",
+    "url": "https://blog.talosintelligence.com/rss/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Claroty Team82",
+    "kind": "rss",
+    "url": "https://www.claroty.com/team82/research",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "D · ICS / OT security",
+    "enabled": false
+  },
+  {
+    "name": "CyberOwl blog",
+    "kind": "rss",
+    "url": "https://cyberowl.io/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "CyberScoop",
+    "kind": "rss",
+    "url": "https://cyberscoop.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Dark Reading",
+    "kind": "rss",
+    "url": "https://www.darkreading.com/rss.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Dragos blog",
+    "kind": "rss",
+    "url": "https://www.dragos.com/blog",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "D · ICS / OT security",
+    "enabled": false
+  },
+  {
+    "name": "Dualog blog",
+    "kind": "rss",
+    "url": "https://www.dualog.com/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "ENISA news",
+    "kind": "rss",
+    "url": "https://www.enisa.europa.eu/news/rss",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 24,
+    "category": "A · Government / CERT",
+    "enabled": false
+  },
+  {
+    "name": "ESET WeLiveSecurity",
+    "kind": "rss",
+    "url": "https://www.welivesecurity.com/en/rss/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Forescout blog",
+    "kind": "rss",
+    "url": "https://www.forescout.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "D · ICS / OT security",
+    "enabled": true
+  },
+  {
+    "name": "gCaptain",
+    "kind": "rss",
+    "url": "https://gcaptain.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "Maritime news",
+    "enabled": true
+  },
+  {
+    "name": "GitHub Security Advisories — AI/autonomy stack",
+    "kind": "ghsa",
+    "url": "https://api.github.com/advisories",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "Vulnerabilities · L2/L3 stack",
+    "enabled": true
+  },
+  {
+    "name": "Google Cloud Threat Intelligence",
+    "kind": "rss",
+    "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "GPS World",
+    "kind": "rss",
+    "url": "https://www.gpsworld.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "C · GNSS / PNT / RF",
+    "enabled": false
+  },
+  {
+    "name": "Hellenic Shipping News",
+    "kind": "rss",
+    "url": "https://www.hellenicshippingnews.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": false
+  },
+  {
+    "name": "Help Net Security",
+    "kind": "rss",
+    "url": "https://www.helpnetsecurity.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "HiddenLayer blog",
+    "kind": "rss",
+    "url": "https://www.hiddenlayer.com/innovation-hub/research",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": false
+  },
+  {
+    "name": "Industrial Cyber",
+    "kind": "rss",
+    "url": "https://industrialcyber.co/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "D · ICS / OT security",
+    "enabled": true
+  },
+  {
+    "name": "Infosecurity Magazine",
+    "kind": "rss",
+    "url": "https://www.infosecurity-magazine.com/rss/news/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Inside GNSS",
+    "kind": "rss",
+    "url": "https://insidegnss.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "C · GNSS / PNT / RF",
+    "enabled": true
+  },
+  {
+    "name": "MARAD MSCI advisories",
+    "kind": "marad",
+    "url": "https://www.maritime.dot.gov/msci-advisories",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 24,
+    "category": "Government · maritime",
+    "enabled": true
+  },
+  {
+    "name": "MARAD MSCI alerts",
+    "kind": "marad",
+    "url": "https://www.maritime.dot.gov/msci-alerts",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 24,
+    "category": "Government · maritime",
+    "enabled": true
+  },
+  {
+    "name": "Marine Log",
+    "kind": "rss",
+    "url": "https://www.marinelog.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": false
+  },
+  {
+    "name": "MarineLink",
+    "kind": "rss",
+    "url": "https://www.marinelink.com/news/rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Marlink news",
+    "kind": "rss",
+    "url": "https://marlink.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": false
+  },
+  {
+    "name": "Microsoft Security Blog",
+    "kind": "rss",
+    "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "MITRE knowledge base (ATT&CK / ATLAS / EMB3D)",
+    "kind": "kb",
+    "url": "https://github.com/mitre-attack/attack-stix-data",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 168,
+    "category": "Knowledge base (incl. ATLAS)",
+    "enabled": true
+  },
+  {
+    "name": "MS-ISAC advisories",
+    "kind": "rss",
+    "url": "https://www.cisecurity.org/feed/advisories",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "NGA MSI navigational warnings (GNSS)",
+    "kind": "nga_msi",
+    "url": "https://msi.nga.mil/api/publications/broadcast-warn?output=json&status=active",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "GNSS / navigation warnings",
+    "enabled": true
+  },
+  {
+    "name": "Nozomi Networks blog",
+    "kind": "rss",
+    "url": "https://www.nozominetworks.com/blog",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "D · ICS / OT security",
+    "enabled": false
+  },
+  {
+    "name": "NVD CVE API — AI/autonomy stack",
+    "kind": "nvd_stack",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 24,
+    "category": "Vulnerabilities · L2/L3 stack",
+    "enabled": true
+  },
+  {
+    "name": "NVD CVE API 2.0",
+    "kind": "nvd",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 6,
+    "category": "Vulnerabilities",
+    "enabled": true
+  },
+  {
+    "name": "Offshore Energy",
+    "kind": "rss",
+    "url": "https://www.offshore-energy.biz/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "OWASP GenAI news",
+    "kind": "rss",
+    "url": "https://genai.owasp.org/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "Pen Test Partners blog",
+    "kind": "rss",
+    "url": "https://www.pentestpartners.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "SAFETY4SEA",
+    "kind": "rss",
+    "url": "https://safety4sea.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": false
+  },
+  {
+    "name": "SANS ICS blog",
+    "kind": "rss",
+    "url": "https://www.sans.org/blog",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "D · ICS / OT security",
+    "enabled": false
+  },
+  {
+    "name": "SANS ISC",
+    "kind": "rss",
+    "url": "https://isc.sans.edu/rssfeed.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Seatrade Maritime News",
+    "kind": "rss",
+    "url": "https://www.seatrade-maritime.com/rss.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Securelist",
+    "kind": "rss",
+    "url": "https://securelist.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "SecurityWeek",
+    "kind": "rss",
+    "url": "https://www.securityweek.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "SentinelLabs",
+    "kind": "rss",
+    "url": "https://www.sentinelone.com/labs/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Sophos Threat Research",
+    "kind": "rss",
+    "url": "https://www.sophos.com/en-us/category/threat-research/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Splash247",
+    "kind": "rss",
+    "url": "https://splash247.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "The DFIR Report",
+    "kind": "rss",
+    "url": "https://thedfirreport.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "The Hacker News",
+    "kind": "rss",
+    "url": "https://feeds.feedburner.com/TheHackersNews",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "The Maritime Executive",
+    "kind": "rss",
+    "url": "https://maritime-executive.com/articles.rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "Maritime news",
+    "enabled": true
+  },
+  {
+    "name": "The Record",
+    "kind": "rss",
+    "url": "https://therecord.media/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Trail of Bits blog",
+    "kind": "rss",
+    "url": "https://blog.trailofbits.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "UK NCSC news",
+    "kind": "rss",
+    "url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "UK NCSC threat reports",
+    "kind": "rss",
+    "url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+    "fallback_url": null,
+    "content_policy": "full",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "Unit 42",
+    "kind": "rss",
+    "url": "https://unit42.paloaltonetworks.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Zero Day Initiative published",
+    "kind": "rss",
+    "url": "https://www.zerodayinitiative.com/rss/published/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "D · ICS / OT security",
+    "enabled": true
+  },
+  {
+    "name": "arXiv — maritime cyber security",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=all:maritime+AND+%28all:cybersecurity+OR+all:%22cyber+attack%22+OR+all:spoofing+OR+all:intrusion+OR+all:vulnerability%29&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "arXiv — GNSS / AIS spoofing and jamming",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=abs:%22GNSS+spoofing%22+OR+abs:%22GPS+spoofing%22+OR+abs:%22AIS+spoofing%22+OR+abs:%22GNSS+jamming%22+OR+abs:%22GPS+jamming%22&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "arXiv — autonomous vehicle, drone and robot security",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28abs:%22autonomous+vehicle%22+OR+abs:%22autonomous+driving%22+OR+abs:robot+OR+abs:drone+OR+abs:unmanned+OR+abs:%22sensor+fusion%22+OR+abs:lidar%29&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "arXiv — attacks on ML systems (ATLAS)",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28abs:%22data+poisoning%22+OR+abs:backdoor+OR+abs:%22adversarial+example%22+OR+abs:%22prompt+injection%22+OR+abs:%22model+extraction%22+OR+abs:%22membership+inference%22%29&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "arXiv — industrial control and embedded security",
+    "kind": "arxiv",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28abs:%22industrial+control%22+OR+abs:PLC+OR+abs:SCADA+OR+abs:firmware+OR+abs:%22cyber-physical%22%29&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Peer-reviewed — maritime cyber security",
+    "kind": "openalex",
+    "url": "https://api.openalex.org/works?search=%28maritime+OR+ship+OR+vessel+OR+shipping+OR+port%29+AND+%28cybersecurity+OR+%22cyber+security%22+OR+%22cyber+attack%22+OR+cyberattack+OR+intrusion+OR+malware%29&filter=type%3Aarticle%7Creview%2Cprimary_location.source.type%3Ajournal%7Cconference",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Peer-reviewed — GNSS / AIS spoofing and jamming",
+    "kind": "openalex",
+    "url": "https://api.openalex.org/works?search=%22GNSS+spoofing%22+OR+%22GPS+spoofing%22+OR+%22AIS+spoofing%22+OR+%22GNSS+jamming%22+OR+%22GPS+jamming%22+OR+%22AIS+jamming%22&filter=type%3Aarticle%7Creview%2Cprimary_location.source.type%3Ajournal%7Cconference",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Peer-reviewed — autonomous ship security",
+    "kind": "openalex",
+    "url": "https://api.openalex.org/works?search=%28%22autonomous+ship%22+OR+%22autonomous+vessel%22+OR+%22maritime+autonomous+surface+ship%22+OR+%22unmanned+surface+vehicle%22+OR+%22remote+operation+centre%22%29+AND+%28security+OR+attack+OR+spoofing+OR+adversarial%29&filter=type%3Aarticle%7Creview%2Cprimary_location.source.type%3Ajournal%7Cconference",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Peer-reviewed — ship OT and navigation system security",
+    "kind": "openalex",
+    "url": "https://api.openalex.org/works?search=%28ship+OR+vessel+OR+maritime+OR+port%29+AND+%28%22industrial+control%22+OR+SCADA+OR+PLC+OR+%22operational+technology%22+OR+%22cyber-physical%22+OR+ECDIS+OR+NMEA%29+AND+%28attack+OR+vulnerability+OR+security%29&filter=type%3Aarticle%7Creview%2Cprimary_location.source.type%3Ajournal%7Cconference",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Peer-reviewed — attacks on autonomous perception and ML",
+    "kind": "openalex",
+    "url": "https://api.openalex.org/works?search=%28%22adversarial+attack%22+OR+%22data+poisoning%22+OR+backdoor+OR+spoofing%29+AND+%28%22autonomous+driving%22+OR+%22autonomous+vehicle%22+OR+%22sensor+fusion%22+OR+lidar+OR+%22object+detection%22+OR+%22unmanned+aerial%22%29&filter=type%3Aarticle%7Creview%2Cprimary_location.source.type%3Ajournal%7Cconference",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Semantic Scholar — maritime cyber security",
+    "kind": "semantic_scholar",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28maritime+%7C+ship+%7C+ships+%7C+vessel+%7C+vessels+%7C+shipping+%7C+seaport+%7C+seaports+%7C+offshore+%7C+naval+%7C+ECDIS%29+%2B+%28cybersecurity+%7C+%22cyber+security%22+%7C+%22cyber+attack%22+%7C+%22cyber+attacks%22+%7C+cyberattack+%7C+cyberattacks+%7C+%22cyber-attack%22+%7C+%22cyber+resilience%22+%7C+%22cyber+risk%22%29&match=maritime%7Cship%7Cvessel%7Cshipping%7Cseafar%7Cseaport%7Charbo%7Coffshore%7Cnaval%7Cmarine%7Cecdis%7Cnmea%3Bcyber%7Cspoof%7Cjamming%7Cintrusion%7Cmalware%7Cransomware%7Cvulnerab%7Chack%7Cattacker%7Cadversarial%7Cphishing%7Cthreat+actor",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Semantic Scholar — autonomous ship security",
+    "kind": "semantic_scholar",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22autonomous+ship%22+%7C+%22autonomous+ships%22+%7C+%22autonomous+vessel%22+%7C+%22autonomous+vessels%22+%7C+%22autonomous+surface%22+%7C+%22unmanned+surface%22+%7C+%22uncrewed+surface%22+%7C+%22maritime+autonomous%22+%7C+%22remote+operation+centre%22+%7C+%22remote+control+centre%22+%7C+%22remotely+operated+ship%22%29+%2B+%28security+%7C+attack+%7C+attacks+%7C+spoofing+%7C+adversarial+%7C+cyber+%7C+cybersecurity+%7C+jamming%29&match=autonomous+ship%7Cautonomous+vessel%7Cautonomous+surface%7Cautonomous+maritime%7Cmaritime+autonomous%7Cunmanned+surface%7Cuncrewed+surface%7Cremote+operation+cent%7Cremote+control+cent%7Cremotely+operated+ship%7Cunmanned+ship%7Ccrewless%3Bcyber%7Cspoof%7Cjamming%7Cintrusion%7Cmalware%7Cransomware%7Cvulnerab%7Chack%7Cattacker%7Cadversarial%7Cphishing%7Cthreat+actor%7Csecur",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Crossref — maritime cyber security",
+    "kind": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=maritime+ship+vessel+shipping+cybersecurity+cyber+attack&filter=type%3Ajournal-article%2Ctype%3Aproceedings-article&match=maritime%7Cship%7Cvessel%7Cshipping%7Cseafar%7Cseaport%7Charbo%7Coffshore%7Cnaval%7Cmarine%7Cecdis%7Cnmea%3Bcyber%7Cspoof%7Cjamming%7Cintrusion%7Cmalware%7Cransomware%7Cvulnerab%7Chack%7Cattacker%7Cadversarial%7Cphishing%7Cthreat+actor",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Crossref — autonomous ship security",
+    "kind": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=autonomous+ship+vessel+unmanned+surface+security+cyber+attack+spoofing&filter=type%3Ajournal-article%2Ctype%3Aproceedings-article&match=autonomous+ship%7Cautonomous+vessel%7Cautonomous+surface%7Cautonomous+maritime%7Cmaritime+autonomous%7Cunmanned+surface%7Cuncrewed+surface%7Cremote+operation+cent%7Cremote+control+cent%7Cremotely+operated+ship%7Cunmanned+ship%7Ccrewless%3Bcyber%7Cspoof%7Cjamming%7Cintrusion%7Cmalware%7Cransomware%7Cvulnerab%7Chack%7Cattacker%7Cadversarial%7Cphishing%7Cthreat+actor%7Csecur",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "G · Academic papers",
+    "enabled": true
+  },
+  {
+    "name": "Embrace The Red",
+    "kind": "rss",
+    "url": "https://embracethered.com/blog/index.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "Simon Willison — prompt injection",
+    "kind": "rss",
+    "url": "https://simonwillison.net/tags/prompt-injection.atom",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "Resilient Navigation and Timing Foundation",
+    "kind": "rss",
+    "url": "https://rntfnd.org/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "C · GNSS / PNT / RF",
+    "enabled": true
+  },
+  {
+    "name": "Windward blog",
+    "kind": "rss",
+    "url": "https://windward.ai/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "SeaBits",
+    "kind": "rss",
+    "url": "https://seabits.com/rss/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Orca AI — maritime AI",
+    "kind": "rss",
+    "url": "https://www.orca-ai.io/category/maritime-ai/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "F · AI / ML / autonomy",
+    "enabled": true
+  },
+  {
+    "name": "Marine Technology News",
+    "kind": "rss",
+    "url": "https://www.marinetechnologynews.com/rss/news",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Ship Technology",
+    "kind": "rss",
+    "url": "https://www.ship-technology.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "The Maritime Standard — technology",
+    "kind": "rss",
+    "url": "https://www.themaritimestandard.com/category/technology/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Security Affairs",
+    "kind": "rss",
+    "url": "https://securityaffairs.com/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Kaspersky ICS CERT",
+    "kind": "rss",
+    "url": "https://ics-cert.kaspersky.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "D · ICS / OT security",
+    "enabled": true
+  },
+  {
+    "name": "EMSA news",
+    "kind": "rss",
+    "url": "https://www.emsa.europa.eu/newsroom/latest-news.feed?type=rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Riviera — cyber security",
+    "kind": "rss",
+    "url": "https://www.rivieramm.com/Syndication/DF.cfm?f=26&ft=10",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Riviera — navigation",
+    "kind": "rss",
+    "url": "https://www.rivieramm.com/Syndication/DF.cfm?f=17&ft=10",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Marine Insight",
+    "kind": "rss",
+    "url": "https://www.marineinsight.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Siemens ProductCERT advisories",
+    "kind": "rss",
+    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "D · ICS / OT security",
+    "enabled": true
+  },
+  {
+    "name": "RIA / CERT-EE (Estonia) news",
+    "kind": "rss",
+    "url": "https://www.ria.ee/en/rss-feeds/rss.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "NCSC-NL security advisories",
+    "kind": "rss",
+    "url": "https://advisories.ncsc.nl/rss/advisories",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "A · Government / CERT",
+    "enabled": true
+  },
+  {
+    "name": "Recorded Future blog",
+    "kind": "rss",
+    "url": "https://www.recordedfuture.com/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "CrowdStrike blog",
+    "kind": "rss",
+    "url": "https://www.crowdstrike.com/en-us/blog/feed",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "Proofpoint Threat Insight",
+    "kind": "rss",
+    "url": "https://www.proofpoint.com/us/threat-insight-blog.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "E · General threat research",
+    "enabled": true
+  },
+  {
+    "name": "ransomware.live — maritime and logistics claims",
+    "kind": "ransomware_live",
+    "url": "https://api.ransomware.live/v2/recentvictims?activity=Transportation%7CLogistics%7CMaritime&match=maritime%7Cmarine%7Cshipping%7Cship%7Cvessel%7Cport%7Charbo%7Cterminal%7Cfreight%7Coffshore%7Ctanker%7Ccontainer%7Cseafar%7Cnaval%7Cferry%7Cferries%7Ccruise%7Cstevedor%7Clogistic",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "H · Ransomware claims (unverified)",
+    "enabled": true
+  },
+  {
+    "name": "RansomLook — maritime claims",
+    "kind": "ransomlook",
+    "url": "https://ransomlook.io/api/last/3?match=maritime%7Cmarine%7Cshipping%7Cshipyard%7Cvessel%7Cseaport%7Cport%20of%7Cport%20authority%7Charbo%7Cterminal%7Cferry%7Cferries%7Ccruise%7Cstevedor%7Ctanker%7Coffshore%7Cnaval%7Cseafar%7Cfreight%20forward%7Cchartering",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "H · Ransomware claims (unverified)",
+    "enabled": true
+  },
+  {
+    "name": "AlienVault OTX — maritime pulses",
+    "kind": "otx",
+    "url": "https://otx.alienvault.com/api/v1/search/pulses?q=maritime%7Cshipping%7Cvessel%7Cport%20authority%7Cnaval%7Coffshore",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "I · Threat intelligence sharing",
+    "enabled": true
+  },
+  {
+    "name": "NORMA Cyber",
+    "kind": "rss",
+    "url": "https://www.normacyber.no/news?format=rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Maritime InfoSec",
+    "kind": "rss",
+    "url": "https://maritimeinfosec.org/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "CYTUR",
+    "kind": "rss",
+    "url": "https://cytur.net/en/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Dryad Global · Channel 16 cyber security",
+    "kind": "rss",
+    "url": "https://channel16.dryadglobal.com/tag/cyber-security/rss.xml",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 12,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Ship Management International",
+    "kind": "rss",
+    "url": "https://www.shipmanagementinternational.com/news?format=rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Maritime Professional",
+    "kind": "rss",
+    "url": "https://www.maritimeprofessional.com/news/rss",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Insurance Marine News",
+    "kind": "rss",
+    "url": "https://insurancemarinenews.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Shipping Telegraph",
+    "kind": "rss",
+    "url": "https://shippingtelegraph.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Container News",
+    "kind": "rss",
+    "url": "https://container-news.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "The Loadstar",
+    "kind": "rss",
+    "url": "https://theloadstar.com/feed/",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 6,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "Traficom · Maritime transport",
+    "kind": "rss",
+    "url": "https://www.traficom.fi/feed/rss/en/254",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "B · Maritime",
+    "enabled": true
+  },
+  {
+    "name": "UK Maritime and Coastguard Agency · GNSS",
+    "kind": "rss",
+    "url": "https://www.gov.uk/search/guidance-and-regulation.atom?organisations%5B%5D=maritime-and-coastguard-agency&keywords=GNSS",
+    "fallback_url": null,
+    "content_policy": "summary",
+    "schedule_hours": 24,
+    "category": "C · GNSS / PNT / RF",
+    "enabled": true
+  }
+]

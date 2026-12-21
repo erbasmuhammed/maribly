@@ -1,0 +1,75 @@
+{
+  "schema": "maribly-repro-selection/1",
+  "note": "Items chosen from the production export of 2026-10-20 (511 analysed reports). Only public-domain or CC0 sources are eligible. Items are chosen to exercise each deterministic rule, not to be representative of the corpus; no statistic may be computed from this set. Dataset 1.1.0 replaced CISA joint advisory AA25-343A (dataset 1.0.0, item 02) because it is co-sealed by non-U.S. partner agencies whose rights in the text are not established; the production record is unchanged.",
+  "items": [
+    {
+      "slug": "01-cisa-icsa-26-265-01-lwip-mqtt",
+      "report_id": "ca8ff5d4-4194-4381-9701-dcb926aae163",
+      "purpose": "ICS advisory; Enterprise technique covered through an ICS equivalent and an EMB3D threat absent from the baseline (the lwIP/MQTT fixture named in roadmap.md)"
+    },
+    {
+      "slug": "02-arxiv-2610-06258-satbleed",
+      "report_id": "f4904895-46e2-44c9-91ed-a29c503641cb",
+      "purpose": "arXiv abstract on satellite communication modules; an Enterprise technique covered through a same-name ICS equivalent while the model proposed a different ICS technique (kept for review only)"
+    },
+    {
+      "slug": "03-cisa-icsa-26-288-02-eseecloud",
+      "report_id": "aa9278b3-ee11-4de4-a299-7f94d84bc969",
+      "purpose": "ICS advisory with CVEs checked against NVD; already-modelled and new-for-component findings"
+    },
+    {
+      "slug": "04-cisa-icsa-26-286-01-ignition",
+      "report_id": "4bcf9ec7-e902-40f5-9642-46e835162e64",
+      "purpose": "Enterprise-only techniques without a component mapping (control case); one model-proposed ICS equivalent (T1059 -> T0807) has no established equivalence"
+    },
+    {
+      "slug": "05-nvd-cve-2026-55093",
+      "report_id": "f0d2a3e5-cb02-4ac3-8cb3-c4734cddaa17",
+      "purpose": "NVD record for an AI/autonomy-stack library; ATLAS and EMB3D techniques not in the baseline"
+    },
+    {
+      "slug": "06-nvd-cve-2026-55832",
+      "report_id": "58d0995a-36d6-4684-b90e-0f71678ac0e3",
+      "purpose": "NVD record; ATLAS technique already in the baseline"
+    },
+    {
+      "slug": "07-nvd-cve-2026-20728",
+      "report_id": "afdf389b-9ec2-4c82-b4c5-b14eccb52bf6",
+      "purpose": "NVD record; Enterprise technique new for the mapped component"
+    },
+    {
+      "slug": "08-cisa-kev-cve-2026-102490",
+      "report_id": "dcba1ca2-7642-4352-b563-065d2485545d",
+      "purpose": "KEV entry with no technique returned (empty-output control); analysed by a fallback model"
+    },
+    {
+      "slug": "09-nga-navarea-a-1484-2021",
+      "report_id": "0f7c7733-3d12-44bf-8c1c-7025a556b932",
+      "purpose": "Routine GPS navigational warning: excluded from gaps by the navigational-warning rule"
+    },
+    {
+      "slug": "10-arxiv-2609-37676-gps-spoofing-ships",
+      "report_id": "a32213f7-1247-44e8-bc7e-68b713be7a69",
+      "purpose": "arXiv abstract on maritime GPS spoofing; counted gap"
+    },
+    {
+      "slug": "11-arxiv-2610-25411-wireless-evidence",
+      "report_id": "741e31d0-7865-471d-bbb6-3fb3e7b81bcf",
+      "purpose": "arXiv abstract; three different novelty labels in one item"
+    },
+    {
+      "slug": "12-arxiv-2610-07510-agent-backdoor",
+      "report_id": "c8ce4ab6-386c-4b04-97c4-5b2a2f3415ac",
+      "purpose": "arXiv abstract where the model returned an ATLAS name that does not match the knowledge base (NAME_MISMATCH) next to a valid technique"
+    }
+  ],
+  "replaced": [
+    {
+      "dataset_version": "1.0.0",
+      "slug": "02-cisa-aa25-343a-hacktivists",
+      "report_id": "30825b68-7926-4902-87e2-464164ae6edd",
+      "reason": "joint advisory co-sealed by non-U.S. partner agencies; redistribution rights in their contributions not established",
+      "available_in_git": "commit de2cf57"
+    }
+  ]
+}

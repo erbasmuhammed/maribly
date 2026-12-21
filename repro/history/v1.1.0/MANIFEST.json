@@ -1,0 +1,196 @@
+{
+  "schema": "maribly-repro-manifest/1",
+  "dataset": {
+    "name": "maribly-frozen-illustrative-dataset",
+    "version": "1.1.0",
+    "frozen_on": "2026-10-20",
+    "software_base_commit": "af9e59b6da0dd69ef7d7ac78e9efc10ed3f801fd",
+    "changes_from_1_0_0": [
+      "item 02 replaced (CISA joint advisory AA25-343A -> arXiv 2610.06258 abstract): redistribution rights of co-sealing partner agencies not established",
+      "licence statements of CISA, NVD and arXiv items made precise; source text and stored model output unchanged",
+      "EMB3D compact KB carries SHA-256 hashes of normalised names, so names are verified without being redistributed",
+      "expected output regenerated with the Phase 2 validation rules (replay-output/2); the 1.0.0 result is kept unchanged"
+    ],
+    "purpose": "Reproduce Maribly's deterministic stages (knowledge-base validation, quote and component checks, propagation, novelty labels, gap aggregation) from stored LLM output without AI keys or a database. Not a representative sample; no accuracy or prevalence statistic may be derived from it.",
+    "replay_command": "bun run replay"
+  },
+  "files": [
+    {
+      "path": "inputs/architecture.json",
+      "role": "architecture",
+      "licence": "CC BY 4.0 (derived from the PASTA baseline replication package v1.0.3, DOI 10.5281/zenodo.23159723)",
+      "notes": "Copy of data/architecture.json at commit af9e59b",
+      "bytes": 61618,
+      "sha256": "e89d2020dd4c81b2b2ae6d7c5910d6bcf86e00ada9bd5d02b3a2deb32f867f40"
+    },
+    {
+      "path": "inputs/baseline/README.md",
+      "role": "documentation",
+      "licence": "CC BY 4.0",
+      "bytes": 3903,
+      "sha256": "ee114a6acaea4759c359fb97a762ee88e30716c21d2b200254251be409e857d1"
+    },
+    {
+      "path": "inputs/baseline/baseline-pasta-v1.0.3.csv",
+      "role": "baseline",
+      "licence": "CC BY 4.0 (derived from the PASTA baseline replication package v1.0.3, DOI 10.5281/zenodo.23159723)",
+      "bytes": 75549,
+      "sha256": "b589d55de5424cf96a95d58d4bdc70dce2a02e0e230f328aadcbba2bd1d71127"
+    },
+    {
+      "path": "inputs/baseline/derivation.json",
+      "role": "documentation",
+      "licence": "CC BY 4.0",
+      "bytes": 692,
+      "sha256": "1322e1a1ee1f4b85df1f515a246650e6e8df1a2de8a6d477d39be6dc0d34c182"
+    },
+    {
+      "path": "inputs/equivalences-curated.json",
+      "role": "equivalences",
+      "licence": "AGPL-3.0-or-later (part of Maribly)",
+      "bytes": 160,
+      "sha256": "118a46007be5223c5f39b727852d89d1977586f7bac2a9e48c063b0c5add3ece"
+    },
+    {
+      "path": "inputs/items/01-cisa-icsa-26-265-01-lwip-mqtt.json",
+      "role": "item",
+      "licence": "Source text: U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 8787,
+      "sha256": "1851de1cb0bd193004c19cf039736d2d45fc64d13f1bda77cd97fc89b0e9ab59"
+    },
+    {
+      "path": "inputs/items/02-arxiv-2610-06258-satbleed.json",
+      "role": "item",
+      "licence": "Source text: arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 4210,
+      "sha256": "5745e30a82f564334ad00fc9ea8b9214d63b0c3906765d885a25e6c598849f34"
+    },
+    {
+      "path": "inputs/items/03-cisa-icsa-26-288-02-eseecloud.json",
+      "role": "item",
+      "licence": "Source text: U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 15537,
+      "sha256": "c691e46cf9f479cbbc2e84f1de907d119636631b97c611739687f0ba8083a0da"
+    },
+    {
+      "path": "inputs/items/04-cisa-icsa-26-286-01-ignition.json",
+      "role": "item",
+      "licence": "Source text: U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 8738,
+      "sha256": "eda31d8b84a7120de2d7f870967dc102c28d4c362ae18533737a6348bd494add"
+    },
+    {
+      "path": "inputs/items/05-nvd-cve-2026-55093.json",
+      "role": "item",
+      "licence": "Source text: The description text is the CVE® record description, redistributable under the CVE Program Terms of Use (copyright licence granted by The MITRE Corporation for reproduction and distribution, https://www.cve.org/Legal/TermsOfUse); NVD-added data is a U.S. Government work (17 U.S.C. § 105). Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 6135,
+      "sha256": "8ca4488bdc08cbf1fac2220ae23f90b08a801d648c2668bdceb4878c535e07c3"
+    },
+    {
+      "path": "inputs/items/06-nvd-cve-2026-55832.json",
+      "role": "item",
+      "licence": "Source text: The description text is the CVE® record description, redistributable under the CVE Program Terms of Use (copyright licence granted by The MITRE Corporation for reproduction and distribution, https://www.cve.org/Legal/TermsOfUse); NVD-added data is a U.S. Government work (17 U.S.C. § 105). Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 5029,
+      "sha256": "bd2ad70b0d9e2ff55fcae99263e49bf5bee24a9ce28d287ba97dc104b641b539"
+    },
+    {
+      "path": "inputs/items/07-nvd-cve-2026-20728.json",
+      "role": "item",
+      "licence": "Source text: The description text is the CVE® record description, redistributable under the CVE Program Terms of Use (copyright licence granted by The MITRE Corporation for reproduction and distribution, https://www.cve.org/Legal/TermsOfUse); NVD-added data is a U.S. Government work (17 U.S.C. § 105). Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 5079,
+      "sha256": "7a183ea73fe932f0de7ea0cf87727fefb495dcd6e1dd50c64185f463e25f16b1"
+    },
+    {
+      "path": "inputs/items/08-cisa-kev-cve-2026-102490.json",
+      "role": "item",
+      "licence": "Source text: U.S. Government work, not subject to copyright in the United States (17 U.S.C. § 105). Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 3832,
+      "sha256": "cd2a708cd25ab45353ea1b1c44d7375210bc540c2f5aab2247b6a5c30fa70505"
+    },
+    {
+      "path": "inputs/items/09-nga-navarea-a-1484-2021.json",
+      "role": "item",
+      "licence": "Source text: U.S. Government work, not subject to copyright in the United States (17 U.S.C. § 105). Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 3071,
+      "sha256": "7b90d6c690bdde0804ba1dfd2c6c35980caf462e26eb78babb3ac484c1366059"
+    },
+    {
+      "path": "inputs/items/10-arxiv-2609-37676-gps-spoofing-ships.json",
+      "role": "item",
+      "licence": "Source text: arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 4440,
+      "sha256": "ea5ff3c535163e0e26ab8abfcfc6087babbfa5b08419f708d51b1ff524e41cd1"
+    },
+    {
+      "path": "inputs/items/11-arxiv-2610-25411-wireless-evidence.json",
+      "role": "item",
+      "licence": "Source text: arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 5902,
+      "sha256": "0ac5f3e031e333904395ff8699c80bcdc80cee7ccc0f3ec0fbd37ff1ec80fd5b"
+    },
+    {
+      "path": "inputs/items/12-arxiv-2610-07510-agent-backdoor.json",
+      "role": "item",
+      "licence": "Source text: arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included. Stored LLM output and metadata: AGPL-3.0-or-later (Maribly).",
+      "bytes": 5289,
+      "sha256": "2bf2bf57f30ea696c3e903b1b498f23eb59c66128fcb568d3bd8995c65fced1f"
+    },
+    {
+      "path": "inputs/kb/LICENSE-ATLAS.txt",
+      "role": "licence",
+      "licence": "Apache License 2.0",
+      "bytes": 551,
+      "sha256": "fa6c92ab3dc75d41413884e8b38cc54cd4e72f4c8f68fc7e77824e48e3047d40"
+    },
+    {
+      "path": "inputs/kb/LICENSE-ATTACK.txt",
+      "role": "licence",
+      "licence": "MITRE ATT&CK Terms of Use, © 2026 The MITRE Corporation (inputs/kb/LICENSE-ATTACK.txt)",
+      "bytes": 1354,
+      "sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e"
+    },
+    {
+      "path": "inputs/kb/atlas-v2026.09.json",
+      "role": "kb",
+      "licence": "Apache License 2.0, Copyright 2021-2026 MITRE (inputs/kb/LICENSE-ATLAS.txt)",
+      "bytes": 40271,
+      "sha256": "0fd8ebd4ae6c1b55bc6659b40d9cb6ed4aecf13ac76aa2e6bb7f9c319ad080df"
+    },
+    {
+      "path": "inputs/kb/attack-enterprise-v20.0.json",
+      "role": "kb",
+      "licence": "MITRE ATT&CK Terms of Use, © 2026 The MITRE Corporation (inputs/kb/LICENSE-ATTACK.txt)",
+      "bytes": 163825,
+      "sha256": "ade1b0fecff0f73fec1652d4ee36a69c06f1eba8b1e5507fae70a45388d5fe4e"
+    },
+    {
+      "path": "inputs/kb/attack-ics-v20.0.json",
+      "role": "kb",
+      "licence": "MITRE ATT&CK Terms of Use, © 2026 The MITRE Corporation (inputs/kb/LICENSE-ATTACK.txt)",
+      "bytes": 22156,
+      "sha256": "c7378d9ad3d68403392bfaa58bc7f51c1de36f2d21a4ef978eaadf0e2f7f208a"
+    },
+    {
+      "path": "inputs/kb/emb3d-v2.0.1-ids.json",
+      "role": "kb",
+      "licence": "Identifiers only; EMB3D names are not redistributed (EMB3D Terms of Use)",
+      "bytes": 16440,
+      "sha256": "54de18567666d97ed448e45a19b8b5cb2d667ca160389367889e66bd6990336f"
+    }
+  ],
+  "expected": {
+    "path": "expected/replay-output-v2.json",
+    "sha256": "9f439b9bec12c2b675d3754db7c755d88ae160ea1824cd15ceb25576b3906140"
+  },
+  "previous_results": [
+    {
+      "dataset_version": "1.0.0",
+      "path": "expected/replay-output.json",
+      "sha256": "0fece98b6c208d207b3a8f49af5e4753fd447ed67da0f021e8be57e6d0ac141d",
+      "manifest": "history/v1.0.0/MANIFEST.json",
+      "produced_by_commit": "de2cf5755d5078fbb578c5d72aa65e3ac7aa549b",
+      "reproduce": "git checkout de2cf57 && bun install && bun run replay",
+      "differences": "expected/v1-to-v2-differences.json (every difference with its cause; docs/scientific-validation.md)"
+    }
+  ]
+}

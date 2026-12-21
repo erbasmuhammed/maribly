@@ -1,0 +1,32 @@
+{
+  "by_cause": {
+    "input: dataset 1.2.0 withholds EMB3D threat names; the baseline fingerprint covers the consequence column, where they were replaced": 2
+  },
+  "differences": [
+    {
+      "after": "3af2fcaabb556278ee660cece993d479e8c7cfbc25b5dc3396182e3714bc4d43",
+      "before": "5f5c07ccb1db935631f78f9445081361d7d22d492805b4d78d08d02dd5c1a5b2",
+      "cause": "input: dataset 1.2.0 withholds EMB3D threat names; the baseline fingerprint covers the consequence column, where they were replaced",
+      "item": "",
+      "key": "baseline_fingerprint.sha256",
+      "kind": "inputs"
+    },
+    {
+      "after": "3af2fcaabb556278ee660cece993d479e8c7cfbc25b5dc3396182e3714bc4d43",
+      "before": "5f5c07ccb1db935631f78f9445081361d7d22d492805b4d78d08d02dd5c1a5b2",
+      "cause": "input: dataset 1.2.0 withholds EMB3D threat names; the baseline fingerprint covers the consequence column, where they were replaced",
+      "item": "",
+      "key": "research_baseline_sha256",
+      "kind": "inputs"
+    }
+  ],
+  "from": {
+    "dataset_version": "1.1.1",
+    "path": "expected/replay-output-v2.json"
+  },
+  "gap_summary_changes": {},
+  "to": {
+    "path": "expected/replay-output-v3.json"
+  },
+  "unexplained": []
+}

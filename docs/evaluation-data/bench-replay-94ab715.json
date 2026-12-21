@@ -1,0 +1,121 @@
+{
+  "machine": {
+    "runtime": "bun 1.4.2",
+    "platform": "linux 7.0.0-1020-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "cores": 2,
+    "memory_gb": 7.7
+  },
+  "dataset": {
+    "version": "1.2.0",
+    "items": 12,
+    "baseline_rows": 1319,
+    "kb_techniques": 1271
+  },
+  "manifest_verification": {
+    "problems": 0,
+    "ms": 1.94
+  },
+  "load_ms": 13.94,
+  "replay_ms": {
+    "n": 20,
+    "min": 67.97,
+    "median": 88.63,
+    "p95": 121.88,
+    "max": 138.33,
+    "mean": 92.21
+  },
+  "replay_samples_ms": [
+    138.33197700000005,
+    97.59995600000002,
+    87.89676699999995,
+    88.9759680000002,
+    106.17703600000004,
+    97.93960600000014,
+    81.11755600000015,
+    96.6364930000002,
+    86.0489540000001,
+    89.08095100000014,
+    81.02094499999998,
+    84.16792899999996,
+    94.31577599999991,
+    84.22894300000007,
+    80.4548020000002,
+    83.95364999999993,
+    88.85554400000001,
+    88.40760899999987,
+    121.0192920000004,
+    67.96695499999987
+  ],
+  "quantile_method": "linear interpolation at (n - 1) * p (type 7)",
+  "determinism": {
+    "repeated_runs": 20,
+    "distinct_output_hashes": 1,
+    "equals_expected": true,
+    "permutations": 50,
+    "distinct_hashes_under_permutation": 1,
+    "permutation_equals_expected": true
+  },
+  "validation_per_item": [
+    {
+      "item": "01-cisa-icsa-26-265-01-lwip-mqtt",
+      "chars": 4053,
+      "median_ms": 3.02
+    },
+    {
+      "item": "02-arxiv-2610-06258-satbleed",
+      "chars": 701,
+      "median_ms": 0.22
+    },
+    {
+      "item": "03-cisa-icsa-26-288-02-eseecloud",
+      "chars": 9340,
+      "median_ms": 12.53
+    },
+    {
+      "item": "04-cisa-icsa-26-286-01-ignition",
+      "chars": 4610,
+      "median_ms": 2.79
+    },
+    {
+      "item": "05-nvd-cve-2026-55093",
+      "chars": 998,
+      "median_ms": 1.32
+    },
+    {
+      "item": "06-nvd-cve-2026-55832",
+      "chars": 851,
+      "median_ms": 0.37
+    },
+    {
+      "item": "07-nvd-cve-2026-20728",
+      "chars": 731,
+      "median_ms": 0.43
+    },
+    {
+      "item": "08-cisa-kev-cve-2026-102490",
+      "chars": 899,
+      "median_ms": 0.45
+    },
+    {
+      "item": "09-nga-navarea-a-1484-2021",
+      "chars": 226,
+      "median_ms": 0.14
+    },
+    {
+      "item": "10-arxiv-2609-37676-gps-spoofing-ships",
+      "chars": 701,
+      "median_ms": 0.32
+    },
+    {
+      "item": "11-arxiv-2610-25411-wireless-evidence",
+      "chars": 701,
+      "median_ms": 0.52
+    },
+    {
+      "item": "12-arxiv-2610-07510-agent-backdoor",
+      "chars": 701,
+      "median_ms": 0.41
+    }
+  ]
+}

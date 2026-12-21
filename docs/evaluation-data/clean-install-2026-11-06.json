@@ -1,0 +1,21 @@
+{
+  "repo_ref": "release/softwarex",
+  "commit": "9817bc51caf8d7f2521f57020fea5beb5c7fa6e4",
+  "date_utc": "2026-11-06T11:02:29Z",
+  "machine": {"os": "Linux 6.18.44-fc-v242", "cpus": 2, "bun": "1.4.4", "node": "v22.23.4"},
+  "environment": "env -i, empty HOME, empty Bun cache, fresh shallow clone, no .env",
+  "tests": "Test Files 58 passed (58); Tests 557 passed (557)",
+  "steps": [
+    {"step":"clone","exit":0,"seconds":0.1},
+    {"step":"install","exit":0,"seconds":3.2},
+    {"step":"typecheck","exit":0,"seconds":24.4},
+    {"step":"lint","exit":0,"seconds":7.1},
+    {"step":"test","exit":0,"seconds":52.1},
+    {"step":"replay","exit":0,"seconds":0.1},
+    {"step":"repro-diff-check","exit":0,"seconds":0.0},
+    {"step":"use-case-pages","exit":0,"seconds":0.2},
+    {"step":"build","exit":0,"seconds":12.4},
+    {"step":"migrations","exit":0,"seconds":1.9}
+  ],
+  "passed": true
+}

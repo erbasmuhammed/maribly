@@ -1,0 +1,177 @@
+{
+  "id": "03-cisa-icsa-26-288-02-eseecloud",
+  "purpose": "ICS advisory with CVEs checked against NVD; already-modelled and new-for-component findings",
+  "source": {
+    "name": "CISA all cybersecurity advisories",
+    "url": "https://cisa.gov/news-events/ics-advisories/icsa-26-288-02",
+    "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "licence": "U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR.",
+    "published_date": "2026-10-15",
+    "retrieved_from": "Maribly production database via the owner's dataset export"
+  },
+  "title": "Guangzhou Juan IoT Technology EseeCloud",
+  "content": "View CSAF \nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras. \nThe following versions of Guangzhou Juan IoT Technology EseeCloud are affected:\nEseeCloud App <=4.9.6 (CVE-2026-107617, CVE-2026-97858, CVE-2026-105664)\nEseeCloud Firmware <=4.9.86.0 (CVE-2026-107617, CVE-2026-97858, CVE-2026-105664)\nCVSS \nVendor \nEquipment \nv3 9.8 \nGuangzhou Juan IoT Technology Co., Ltd. \nEseeCloud App \n3 Vulnerabilities \nUse of Hard-coded Credentials, Improperly Controlled Modification of Dynamically-Determined Object Attributes, Observable Response Discrepancy \nBackground\nCritical Infrastructure Sectors: Energy, Communications, Transportation Systems, Financial Services, Government Services and Facilities\nCountries/Areas Deployed: Worldwide\nCompany Headquarters Location: China\nVulnerabilities\nExpand All + \nCVE-2026-107617\nAn attacker can use a hard-coded credential to log in to EseeCloud devices.\nRead More \n2 Affected Products\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nAdditional Metrics\nRelevant CWE: CWE-798 Use of Hard-coded Credentials \nCVSS Version \nBase Score \nBase Severity \nVector String \n3.1 \n9.8 \nCRITICAL \nCVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H \n4.0 \n9.3 \nCRITICAL \nCVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N \nView CVE Details \nCVE-2026-97858\nAn attacker can cause the server to unbind the target device from its current owner and rebind it to the requesting account, regardless of whether the device is currently bound to a different account, allowing an attacker to obtain the device's full serial ID.\nRead More \n4 Affected Products\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nAdditional Metrics\nRelevant CWE: CWE-915 Improperly Controlled Modification of Dynamically-Determined Object Attributes \nCVSS Version \nBase Score \nBase Severity \nVector String \n3.1 \n5.3 \nMEDIUM \nCVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N \n4.0 \n6.9 \nMEDIUM \nCVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N \nView CVE Details \nCVE-2026-105664\nThe endpoint exposes an observable response discrepancy when processing ID values. A request submitted with a nonexistent ID returns a distinct error response code from one submitted with a valid, registered ID, allowing an attacker holding a valid access token - but without further authentication or authorization - to distinguish valid ID values from the full 10-digit numeric search space. Combined with the absence of meaningful rate limiting on this endpoint, this discrepancy constitutes an enumeration oracle, enabling an attacker to discover registered devices at scale.\nRead More \n6 Affected Products\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud App: <=4.9.6\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nGuangzhou Juan IoT Technology Co., Ltd. EseeCloud Firmware: <=4.9.86.0\nProduct Status: known_affected\nRemediations\nMitigation \nGuangzhou Juan IoT Technology Co., Ltd. did not respond to CISA's coordination attempts. EseeCloud users are advised to contact Guangzhou Juan IoT Technology Co., Ltd. for support https://eseecloud.app/.\nAdditional Metrics\nRelevant CWE: CWE-204 Observable Response Discrepancy \nCVSS Version \nBase Score \nBase Severity \nVector String \n3.1 \n5.3 \nMEDIUM \nCVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N \n4.0 \n8.7 \nHIGH \nCVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N \nView CVE Details \nAcknowledgments\nDonghyeon Lee of Tokyo University of Science and GMO Flatt Security reported these vulnerabilities to CISA.\nLegal Notice and Terms of Use\nThis product is provided subject to this Notification ( https://www.cisa.gov/notification ) and this Privacy & Use policy ( https://www.cisa.gov/privacy-policy ).\nRecommended Practices\nCISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. \nMinimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. \nLocate control system networks and remote devices behind firewalls and isolating them from business networks. \nWhen remote access is required, use more secure methods, such as virtual private networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.\nCISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.\nCISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.\nCISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.\nAdditional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.\nOrganizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.\nCISA also recommends users take the following measures to protect themselves from social engineering attacks: \nDo not click web links or open attachments in unsolicited email messages. \nRefer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. \nRefer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.\nNo known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.\nRevision History\nInitial Release Date: 2026-10-15\nDate \nRevision \nSummary \n2026-10-15 \n1 \nInitial Publication \nLegal Notice and Terms of Use",
+  "extraction": {
+    "raw": {
+      "cves": [
+        {
+          "id": "CVE-2026-107617",
+          "evidence_text": "An attacker can use a hard-coded credential to log in to EseeCloud devices."
+        },
+        {
+          "id": "CVE-2026-97858",
+          "evidence_text": "An attacker can cause the server to unbind the target device from its current owner and rebind it to the requesting account, regardless of whether the device is currently bound to a different account, allowing an attacker to obtain the device's full serial ID."
+        },
+        {
+          "id": "CVE-2026-105664",
+          "evidence_text": "The endpoint exposes an observable response discrepancy when processing ID values."
+        }
+      ],
+      "ttps": [
+        {
+          "id": "TID-328",
+          "name": "",
+          "framework": "EMB3D",
+          "rationale": "The report explicitly notes the use of hard-coded credentials to log into EseeCloud devices.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_text": "An attacker can use a hard-coded credential to log in to EseeCloud devices.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": null,
+          "name_sha256": "7327c0f85f28bc7d89f1177853654350b5ea3df444147098b8c744a84bc0071a"
+        },
+        {
+          "id": "T1694.002",
+          "name": "Hardcoded Credentials",
+          "framework": "ATT&CK ICS",
+          "rationale": "The advisory describes hardcoded credentials allowing unauthorized login to the device.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_text": "An attacker can use a hard-coded credential to log in to EseeCloud devices.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": null
+        },
+        {
+          "id": "T0846",
+          "name": "Remote System Discovery",
+          "framework": "ATT&CK ICS",
+          "rationale": "The response discrepancy vulnerability acts as an enumeration oracle to discover registered devices remotely at scale.",
+          "mapping_type": "inferred",
+          "component_ids": [
+            "1.4.4"
+          ],
+          "evidence_text": "Combined with the absence of meaningful rate limiting on this endpoint, this discrepancy constitutes an enumeration oracle, enabling an attacker to discover registered devices at scale.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": null
+        }
+      ],
+      "malware": [],
+      "threat_actors": [],
+      "direct_components": [
+        {
+          "rationale": "The advisory affects IP cameras running EseeCloud App/Firmware, mapping directly to onboard vision/camera perception systems (1.4.4 Infrared Camera System).",
+          "confidence": 0.85,
+          "component_id": "1.4.4",
+          "evidence_text": "Successful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras.",
+          "evidence_type": "vulnerability"
+        }
+      ],
+      "affected_technologies": [
+        {
+          "name": "Guangzhou Juan IoT Technology EseeCloud App",
+          "evidence_text": "EseeCloud App <=4.9.6 (CVE-2026-107617, CVE-2026-97858, CVE-2026-105664)"
+        },
+        {
+          "name": "Guangzhou Juan IoT Technology EseeCloud Firmware",
+          "evidence_text": "EseeCloud Firmware <=4.9.86.0 (CVE-2026-107617, CVE-2026-97858, CVE-2026-105664)"
+        }
+      ]
+    },
+    "model": "gemini-3.8-flash (openai-compatible; reasoning=low)",
+    "app_version": "v1.0.0+35562ae",
+    "created_at": "2026-10-15T22:01:56.32278+00:00",
+    "updated_at": "2026-10-15T22:01:55.714+00:00",
+    "cve_checks": {
+      "CVE-2026-107617": {
+        "status": "NOT_FOUND",
+        "description": null
+      },
+      "CVE-2026-97858": {
+        "status": "NOT_FOUND",
+        "description": null
+      },
+      "CVE-2026-105664": {
+        "status": "NOT_FOUND",
+        "description": null
+      }
+    }
+  },
+  "production_validation": {
+    "ttps": [
+      {
+        "framework": "EMB3D",
+        "id": "TID-328",
+        "status": "VALID",
+        "evidence_verified": true
+      },
+      {
+        "framework": "ATT&CK ICS",
+        "id": "T1694.002",
+        "status": "VALID",
+        "evidence_verified": true
+      },
+      {
+        "framework": "ATT&CK ICS",
+        "id": "T0846",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "cves": [
+      {
+        "id": "CVE-2026-107617",
+        "status": "NOT_FOUND",
+        "evidence_verified": true
+      },
+      {
+        "id": "CVE-2026-97858",
+        "status": "NOT_FOUND",
+        "evidence_verified": true
+      },
+      {
+        "id": "CVE-2026-105664",
+        "status": "NOT_FOUND",
+        "evidence_verified": true
+      }
+    ],
+    "direct_components": [
+      {
+        "component_id": "1.4.4",
+        "component_known": true,
+        "evidence_verified": true
+      }
+    ]
+  },
+  "provenance": {
+    "export_exported_at": "2026-10-20T08:46:58.974Z",
+    "export_sha256": "e32f3e1bd55500b76ec1a19b6988934411957618c3de3f838a1c331b1f51b153",
+    "report_id": "aa9278b3-ee11-4de4-a299-7f94d84bc969",
+    "extraction_id": "e3807c78-7869-4ae3-bcdd-f8162b414b2e",
+    "content_sha256": "2cf6e06b750d9d248a347563d9eecc76698fe3f204e5f0b7ebd5cc5371f434ae",
+    "redaction": {
+      "rule": "EMB3D technique names in the stored model output replaced by name_sha256 (SHA-256 of the normalised name); everything else unchanged",
+      "emb3d_names_withheld": [
+        {
+          "technique": "TID-328",
+          "field": "extraction.raw.ttps[0].name",
+          "name_sha256": "7327c0f85f28bc7d89f1177853654350b5ea3df444147098b8c744a84bc0071a"
+        }
+      ],
+      "raw_sha256_before": "7ce65ec3f27c8d42b482c67a54739f1c73b4d5826ba95af18ee86c049b1493c3"
+    }
+  }
+}

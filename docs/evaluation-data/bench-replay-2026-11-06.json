@@ -1,0 +1,98 @@
+{
+  "machine": {
+    "runtime": "bun 1.4.4",
+    "platform": "linux 6.18.44-fc-v242",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cores": 2,
+    "memory_gb": 7.8
+  },
+  "dataset": {
+    "version": "1.2.0",
+    "items": 12,
+    "baseline_rows": 1319,
+    "kb_techniques": 1271
+  },
+  "manifest_verification": {
+    "problems": 0,
+    "ms": 3
+  },
+  "load_ms": 13.55,
+  "replay_ms": {
+    "n": 50,
+    "min": 46.17,
+    "median": 51.47,
+    "p95": 80.12,
+    "max": 81.22,
+    "mean": 57.5
+  },
+  "determinism": {
+    "repeated_runs": 50,
+    "distinct_output_hashes": 1,
+    "equals_expected": true,
+    "permutations": 100,
+    "distinct_hashes_under_permutation": 1,
+    "permutation_equals_expected": true
+  },
+  "validation_per_item": [
+    {
+      "item": "01-cisa-icsa-26-265-01-lwip-mqtt",
+      "chars": 4053,
+      "median_ms": 3.04
+    },
+    {
+      "item": "02-arxiv-2610-06258-satbleed",
+      "chars": 701,
+      "median_ms": 0.22
+    },
+    {
+      "item": "03-cisa-icsa-26-288-02-eseecloud",
+      "chars": 9340,
+      "median_ms": 13.4
+    },
+    {
+      "item": "04-cisa-icsa-26-286-01-ignition",
+      "chars": 4610,
+      "median_ms": 2.78
+    },
+    {
+      "item": "05-nvd-cve-2026-55093",
+      "chars": 998,
+      "median_ms": 0.92
+    },
+    {
+      "item": "06-nvd-cve-2026-55832",
+      "chars": 851,
+      "median_ms": 0.38
+    },
+    {
+      "item": "07-nvd-cve-2026-20728",
+      "chars": 731,
+      "median_ms": 0.45
+    },
+    {
+      "item": "08-cisa-kev-cve-2026-102490",
+      "chars": 899,
+      "median_ms": 0.25
+    },
+    {
+      "item": "09-nga-navarea-a-1484-2021",
+      "chars": 226,
+      "median_ms": 0.07
+    },
+    {
+      "item": "10-arxiv-2609-37676-gps-spoofing-ships",
+      "chars": 701,
+      "median_ms": 0.33
+    },
+    {
+      "item": "11-arxiv-2610-25411-wireless-evidence",
+      "chars": 701,
+      "median_ms": 0.53
+    },
+    {
+      "item": "12-arxiv-2610-07510-agent-backdoor",
+      "chars": 701,
+      "median_ms": 0.47
+    }
+  ]
+}

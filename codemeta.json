@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Maribly: Maritime CTI mapper",
+  "description": "Maps public cyber threat intelligence onto a 34-component reference architecture of an autonomous ship and compares it with a baseline threat model. A language model proposes techniques (MITRE ATT&CK Enterprise and ICS, ATLAS, EMB3D), CVEs and affected components with quotes; deterministic, offline-reproducible checks validate them against pinned knowledge bases and the source text and classify candidate gaps for analyst review.",
+  "version": "1.1.0",
+  "softwareVersion": "1.1.0",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/erbasmuhammed/maribly",
+  "url": "https://maribly.com",
+  "issueTracker": "https://github.com/erbasmuhammed/maribly/issues",
+  "programmingLanguage": [
+    "TypeScript",
+    "SQL"
+  ],
+  "runtimePlatform": [
+    "Bun 1.4",
+    "Node.js 22"
+  ],
+  "operatingSystem": [
+    "Linux"
+  ],
+  "softwareRequirements": [
+    "Bun (tested with 1.4.2) for the reproducibility package, tests and build",
+    "Supabase (PostgreSQL, Auth, pg_cron, pg_net) for the web application; migrations tested on PostgreSQL 16",
+    "An OpenAI-compatible or Anthropic LLM endpoint for live triage and extraction (not needed for the replay)"
+  ],
+  "applicationCategory": "Cybersecurity; Threat intelligence; Threat modelling",
+  "keywords": [
+    "maritime cybersecurity",
+    "cyber threat intelligence",
+    "autonomous ships",
+    "MITRE ATT&CK",
+    "MITRE ATLAS",
+    "MITRE EMB3D",
+    "threat modelling",
+    "reproducibility"
+  ],
+  "developmentStatus": "active",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Muhammed",
+      "familyName": "Erbaş",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Tallinn University of Technology"
+      },
+      "@id": "https://orcid.org/0009-0007-7164-2894"
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "PASTA baseline threat-model replication package",
+      "version": "1.0.3",
+      "identifier": "https://doi.org/10.5281/zenodo.23159723",
+      "license": "https://spdx.org/licenses/CC-BY-4.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components",
+      "version": "1.2.0",
+      "identifier": "https://doi.org/10.5281/zenodo.25367749",
+      "url": "https://doi.org/10.5281/zenodo.25367749",
+      "author": [
+        {
+          "@type": "Person",
+          "givenName": "Muhammed",
+          "familyName": "Erbas",
+          "@id": "https://orcid.org/0009-0007-7164-2894"
+        },
+        {
+          "@type": "Person",
+          "givenName": "Leonidas",
+          "familyName": "Tsiopoulos",
+          "@id": "https://orcid.org/0000-0002-3994-3810"
+        },
+        {
+          "@type": "Person",
+          "givenName": "Risto",
+          "familyName": "Vaarandi",
+          "@id": "https://orcid.org/0000-0001-7781-5863"
+        }
+      ]
+    }
+  ],
+  "buildInstructions": "https://github.com/erbasmuhammed/maribly#installation",
+  "softwareHelp": "https://github.com/erbasmuhammed/maribly/blob/main/docs/user-guide.md"
+}

@@ -1,0 +1,73 @@
+// Well-documented maritime cyber incidents before Maribly started collecting news, shown as a separate layer on the
+// incident map. Each entry was written from the public source it links to; summaries say only what the source
+// reports (suspected causes are called suspected). Positions are the named port or sea area, not exact locations.
+// Hand-curated; checked by src/lib/pastIncidents.test.ts.
+import type { EventType } from "./incidentMap";
+
+export type PastIncident = {
+  id: string; date: string; title: string; place: string; lat: number; lon: number; type: EventType;
+  summary: string; source: { name: string; url: string };
+};
+
+export const PAST_INCIDENTS: PastIncident[] = [
+  { id: "black-sea-spoofing-2017", date: "2017-06", title: "Mass GPS spoofing in the Black Sea", place: "Off Gelendzhik, Black Sea", lat: 44.4, lon: 37.9, type: "gnss",
+    summary: "About 20 ships reported their GPS showing them inland, near Gelendzhik airport, while they were at sea; the case became a reference for state-level GNSS spoofing.",
+    source: { name: "The Maritime Executive", url: "https://www.maritime-executive.com/article/gps-spoofing-patterns-discovered" } },
+  { id: "maersk-notpetya-2017", date: "2017-06", title: "NotPetya cripples Maersk", place: "Copenhagen (A.P. Møller-Maersk)", lat: 55.69, lon: 12.6, type: "shore",
+    summary: "The NotPetya malware took down Maersk's IT worldwide and disrupted its container terminals; the company put the cost at up to USD 300 million.",
+    source: { name: "Computer Weekly", url: "https://www.computerweekly.com/news/450424559/NotPetya-attack-cost-up-to-300m-says-Maersk" } },
+  { id: "cosco-2018", date: "2018-07", title: "Ransomware hits COSCO Shipping Lines in the Americas", place: "Long Beach", lat: 33.75, lon: -118.2, type: "shore",
+    summary: "A ransomware attack took down COSCO's network in the Americas region; staff fell back to manual work and public e-mail.",
+    source: { name: "gCaptain", url: "https://gcaptain.com/cosco-shipping-cyber-attack-isolated-to-americas-region/" } },
+  { id: "barcelona-2018", date: "2018-09", title: "Cyberattack on the Port of Barcelona", place: "Barcelona", lat: 41.35, lon: 2.17, type: "shore",
+    summary: "The port's IT systems were hit by a cyberattack; the port said ship and cargo operations continued.",
+    source: { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/port-of-barcelona-suffers-cyberattack" } },
+  { id: "san-diego-2018", date: "2018-09", title: "Ransomware at the Port of San Diego", place: "San Diego", lat: 32.71, lon: -117.17, type: "shore",
+    summary: "Ransomware disrupted the port authority's IT systems, including permits and public records; port operations continued.",
+    source: { name: "The Maritime Executive", url: "https://maritime-executive.com/article/port-of-san-diego-hit-by-cyberattack" } },
+  { id: "shanghai-spoofing-2019", date: "2019", title: "GPS 'crop circles' in Shanghai", place: "Huangpu River, Shanghai", lat: 31.3, lon: 121.55, type: "gnss",
+    summary: "AIS tracks of ships near Shanghai showed spoofed positions jumping into rings, a new form of GNSS spoofing documented by researchers.",
+    source: { name: "MIT Technology Review", url: "https://www.technologyreview.com/2019/11/15/131940/ghost-ships-crop-circles-and-soft-gold-a-gps-mystery-in-shanghai/" } },
+  { id: "uscg-vessel-malware-2019", date: "2019-02", title: "Malware on a deep-draft vessel's network", place: "Bound for the Port of New York and New Jersey", lat: 40.45, lon: -73.9, type: "ship",
+    summary: "The US Coast Guard found malware that had significantly degraded a ship's onboard network and issued a marine safety alert on shipboard cyber practice.",
+    source: { name: "The Maritime Executive", url: "https://maritime-executive.com/article/uscg-malware-attack-exposes-cyber-vulnerabilities-at-sea" } },
+  { id: "shahid-rajaee-2020", date: "2020-05", title: "Cyberattack disrupts Shahid Rajaee port", place: "Bandar Abbas, Strait of Hormuz", lat: 27.1, lon: 56.07, type: "shore",
+    summary: "Computers controlling traffic at Iran's Shahid Rajaee port were disrupted, causing long queues of ships and trucks; reports attributed the attack to Israel.",
+    source: { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2020/5/19/israel-cyberattack-caused-total-disarray-at-iran-port-report" } },
+  { id: "cma-cgm-2020", date: "2020-09", title: "Ransomware at CMA CGM", place: "Marseille (CMA CGM)", lat: 43.3, lon: 5.37, type: "shore",
+    summary: "Ragnar Locker ransomware hit the shipping line's peripheral servers; its booking websites and some systems went offline.",
+    source: { name: "Security Affairs", url: "https://securityaffairs.com/108885/malware/cma-cgm-ransomware-attack.html" } },
+  { id: "transnet-2021", date: "2021-07", title: "Cyberattack stops Transnet container terminals", place: "Durban", lat: -29.87, lon: 31.03, type: "shore",
+    summary: "A cyberattack on Transnet forced South Africa's main container terminals into manual operation and a declaration of force majeure.",
+    source: { name: "The Maritime Executive", url: "https://maritime-executive.com/index.php/article/cyberattack-stops-transnet-s-container-operations-in-durban" } },
+  { id: "houston-2021", date: "2021-08", title: "Attempted intrusion at Port Houston", place: "Houston", lat: 29.73, lon: -95.27, type: "shore",
+    summary: "A suspected nation-state actor exploited a zero-day in a password-management tool; the port said operations were not affected.",
+    source: { name: "Security Affairs", url: "https://securityaffairs.com/122599/hacking/port-of-houston-cyberattack.html" } },
+  { id: "ara-oil-terminals-2022", date: "2022-02", title: "Cyberattacks on oil terminals in Antwerp and Germany", place: "Antwerp–Rotterdam–Amsterdam and German ports", lat: 51.3, lon: 4.3, type: "shore",
+    summary: "Attacks on several terminal operators slowed loading and unloading of oil barges and tankers in the ARA hub and at German storage sites.",
+    source: { name: "gCaptain", url: "https://gcaptain.com/oil-shipments-in-european-oil-hub-delayed-after-cyber-attacks" } },
+  { id: "lisbon-2022", date: "2022-12", title: "LockBit claims attack on the Port of Lisbon", place: "Lisbon", lat: 38.7, lon: -9.15, type: "shore",
+    summary: "The port administration's website went down after a cyberattack that the LockBit group claimed, threatening to publish stolen data.",
+    source: { name: "Security Affairs", url: "https://securityaffairs.com/140137/cyber-crime/lockbit-group-port-of-lisbon.html" } },
+  { id: "dnv-shipmanager-2023", date: "2023-01", title: "Ransomware takes down DNV's ShipManager", place: "Oslo (DNV)", lat: 59.9, lon: 10.6, type: "shore",
+    summary: "A ransomware attack on the ShipManager servers affected about 1,000 vessels using the fleet-management software; onboard copies kept working offline.",
+    source: { name: "Security Affairs", url: "https://securityaffairs.com/140941/cyber-crime/ransomware-attack-maritime-firm-dnv.html" } },
+  { id: "nagoya-2023", date: "2023-07", title: "Ransomware halts the Port of Nagoya", place: "Nagoya", lat: 35.05, lon: 136.85, type: "shore",
+    summary: "LockBit ransomware stopped the container terminal system at Japan's busiest port for about two days.",
+    source: { name: "Dark Reading", url: "https://www.darkreading.com/cyberattacks-data-breaches/ransomware-halts-operations-at-japan-port-of-nagoya" } },
+  { id: "dp-world-australia-2023", date: "2023-11", title: "Cyber incident shuts DP World Australia terminals", place: "Sydney, Melbourne, Brisbane, Fremantle", lat: -33.97, lon: 151.21, type: "shore",
+    summary: "DP World Australia disconnected its four container terminals from the internet for about three days; employee data was stolen.",
+    source: { name: "Industrial Cyber", url: "https://industrialcyber.co/news/cyber-adversaries-strike-dp-world-australia-disrupting-transportation-of-goods-to-and-from-country/" } },
+  { id: "seattle-2024", date: "2024-08", title: "Rhysida ransomware at the Port of Seattle", place: "Seattle", lat: 47.6, lon: -122.35, type: "shore",
+    summary: "Ransomware disrupted systems of the port, which runs the seaport and Seattle-Tacoma airport; data on about 90,000 people was exposed.",
+    source: { name: "Security Affairs", url: "https://securityaffairs.com/168412/uncategorized/port-of-seattle-rhysida-ransomware.html" } },
+  { id: "msc-antonia-2025", date: "2025-05", title: "MSC Antonia grounds off Jeddah", place: "Red Sea, off Jeddah", lat: 21.5, lon: 38.95, type: "gnss",
+    summary: "The container ship ran aground in the Red Sea; maritime intelligence firms attributed it to suspected GNSS spoofing.",
+    source: { name: "Inside GNSS", url: "https://insidegnss.com/msc-antonia-grounding-in-the-red-sea-attributed-to-suspected-gps-spoofing/" } },
+  { id: "hormuz-collision-2025", date: "2025-06", title: "Tanker collision amid heavy GNSS jamming", place: "Strait of Hormuz", lat: 25.85, lon: 56.6, type: "gnss",
+    summary: "The tankers Front Eagle and Adalynn collided near the Strait of Hormuz while widespread GNSS jamming was reported in the area; its role was not established.",
+    source: { name: "gCaptain", url: "https://gcaptain.com/gps-jamming-in-strait-of-hormuz-raises-maritime-safety-concerns-after-tanker-collision/" } },
+  { id: "ancona-2025", date: "2025-12", title: "Breach at the Central Adriatic Port Authority", place: "Ancona", lat: 43.62, lon: 13.5, type: "shore",
+    summary: "The authority running the port of Ancona was breached; the Anubis group claimed it, and the authority reported losing about 2% of its data.",
+    source: { name: "Infosecurity Magazine", url: "https://infosecurity-magazine.com/news/anubis-ransomware-adriatic-port" } },
+];

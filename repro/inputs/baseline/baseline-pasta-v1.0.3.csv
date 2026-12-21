@@ -1,0 +1,1320 @@
+component_id,threat_id,framework,consequence,max_residual_risk,records
+1.1.1,T0800,ATT&CK ICS,Inhibit Response Function,1.8992,1
+1.1.1,T0801,ATT&CK ICS,Collection,1.46247,1
+1.1.1,T0804,ATT&CK ICS,Inhibit Response Function,1.40445,1
+1.1.1,T0805,ATT&CK ICS,Inhibit Response Function,1.40445,1
+1.1.1,T0807,ATT&CK ICS,Execution,3.09019,1
+1.1.1,T0809,ATT&CK ICS,Inhibit Response Function,4.91558,1
+1.1.1,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.1.1,T0814,ATT&CK ICS,Inhibit Response Function,4.91558,1
+1.1.1,T0816,ATT&CK ICS,Inhibit Response Function,1.8992,1
+1.1.1,T0820,ATT&CK ICS,Evasion,0.597888,1
+1.1.1,T0822,ATT&CK ICS,Initial Access,0.0134616,1
+1.1.1,T0823,ATT&CK ICS,Execution,3.09019,1
+1.1.1,T0830,ATT&CK ICS,Collection,0.135187,1
+1.1.1,T0834,ATT&CK ICS,Execution,1.76583,1
+1.1.1,T0838,ATT&CK ICS,Inhibit Response Function,1.40445,1
+1.1.1,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.1.1,T0842,ATT&CK ICS,Discovery,0.0152433,1
+1.1.1,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.1.1,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.1.1,T0848,ATT&CK ICS,Initial Access,0.0134616,1
+1.1.1,T0849,ATT&CK ICS,Evasion,0.597888,1
+1.1.1,T0853,ATT&CK ICS,Execution,3.09019,1
+1.1.1,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.2289,2
+1.1.1,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.702227,2
+1.1.1,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.261576,2
+1.1.1,T0861,ATT&CK ICS,Collection,0.365617,1
+1.1.1,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.1.1,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+1.1.1,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.1,T0871,ATT&CK ICS,Execution,1.76583,1
+1.1.1,T0872,ATT&CK ICS,Evasion,1.0463,1
+1.1.1,T0878,ATT&CK ICS,Inhibit Response Function,1.40445,1
+1.1.1,T0881,ATT&CK ICS,Inhibit Response Function,2.45779,1
+1.1.1,T0884,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.1,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.1,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.1.1,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.1.1,T0890,ATT&CK ICS,Privilege Escalation,0.597888,1
+1.1.1,T0892,ATT&CK ICS,Inhibit Response Function,4.34103,1
+1.1.1,TID-101,EMB3D,EMB3D threat name withheld,2.98525,1
+1.1.1,TID-102,EMB3D,EMB3D threat name withheld,2.98525,1
+1.1.1,TID-103,EMB3D,EMB3D threat name withheld,0.907584,1
+1.1.1,TID-105,EMB3D,EMB3D threat name withheld,0.568881,1
+1.1.1,TID-222,EMB3D,EMB3D threat name withheld,4.7437,1
+1.1.1,TID-301,EMB3D,EMB3D threat name withheld,3.48819,1
+1.1.1,TID-310,EMB3D,EMB3D threat name withheld,1.61701,1
+1.1.1,TID-401,EMB3D,EMB3D threat name withheld,1.61701,1
+1.1.1,TID-404,EMB3D,EMB3D threat name withheld,4.7437,1
+1.1.1,TID-405,EMB3D,EMB3D threat name withheld,0.0343666,1
+1.1.1,TID-406,EMB3D,EMB3D threat name withheld,0.645772,1
+1.1.1,TID-407,EMB3D,EMB3D threat name withheld,0.380473,1
+1.1.1,TID-408,EMB3D,EMB3D threat name withheld,1.17946,1
+1.1.1,TID-412,EMB3D,EMB3D threat name withheld,0.884598,1
+1.1.2,T0800,ATT&CK ICS,Inhibit Response Function,1.12724,1
+1.1.2,T0801,ATT&CK ICS,Collection,1.11947,1
+1.1.2,T0804,ATT&CK ICS,Inhibit Response Function,1.66719,1
+1.1.2,T0805,ATT&CK ICS,Inhibit Response Function,0.833593,1
+1.1.2,T0807,ATT&CK ICS,Execution,1.72036,1
+1.1.2,T0809,ATT&CK ICS,Inhibit Response Function,2.91757,1
+1.1.2,T0812,ATT&CK ICS,Lateral Movement,0.093289,1
+1.1.2,T0814,ATT&CK ICS,Inhibit Response Function,2.91757,1
+1.1.2,T0816,ATT&CK ICS,Inhibit Response Function,1.12724,1
+1.1.2,T0820,ATT&CK ICS,Evasion,0.333437,1
+1.1.2,T0822,ATT&CK ICS,Initial Access,0.026654,1
+1.1.2,T0823,ATT&CK ICS,Execution,1.72036,1
+1.1.2,T0830,ATT&CK ICS,Collection,0.103481,1
+1.1.2,T0834,ATT&CK ICS,Execution,0.983065,1
+1.1.2,T0840,ATT&CK ICS,Discovery,0.0603636,1
+1.1.2,T0842,ATT&CK ICS,Discovery,0.0301818,1
+1.1.2,T0846,ATT&CK ICS,Discovery,0.0603636,1
+1.1.2,T0847,ATT&CK ICS,Initial Access,0.0219504,1
+1.1.2,T0849,ATT&CK ICS,Evasion,0.333437,1
+1.1.2,T0853,ATT&CK ICS,Execution,1.72036,1
+1.1.2,T0856,ATT&CK ICS,Evasion; Impair Process Control,0.729393,2
+1.1.2,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.416797,2
+1.1.2,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.291757,2
+1.1.2,T0862,ATT&CK ICS,Initial Access,0.0344935,1
+1.1.2,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0466445,2
+1.1.2,T0869,ATT&CK ICS,Command and Control,0.0466445,1
+1.1.2,T0871,ATT&CK ICS,Execution,0.983065,1
+1.1.2,T0872,ATT&CK ICS,Evasion,0.583515,1
+1.1.2,T0881,ATT&CK ICS,Inhibit Response Function,1.45879,1
+1.1.2,T0884,ATT&CK ICS,Command and Control,0.0466445,1
+1.1.2,T0885,ATT&CK ICS,Command and Control,0.0466445,1
+1.1.2,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.0172468,2
+1.1.2,T0888,ATT&CK ICS,Discovery,0.0603636,1
+1.1.2,T0890,ATT&CK ICS,Privilege Escalation,0.333437,1
+1.1.2,T0892,ATT&CK ICS,Inhibit Response Function,2.57656,1
+1.1.2,TID-101,EMB3D,EMB3D threat name withheld,1.92797,1
+1.1.2,TID-102,EMB3D,EMB3D threat name withheld,1.92797,1
+1.1.2,TID-103,EMB3D,EMB3D threat name withheld,0.586148,1
+1.1.2,TID-105,EMB3D,EMB3D threat name withheld,0.382887,1
+1.1.2,TID-222,EMB3D,EMB3D threat name withheld,2.68983,1
+1.1.2,TID-301,EMB3D,EMB3D threat name withheld,2.16119,1
+1.1.2,TID-310,EMB3D,EMB3D threat name withheld,0.901793,1
+1.1.2,TID-401,EMB3D,EMB3D threat name withheld,0.901793,1
+1.1.2,TID-404,EMB3D,EMB3D threat name withheld,2.68983,1
+1.1.2,TID-405,EMB3D,EMB3D threat name withheld,0.034023,1
+1.1.2,TID-406,EMB3D,EMB3D threat name withheld,0.484329,1
+1.1.2,TID-407,EMB3D,EMB3D threat name withheld,0.106093,1
+1.1.2,TID-408,EMB3D,EMB3D threat name withheld,0.657778,1
+1.1.2,TID-412,EMB3D,EMB3D threat name withheld,0.493333,1
+1.1.3,T0800,ATT&CK ICS,Inhibit Response Function,1.77719,1
+1.1.3,T0804,ATT&CK ICS,Inhibit Response Function,2.62845,1
+1.1.3,T0805,ATT&CK ICS,Inhibit Response Function,1.31423,1
+1.1.3,T0807,ATT&CK ICS,Execution,2.7744,1
+1.1.3,T0809,ATT&CK ICS,Inhibit Response Function,4.59979,1
+1.1.3,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.1.3,T0814,ATT&CK ICS,Inhibit Response Function,4.59979,1
+1.1.3,T0816,ATT&CK ICS,Inhibit Response Function,1.77719,1
+1.1.3,T0820,ATT&CK ICS,Evasion,0.563394,1
+1.1.3,T0822,ATT&CK ICS,Initial Access,0.0269232,1
+1.1.3,T0823,ATT&CK ICS,Execution,2.7744,1
+1.1.3,T0830,ATT&CK ICS,Collection,0.135187,1
+1.1.3,T0834,ATT&CK ICS,Execution,1.58537,1
+1.1.3,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.1.3,T0842,ATT&CK ICS,Discovery,0.0152433,1
+1.1.3,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.1.3,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.1.3,T0849,ATT&CK ICS,Evasion,0.563394,1
+1.1.3,T0853,ATT&CK ICS,Execution,2.7744,1
+1.1.3,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.14995,2
+1.1.3,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.657114,2
+1.1.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.492969,2
+1.1.3,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.1.3,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+1.1.3,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.3,T0871,ATT&CK ICS,Execution,1.58537,1
+1.1.3,T0872,ATT&CK ICS,Evasion,0.985939,1
+1.1.3,T0881,ATT&CK ICS,Inhibit Response Function,2.2999,1
+1.1.3,T0884,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.3,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.3,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.1.3,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.1.3,T0890,ATT&CK ICS,Privilege Escalation,0.563394,1
+1.1.3,T0892,ATT&CK ICS,Inhibit Response Function,2.03108,1
+1.1.3,TID-101,EMB3D,EMB3D threat name withheld,2.89196,1
+1.1.3,TID-102,EMB3D,EMB3D threat name withheld,2.89196,1
+1.1.3,TID-103,EMB3D,EMB3D threat name withheld,0.879222,1
+1.1.3,TID-105,EMB3D,EMB3D threat name withheld,0.420506,1
+1.1.3,TID-301,EMB3D,EMB3D threat name withheld,2.90686,1
+1.1.3,TID-406,EMB3D,EMB3D threat name withheld,0.645772,1
+1.1.3,TID-408,EMB3D,EMB3D threat name withheld,1.11142,1
+1.1.3,TID-412,EMB3D,EMB3D threat name withheld,0.833564,1
+1.1.4,T0800,ATT&CK ICS,Inhibit Response Function,2.13787,1
+1.1.4,T0804,ATT&CK ICS,Inhibit Response Function,0.395238,1
+1.1.4,T0805,ATT&CK ICS,Inhibit Response Function,0.395238,1
+1.1.4,T0807,ATT&CK ICS,Execution,1.57006,1
+1.1.4,T0809,ATT&CK ICS,Inhibit Response Function,2.76666,1
+1.1.4,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.1.4,T0814,ATT&CK ICS,Inhibit Response Function,2.76666,1
+1.1.4,T0816,ATT&CK ICS,Inhibit Response Function,2.13787,1
+1.1.4,T0820,ATT&CK ICS,Evasion,0.471411,1
+1.1.4,T0822,ATT&CK ICS,Initial Access,0.0269232,1
+1.1.4,T0823,ATT&CK ICS,Execution,1.57006,1
+1.1.4,T0830,ATT&CK ICS,Collection,0.0719486,1
+1.1.4,T0834,ATT&CK ICS,Execution,0.89718,1
+1.1.4,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.1.4,T0842,ATT&CK ICS,Discovery,0.0304866,1
+1.1.4,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.1.4,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.1.4,T0849,ATT&CK ICS,Evasion,0.471411,1
+1.1.4,T0853,ATT&CK ICS,Execution,1.57006,1
+1.1.4,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.38333,2
+1.1.4,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.790477,2
+1.1.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.412485,2
+1.1.4,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.1.4,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+1.1.4,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.4,T0871,ATT&CK ICS,Execution,0.89718,1
+1.1.4,T0872,ATT&CK ICS,Evasion,0.824969,1
+1.1.4,T0881,ATT&CK ICS,Inhibit Response Function,1.38333,1
+1.1.4,T0884,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.4,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.4,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.1.4,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.1.4,T0890,ATT&CK ICS,Privilege Escalation,0.471411,1
+1.1.4,T0892,ATT&CK ICS,Inhibit Response Function,2.44329,1
+1.1.4,TID-101,EMB3D,EMB3D threat name withheld,1.95907,1
+1.1.4,TID-102,EMB3D,EMB3D threat name withheld,1.95907,1
+1.1.4,TID-103,EMB3D,EMB3D threat name withheld,0.595602,1
+1.1.4,TID-105,EMB3D,EMB3D threat name withheld,0.207988,1
+1.1.4,TID-222,EMB3D,EMB3D threat name withheld,2.82977,1
+1.1.4,TID-301,EMB3D,EMB3D threat name withheld,1.95907,1
+1.1.4,TID-310,EMB3D,EMB3D threat name withheld,1.27495,1
+1.1.4,TID-401,EMB3D,EMB3D threat name withheld,1.27495,1
+1.1.4,TID-404,EMB3D,EMB3D threat name withheld,2.82977,1
+1.1.4,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+1.1.4,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+1.1.4,TID-407,EMB3D,EMB3D threat name withheld,0.299988,1
+1.1.4,TID-408,EMB3D,EMB3D threat name withheld,0.929962,1
+1.1.4,TID-412,EMB3D,EMB3D threat name withheld,0.697471,1
+1.1.5,T0800,ATT&CK ICS,Inhibit Response Function,4.04025,1
+1.1.5,T0804,ATT&CK ICS,Inhibit Response Function,0.74694,1
+1.1.5,T0805,ATT&CK ICS,Inhibit Response Function,0.74694,1
+1.1.5,T0807,ATT&CK ICS,Execution,2.7744,1
+1.1.5,T0809,ATT&CK ICS,Inhibit Response Function,5.22858,1
+1.1.5,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.1.5,T0814,ATT&CK ICS,Inhibit Response Function,3.92143,1
+1.1.5,T0816,ATT&CK ICS,Inhibit Response Function,4.04025,1
+1.1.5,T0820,ATT&CK ICS,Evasion,0.563394,1
+1.1.5,T0822,ATT&CK ICS,Initial Access,0.0269232,1
+1.1.5,T0823,ATT&CK ICS,Execution,2.7744,1
+1.1.5,T0830,ATT&CK ICS,Collection,0.0719486,1
+1.1.5,T0834,ATT&CK ICS,Execution,1.58537,1
+1.1.5,T0838,ATT&CK ICS,Inhibit Response Function,1.49388,1
+1.1.5,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.1.5,T0842,ATT&CK ICS,Discovery,0.0304866,1
+1.1.5,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.1.5,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.1.5,T0849,ATT&CK ICS,Evasion,0.563394,1
+1.1.5,T0853,ATT&CK ICS,Execution,2.7744,1
+1.1.5,T0856,ATT&CK ICS,Evasion; Impair Process Control,2.61429,2
+1.1.5,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,1.49388,2
+1.1.5,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.985939,2
+1.1.5,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.1.5,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+1.1.5,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.5,T0871,ATT&CK ICS,Execution,1.58537,1
+1.1.5,T0872,ATT&CK ICS,Evasion,0.985939,1
+1.1.5,T0878,ATT&CK ICS,Inhibit Response Function,0.74694,1
+1.1.5,T0881,ATT&CK ICS,Inhibit Response Function,2.61429,1
+1.1.5,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+1.1.5,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+1.1.5,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.1.5,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.1.5,T0890,ATT&CK ICS,Privilege Escalation,0.563394,1
+1.1.5,T0892,ATT&CK ICS,Inhibit Response Function,4.61744,1
+1.1.5,TID-101,EMB3D,EMB3D threat name withheld,2.20784,1
+1.1.5,TID-102,EMB3D,EMB3D threat name withheld,2.20784,1
+1.1.5,TID-103,EMB3D,EMB3D threat name withheld,0.671234,1
+1.1.5,TID-105,EMB3D,EMB3D threat name withheld,0.212518,1
+1.1.5,TID-222,EMB3D,EMB3D threat name withheld,4.16237,1
+1.1.5,TID-301,EMB3D,EMB3D threat name withheld,2.22274,1
+1.1.5,TID-310,EMB3D,EMB3D threat name withheld,1.52372,1
+1.1.5,TID-401,EMB3D,EMB3D threat name withheld,1.52372,1
+1.1.5,TID-404,EMB3D,EMB3D threat name withheld,4.16237,1
+1.1.5,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+1.1.5,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+1.1.5,TID-407,EMB3D,EMB3D threat name withheld,0.358522,1
+1.1.5,TID-408,EMB3D,EMB3D threat name withheld,1.11142,1
+1.1.5,TID-412,EMB3D,EMB3D threat name withheld,0.833564,1
+1.2.1,T0800,ATT&CK ICS,Inhibit Response Function,2.73292,1
+1.2.1,T0801,ATT&CK ICS,Collection,0.872582,1
+1.2.1,T0802,ATT&CK ICS,Collection,0.564613,1
+1.2.1,T0803,ATT&CK ICS,Inhibit Response Function,4.04197,1
+1.2.1,T0804,ATT&CK ICS,Inhibit Response Function,4.04197,1
+1.2.1,T0805,ATT&CK ICS,Inhibit Response Function,4.04197,1
+1.2.1,T0806,ATT&CK ICS,Impair Process Control,4.04197,1
+1.2.1,T0807,ATT&CK ICS,Execution,4.68024,1
+1.2.1,T0809,ATT&CK ICS,Inhibit Response Function,3.53672,1
+1.2.1,T0811,ATT&CK ICS,Collection,0.436291,1
+1.2.1,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+1.2.1,T0814,ATT&CK ICS,Inhibit Response Function,5.30509,1
+1.2.1,T0816,ATT&CK ICS,Inhibit Response Function,2.73292,1
+1.2.1,T0820,ATT&CK ICS,Evasion,0.827845,1
+1.2.1,T0821,ATT&CK ICS,Execution,0.668607,1
+1.2.1,T0823,ATT&CK ICS,Execution,4.68024,1
+1.2.1,T0830,ATT&CK ICS,Collection,0.0806591,1
+1.2.1,T0834,ATT&CK ICS,Execution,2.67443,1
+1.2.1,T0835,ATT&CK ICS,Inhibit Response Function,4.04197,1
+1.2.1,T0836,ATT&CK ICS,Impair Process Control,1.56167,1
+1.2.1,T0838,ATT&CK ICS,Inhibit Response Function,1.01049,1
+1.2.1,T0839,ATT&CK ICS,Impair Process Control; Persistence,1.01049,2
+1.2.1,T0840,ATT&CK ICS,Discovery,0.121947,1
+1.2.1,T0842,ATT&CK ICS,Discovery,0.0609734,1
+1.2.1,T0843,ATT&CK ICS,Lateral Movement,0.0269233,1
+1.2.1,T0845,ATT&CK ICS,Collection,0.124655,1
+1.2.1,T0846,ATT&CK ICS,Discovery,0.121947,1
+1.2.1,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+1.2.1,T0848,ATT&CK ICS,Initial Access,0.0269233,1
+1.2.1,T0849,ATT&CK ICS,Evasion,0.413922,1
+1.2.1,T0853,ATT&CK ICS,Execution,4.68024,1
+1.2.1,T0855,ATT&CK ICS,Impair Process Control,1.01049,1
+1.2.1,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.76836,2
+1.2.1,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,1.01049,2
+1.2.1,T0858,ATT&CK ICS,Evasion; Execution,1.0333,2
+1.2.1,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.724363,2
+1.2.1,T0861,ATT&CK ICS,Collection,0.218145,1
+1.2.1,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+1.2.1,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0942313,2
+1.2.1,T0867,ATT&CK ICS,Lateral Movement,0.121947,1
+1.2.1,T0868,ATT&CK ICS,Collection,0.124655,1
+1.2.1,T0869,ATT&CK ICS,Command and Control,0.188463,1
+1.2.1,T0871,ATT&CK ICS,Execution,0.668607,1
+1.2.1,T0872,ATT&CK ICS,Evasion,0.724363,1
+1.2.1,T0877,ATT&CK ICS,Collection,0.564613,1
+1.2.1,T0878,ATT&CK ICS,Inhibit Response Function,4.04197,1
+1.2.1,T0881,ATT&CK ICS,Inhibit Response Function,3.53672,1
+1.2.1,T0884,ATT&CK ICS,Command and Control,0.188463,1
+1.2.1,T0885,ATT&CK ICS,Command and Control,0.188463,1
+1.2.1,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.2.1,T0888,ATT&CK ICS,Discovery,0.121947,1
+1.2.1,T0889,ATT&CK ICS,Persistence,0.319848,1
+1.2.1,T0890,ATT&CK ICS,Privilege Escalation,0.827845,1
+1.2.1,T0892,ATT&CK ICS,Inhibit Response Function,6.24668,1
+1.2.1,T0893,ATT&CK ICS,Collection,0.282307,1
+1.2.1,T0894,ATT&CK ICS,Evasion,1.6331,1
+1.2.1,T0895,ATT&CK ICS,Execution,4.1332,1
+1.2.1,TID-101,EMB3D,EMB3D threat name withheld,2.92305,1
+1.2.1,TID-102,EMB3D,EMB3D threat name withheld,2.92305,1
+1.2.1,TID-103,EMB3D,EMB3D threat name withheld,0.888676,1
+1.2.1,TID-105,EMB3D,EMB3D threat name withheld,0.665722,1
+1.2.1,TID-111,EMB3D,EMB3D threat name withheld,2.23893,1
+1.2.1,TID-113,EMB3D,EMB3D threat name withheld,2.23893,1
+1.2.1,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+1.2.1,TID-118,EMB3D,EMB3D threat name withheld,3.74453,1
+1.2.1,TID-222,EMB3D,EMB3D threat name withheld,6.95133,1
+1.2.1,TID-301,EMB3D,EMB3D threat name withheld,2.21432,1
+1.2.1,TID-310,EMB3D,EMB3D threat name withheld,2.23893,1
+1.2.1,TID-401,EMB3D,EMB3D threat name withheld,2.23893,1
+1.2.1,TID-404,EMB3D,EMB3D threat name withheld,6.95133,1
+1.2.1,TID-405,EMB3D,EMB3D threat name withheld,0.137467,1
+1.2.1,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+1.2.1,TID-407,EMB3D,EMB3D threat name withheld,0.526808,1
+1.2.1,TID-408,EMB3D,EMB3D threat name withheld,1.6331,1
+1.2.2,T0800,ATT&CK ICS,Inhibit Response Function,2.54125,1
+1.2.2,T0801,ATT&CK ICS,Collection,0.0310963,1
+1.2.2,T0803,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.2,T0804,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.2,T0805,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.2,T0806,ATT&CK ICS,Impair Process Control,3.75849,1
+1.2.2,T0809,ATT&CK ICS,Inhibit Response Function,6.57736,1
+1.2.2,T0812,ATT&CK ICS,Lateral Movement,0,1
+1.2.2,T0814,ATT&CK ICS,Inhibit Response Function,4.93302,1
+1.2.2,T0816,ATT&CK ICS,Inhibit Response Function,2.54125,1
+1.2.2,T0820,ATT&CK ICS,Evasion,0.632381,1
+1.2.2,T0821,ATT&CK ICS,Execution,0.580316,1
+1.2.2,T0830,ATT&CK ICS,Collection,0.00287446,1
+1.2.2,T0834,ATT&CK ICS,Execution,2.32126,1
+1.2.2,T0835,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.2,T0839,ATT&CK ICS,Impair Process Control; Persistence,0.939624,2
+1.2.2,T0840,ATT&CK ICS,Discovery,0,1
+1.2.2,T0842,ATT&CK ICS,Discovery,0,1
+1.2.2,T0843,ATT&CK ICS,Lateral Movement,0,1
+1.2.2,T0845,ATT&CK ICS,Collection,0.00444234,1
+1.2.2,T0846,ATT&CK ICS,Discovery,0,1
+1.2.2,T0847,ATT&CK ICS,Initial Access,0,1
+1.2.2,T0848,ATT&CK ICS,Initial Access,0,1
+1.2.2,T0855,ATT&CK ICS,Impair Process Control,0.939624,1
+1.2.2,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.64434,2
+1.2.2,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.939624,2
+1.2.2,T0858,ATT&CK ICS,Evasion; Execution,0.896851,2
+1.2.2,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.10667,2
+1.2.2,T0861,ATT&CK ICS,Collection,0.00777408,1
+1.2.2,T0862,ATT&CK ICS,Initial Access,0,1
+1.2.2,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0,2
+1.2.2,T0868,ATT&CK ICS,Collection,0.00444234,1
+1.2.2,T0869,ATT&CK ICS,Command and Control,0,1
+1.2.2,T0871,ATT&CK ICS,Execution,0.580316,1
+1.2.2,T0872,ATT&CK ICS,Evasion,1.10667,1
+1.2.2,T0877,ATT&CK ICS,Collection,0.0201212,1
+1.2.2,T0881,ATT&CK ICS,Inhibit Response Function,6.57736,1
+1.2.2,T0888,ATT&CK ICS,Discovery,0,1
+1.2.2,T0889,ATT&CK ICS,Persistence,0.244329,1
+1.2.2,T0890,ATT&CK ICS,Privilege Escalation,0.632381,1
+1.2.2,T0892,ATT&CK ICS,Inhibit Response Function,5.80857,1
+1.2.2,TID-101,EMB3D,EMB3D threat name withheld,1.74139,1
+1.2.2,TID-102,EMB3D,EMB3D threat name withheld,1.74139,1
+1.2.2,TID-103,EMB3D,EMB3D threat name withheld,0.529424,1
+1.2.2,TID-105,EMB3D,EMB3D threat name withheld,0.2341,1
+1.2.2,TID-111,EMB3D,EMB3D threat name withheld,1.7103,1
+1.2.2,TID-113,EMB3D,EMB3D threat name withheld,1.7103,1
+1.2.2,TID-114,EMB3D,EMB3D threat name withheld,0.0310963,1
+1.2.2,TID-118,EMB3D,EMB3D threat name withheld,2.44921,1
+1.2.2,TID-210,EMB3D,EMB3D threat name withheld,1.7103,1
+1.2.2,TID-406,EMB3D,EMB3D threat name withheld,0.0146766,1
+1.2.2,TID-408,EMB3D,EMB3D threat name withheld,1.24751,1
+1.2.3,T0800,ATT&CK ICS,Inhibit Response Function,3.81033,1
+1.2.3,T0801,ATT&CK ICS,Collection,0.125327,1
+1.2.3,T0803,ATT&CK ICS,Inhibit Response Function,1.40887,1
+1.2.3,T0804,ATT&CK ICS,Inhibit Response Function,1.40887,1
+1.2.3,T0805,ATT&CK ICS,Inhibit Response Function,1.40887,1
+1.2.3,T0809,ATT&CK ICS,Inhibit Response Function,2.46551,1
+1.2.3,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.2.3,T0814,ATT&CK ICS,Inhibit Response Function,2.46551,1
+1.2.3,T0816,ATT&CK ICS,Inhibit Response Function,3.81033,1
+1.2.3,T0830,ATT&CK ICS,Collection,0.0463397,1
+1.2.3,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.2.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.382303,2
+1.2.3,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.2.3,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.2.3,T0887,ATT&CK ICS,Collection; Discovery,0.125327,2
+1.2.3,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.59083,2
+1.2.3,TID-101,EMB3D,EMB3D threat name withheld,0.621926,1
+1.2.3,TID-102,EMB3D,EMB3D threat name withheld,0.621926,1
+1.2.3,TID-103,EMB3D,EMB3D threat name withheld,0.18908,1
+1.2.3,TID-105,EMB3D,EMB3D threat name withheld,0.0156753,1
+1.2.3,TID-111,EMB3D,EMB3D threat name withheld,0.59083,1
+1.2.3,TID-113,EMB3D,EMB3D threat name withheld,0.59083,1
+1.2.3,TID-114,EMB3D,EMB3D threat name withheld,0.0310963,1
+1.2.3,TID-118,EMB3D,EMB3D threat name withheld,0.611293,1
+1.2.3,TID-406,EMB3D,EMB3D threat name withheld,0.00366916,1
+1.2.3,TID-408,EMB3D,EMB3D threat name withheld,0.430958,1
+1.2.4,T0801,ATT&CK ICS,Collection,0.684119,1
+1.2.4,T0802,ATT&CK ICS,Collection,0.442666,1
+1.2.4,T0803,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.4,T0804,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.4,T0805,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.4,T0806,ATT&CK ICS,Impair Process Control,3.75849,1
+1.2.4,T0807,ATT&CK ICS,Execution,4.06221,1
+1.2.4,T0809,ATT&CK ICS,Inhibit Response Function,6.57736,1
+1.2.4,T0811,ATT&CK ICS,Collection,0.684119,1
+1.2.4,T0812,ATT&CK ICS,Lateral Movement,0,1
+1.2.4,T0814,ATT&CK ICS,Inhibit Response Function,4.93302,1
+1.2.4,T0816,ATT&CK ICS,Inhibit Response Function,2.54125,1
+1.2.4,T0820,ATT&CK ICS,Evasion,0.770355,1
+1.2.4,T0823,ATT&CK ICS,Execution,4.06221,1
+1.2.4,T0830,ATT&CK ICS,Collection,0.0632381,1
+1.2.4,T0834,ATT&CK ICS,Execution,2.32126,1
+1.2.4,T0840,ATT&CK ICS,Discovery,0,1
+1.2.4,T0842,ATT&CK ICS,Discovery,0,1
+1.2.4,T0846,ATT&CK ICS,Discovery,0,1
+1.2.4,T0847,ATT&CK ICS,Initial Access,0,1
+1.2.4,T0848,ATT&CK ICS,Initial Access,0,1
+1.2.4,T0849,ATT&CK ICS,Evasion,0.770355,1
+1.2.4,T0853,ATT&CK ICS,Execution,4.06221,1
+1.2.4,T0855,ATT&CK ICS,Impair Process Control,0.939624,1
+1.2.4,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.64434,2
+1.2.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.34812,2
+1.2.4,T0861,ATT&CK ICS,Collection,0.17103,1
+1.2.4,T0862,ATT&CK ICS,Initial Access,0,1
+1.2.4,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0,2
+1.2.4,T0867,ATT&CK ICS,Lateral Movement,0,1
+1.2.4,T0869,ATT&CK ICS,Command and Control,0,1
+1.2.4,T0872,ATT&CK ICS,Evasion,1.34812,1
+1.2.4,T0878,ATT&CK ICS,Inhibit Response Function,3.75849,1
+1.2.4,T0881,ATT&CK ICS,Inhibit Response Function,6.57736,1
+1.2.4,T0884,ATT&CK ICS,Command and Control,0,1
+1.2.4,T0885,ATT&CK ICS,Command and Control,0,1
+1.2.4,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0,2
+1.2.4,T0888,ATT&CK ICS,Discovery,0,1
+1.2.4,T0890,ATT&CK ICS,Privilege Escalation,0.770355,1
+1.2.4,T0892,ATT&CK ICS,Inhibit Response Function,5.80857,1
+1.2.4,T0893,ATT&CK ICS,Collection,0.442666,1
+1.2.4,T0894,ATT&CK ICS,Evasion,1.51969,1
+1.2.4,T0895,ATT&CK ICS,Execution,3.5874,1
+1.2.4,TID-101,EMB3D,EMB3D threat name withheld,2.76757,1
+1.2.4,TID-102,EMB3D,EMB3D threat name withheld,2.76757,1
+1.2.4,TID-103,EMB3D,EMB3D threat name withheld,0.841406,1
+1.2.4,TID-105,EMB3D,EMB3D threat name withheld,0.432634,1
+1.2.4,TID-111,EMB3D,EMB3D threat name withheld,2.08345,1
+1.2.4,TID-113,EMB3D,EMB3D threat name withheld,2.08345,1
+1.2.4,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+1.2.4,TID-118,EMB3D,EMB3D threat name withheld,2.82236,1
+1.2.4,TID-301,EMB3D,EMB3D threat name withheld,1.75324,1
+1.2.4,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+1.2.4,TID-408,EMB3D,EMB3D threat name withheld,1.51969,1
+1.2.5,T0800,ATT&CK ICS,Inhibit Response Function,2.61396,1
+1.2.5,T0801,ATT&CK ICS,Collection,0.373156,1
+1.2.5,T0803,ATT&CK ICS,Inhibit Response Function,3.86604,1
+1.2.5,T0804,ATT&CK ICS,Inhibit Response Function,3.86604,1
+1.2.5,T0805,ATT&CK ICS,Inhibit Response Function,3.86604,1
+1.2.5,T0806,ATT&CK ICS,Impair Process Control,3.86604,1
+1.2.5,T0809,ATT&CK ICS,Inhibit Response Function,6.76557,1
+1.2.5,T0812,ATT&CK ICS,Lateral Movement,0,1
+1.2.5,T0814,ATT&CK ICS,Inhibit Response Function,5.07418,1
+1.2.5,T0816,ATT&CK ICS,Inhibit Response Function,2.61396,1
+1.2.5,T0820,ATT&CK ICS,Evasion,0.758857,1
+1.2.5,T0821,ATT&CK ICS,Execution,0.607203,1
+1.2.5,T0830,ATT&CK ICS,Collection,0.0344935,1
+1.2.5,T0834,ATT&CK ICS,Execution,2.42881,1
+1.2.5,T0835,ATT&CK ICS,Inhibit Response Function,3.86604,1
+1.2.5,T0838,ATT&CK ICS,Inhibit Response Function,0.966511,1
+1.2.5,T0839,ATT&CK ICS,Impair Process Control; Persistence,0.966511,2
+1.2.5,T0840,ATT&CK ICS,Discovery,0,1
+1.2.5,T0842,ATT&CK ICS,Discovery,0,1
+1.2.5,T0843,ATT&CK ICS,Lateral Movement,0,1
+1.2.5,T0845,ATT&CK ICS,Collection,0.0533081,1
+1.2.5,T0846,ATT&CK ICS,Discovery,0,1
+1.2.5,T0847,ATT&CK ICS,Initial Access,0,1
+1.2.5,T0848,ATT&CK ICS,Initial Access,0,1
+1.2.5,T0855,ATT&CK ICS,Impair Process Control,0.966511,1
+1.2.5,T0856,ATT&CK ICS,Evasion; Impair Process Control,1.69139,2
+1.2.5,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.966511,2
+1.2.5,T0858,ATT&CK ICS,Evasion; Execution,0.938403,2
+1.2.5,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.328,2
+1.2.5,T0861,ATT&CK ICS,Collection,0.093289,1
+1.2.5,T0862,ATT&CK ICS,Initial Access,0,1
+1.2.5,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0,2
+1.2.5,T0868,ATT&CK ICS,Collection,0.0533081,1
+1.2.5,T0869,ATT&CK ICS,Command and Control,0,1
+1.2.5,T0871,ATT&CK ICS,Execution,0.607203,1
+1.2.5,T0872,ATT&CK ICS,Evasion,1.328,1
+1.2.5,T0877,ATT&CK ICS,Collection,0.241454,1
+1.2.5,T0878,ATT&CK ICS,Inhibit Response Function,3.86604,1
+1.2.5,T0881,ATT&CK ICS,Inhibit Response Function,6.76557,1
+1.2.5,T0888,ATT&CK ICS,Discovery,0,1
+1.2.5,T0889,ATT&CK ICS,Persistence,0.293194,1
+1.2.5,T0890,ATT&CK ICS,Privilege Escalation,0.758857,1
+1.2.5,T0892,ATT&CK ICS,Inhibit Response Function,5.97478,1
+1.2.5,TID-101,EMB3D,EMB3D threat name withheld,2.42551,1
+1.2.5,TID-102,EMB3D,EMB3D threat name withheld,2.42551,1
+1.2.5,TID-103,EMB3D,EMB3D threat name withheld,0.737412,1
+1.2.5,TID-105,EMB3D,EMB3D threat name withheld,0.426524,1
+1.2.5,TID-111,EMB3D,EMB3D threat name withheld,2.05236,1
+1.2.5,TID-113,EMB3D,EMB3D threat name withheld,2.05236,1
+1.2.5,TID-114,EMB3D,EMB3D threat name withheld,0.373156,1
+1.2.5,TID-118,EMB3D,EMB3D threat name withheld,3.08213,1
+1.2.5,TID-301,EMB3D,EMB3D threat name withheld,1.72765,1
+1.2.5,TID-406,EMB3D,EMB3D threat name withheld,0.17612,1
+1.2.5,TID-408,EMB3D,EMB3D threat name withheld,1.49701,1
+1.3.1,T0800,ATT&CK ICS,Inhibit Response Function,4.09928,1
+1.3.1,T0801,ATT&CK ICS,Collection,2.48865,1
+1.3.1,T0804,ATT&CK ICS,Inhibit Response Function,3.03141,1
+1.3.1,T0805,ATT&CK ICS,Inhibit Response Function,1.51571,1
+1.3.1,T0807,ATT&CK ICS,Execution,3.47958,1
+1.3.1,T0809,ATT&CK ICS,Inhibit Response Function,5.30496,1
+1.3.1,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.3.1,T0814,ATT&CK ICS,Inhibit Response Function,5.30496,1
+1.3.1,T0816,ATT&CK ICS,Inhibit Response Function,4.09928,1
+1.3.1,T0820,ATT&CK ICS,Evasion,0.735862,1
+1.3.1,T0822,ATT&CK ICS,Initial Access,0.0269232,1
+1.3.1,T0823,ATT&CK ICS,Execution,3.47958,1
+1.3.1,T0830,ATT&CK ICS,Collection,0.460088,1
+1.3.1,T0834,ATT&CK ICS,Execution,1.98833,1
+1.3.1,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.3.1,T0842,ATT&CK ICS,Discovery,0.0304866,1
+1.3.1,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.3.1,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.3.1,T0849,ATT&CK ICS,Evasion,0.735862,1
+1.3.1,T0853,ATT&CK ICS,Execution,3.47958,1
+1.3.1,T0856,ATT&CK ICS,Evasion; Impair Process Control,2.65248,2
+1.3.1,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,1.51571,2
+1.3.1,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.28776,2
+1.3.1,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.3.1,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+1.3.1,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+1.3.1,T0871,ATT&CK ICS,Execution,1.98833,1
+1.3.1,T0872,ATT&CK ICS,Evasion,1.28776,1
+1.3.1,T0881,ATT&CK ICS,Inhibit Response Function,2.65248,1
+1.3.1,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+1.3.1,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+1.3.1,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.3.1,T0890,ATT&CK ICS,Privilege Escalation,0.735862,1
+1.3.1,T0892,ATT&CK ICS,Inhibit Response Function,4.6849,1
+1.3.1,TID-101,EMB3D,EMB3D threat name withheld,4.38458,1
+1.3.1,TID-102,EMB3D,EMB3D threat name withheld,4.38458,1
+1.3.1,TID-103,EMB3D,EMB3D threat name withheld,1.33301,1
+1.3.1,TID-105,EMB3D,EMB3D threat name withheld,1.06382,1
+1.3.1,TID-222,EMB3D,EMB3D threat name withheld,5.71863,1
+1.3.1,TID-301,EMB3D,EMB3D threat name withheld,2.74465,1
+1.3.1,TID-310,EMB3D,EMB3D threat name withheld,0.497541,1
+1.3.1,TID-401,EMB3D,EMB3D threat name withheld,1.99016,1
+1.3.1,TID-404,EMB3D,EMB3D threat name withheld,5.71863,1
+1.3.1,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+1.3.1,TID-406,EMB3D,EMB3D threat name withheld,0.282525,1
+1.3.1,TID-407,EMB3D,EMB3D threat name withheld,0.234137,1
+1.3.1,TID-408,EMB3D,EMB3D threat name withheld,1.45165,1
+1.3.1,TID-412,EMB3D,EMB3D threat name withheld,1.08874,1
+1.3.2,T0800,ATT&CK ICS,Inhibit Response Function,3.65249,1
+1.3.2,T0803,ATT&CK ICS,Inhibit Response Function,2.70101,1
+1.3.2,T0804,ATT&CK ICS,Inhibit Response Function,2.70101,1
+1.3.2,T0805,ATT&CK ICS,Inhibit Response Function,1.35051,1
+1.3.2,T0809,ATT&CK ICS,Inhibit Response Function,4.72677,1
+1.3.2,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+1.3.2,T0814,ATT&CK ICS,Inhibit Response Function,4.72677,1
+1.3.2,T0816,ATT&CK ICS,Inhibit Response Function,3.65249,1
+1.3.2,T0830,ATT&CK ICS,Collection,0.351033,1
+1.3.2,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+1.3.2,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.06642,2
+1.3.2,T0860,ATT&CK ICS,Initial Access,0.0942313,1
+1.3.2,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+1.3.2,T0887,ATT&CK ICS,Collection; Discovery,1.89876,2
+1.3.2,T0891,ATT&CK ICS,Lateral Movement; Persistence,1.6481,2
+1.3.2,TID-101,EMB3D,EMB3D threat name withheld,3.3584,1
+1.3.2,TID-102,EMB3D,EMB3D threat name withheld,3.3584,1
+1.3.2,TID-103,EMB3D,EMB3D threat name withheld,1.02103,1
+1.3.2,TID-105,EMB3D,EMB3D threat name withheld,0.58416,1
+1.3.2,TID-111,EMB3D,EMB3D threat name withheld,1.6481,1
+1.3.2,TID-113,EMB3D,EMB3D threat name withheld,1.6481,1
+1.3.2,TID-114,EMB3D,EMB3D threat name withheld,1.7103,1
+1.3.2,TID-118,EMB3D,EMB3D threat name withheld,1.85924,1
+1.3.2,TID-222,EMB3D,EMB3D threat name withheld,4.48299,1
+1.3.2,TID-310,EMB3D,EMB3D threat name withheld,1.6481,1
+1.3.2,TID-401,EMB3D,EMB3D threat name withheld,1.6481,1
+1.3.2,TID-404,EMB3D,EMB3D threat name withheld,4.48299,1
+1.3.2,TID-405,EMB3D,EMB3D threat name withheld,0.137467,1
+1.3.2,TID-406,EMB3D,EMB3D threat name withheld,0.807215,1
+1.3.2,TID-407,EMB3D,EMB3D threat name withheld,0.193895,1
+1.3.2,TID-408,EMB3D,EMB3D threat name withheld,1.20215,1
+1.3.3,T0800,ATT&CK ICS,Inhibit Response Function,3.65249,1
+1.3.3,T0803,ATT&CK ICS,Inhibit Response Function,2.70101,1
+1.3.3,T0804,ATT&CK ICS,Inhibit Response Function,2.70101,1
+1.3.3,T0805,ATT&CK ICS,Inhibit Response Function,2.70101,1
+1.3.3,T0809,ATT&CK ICS,Inhibit Response Function,4.72677,1
+1.3.3,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+1.3.3,T0814,ATT&CK ICS,Inhibit Response Function,3.54507,1
+1.3.3,T0816,ATT&CK ICS,Inhibit Response Function,3.65249,1
+1.3.3,T0830,ATT&CK ICS,Collection,0.828541,1
+1.3.3,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+1.3.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.10667,2
+1.3.3,T0860,ATT&CK ICS,Initial Access,0.188463,1
+1.3.3,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+1.3.3,T0887,ATT&CK ICS,Collection; Discovery,2.24082,2
+1.3.3,T0891,ATT&CK ICS,Lateral Movement; Persistence,1.7103,2
+1.3.3,TID-101,EMB3D,EMB3D threat name withheld,3.76265,1
+1.3.3,TID-102,EMB3D,EMB3D threat name withheld,3.76265,1
+1.3.3,TID-103,EMB3D,EMB3D threat name withheld,1.14393,1
+1.3.3,TID-105,EMB3D,EMB3D threat name withheld,0.688154,1
+1.3.3,TID-111,EMB3D,EMB3D threat name withheld,1.7103,1
+1.3.3,TID-113,EMB3D,EMB3D threat name withheld,1.7103,1
+1.3.3,TID-114,EMB3D,EMB3D threat name withheld,2.05236,1
+1.3.3,TID-118,EMB3D,EMB3D threat name withheld,1.92143,1
+1.3.3,TID-222,EMB3D,EMB3D threat name withheld,4.54518,1
+1.3.3,TID-310,EMB3D,EMB3D threat name withheld,0.855149,1
+1.3.3,TID-401,EMB3D,EMB3D threat name withheld,1.7103,1
+1.3.3,TID-404,EMB3D,EMB3D threat name withheld,4.54518,1
+1.3.3,TID-405,EMB3D,EMB3D threat name withheld,0.137467,1
+1.3.3,TID-406,EMB3D,EMB3D threat name withheld,0.484329,1
+1.3.3,TID-407,EMB3D,EMB3D threat name withheld,0.201212,1
+1.3.3,TID-408,EMB3D,EMB3D threat name withheld,1.24751,1
+1.3.4,T0800,ATT&CK ICS,Inhibit Response Function,7.10345,1
+1.3.4,T0803,ATT&CK ICS,Inhibit Response Function,2.6265,1
+1.3.4,T0804,ATT&CK ICS,Inhibit Response Function,2.6265,1
+1.3.4,T0805,ATT&CK ICS,Inhibit Response Function,2.6265,1
+1.3.4,T0809,ATT&CK ICS,Inhibit Response Function,4.59636,1
+1.3.4,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.3.4,T0814,ATT&CK ICS,Inhibit Response Function,3.44727,1
+1.3.4,T0816,ATT&CK ICS,Inhibit Response Function,7.10345,1
+1.3.4,T0830,ATT&CK ICS,Collection,0.667223,1
+1.3.4,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.3.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.02618,2
+1.3.4,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.3.4,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.3.4,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+1.3.4,T0885,ATT&CK ICS,Command and Control,0.0942312,1
+1.3.4,T0887,ATT&CK ICS,Collection; Discovery,1.80453,2
+1.3.4,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.3.4,T0891,ATT&CK ICS,Lateral Movement; Persistence,1.58591,2
+1.3.4,TID-101,EMB3D,EMB3D threat name withheld,3.29621,1
+1.3.4,TID-102,EMB3D,EMB3D threat name withheld,3.29621,1
+1.3.4,TID-103,EMB3D,EMB3D threat name withheld,1.00212,1
+1.3.4,TID-105,EMB3D,EMB3D threat name withheld,0.522891,1
+1.3.4,TID-111,EMB3D,EMB3D threat name withheld,1.58591,1
+1.3.4,TID-113,EMB3D,EMB3D threat name withheld,1.58591,1
+1.3.4,TID-114,EMB3D,EMB3D threat name withheld,1.7103,1
+1.3.4,TID-118,EMB3D,EMB3D threat name withheld,1.59552,1
+1.3.4,TID-406,EMB3D,EMB3D threat name withheld,0.807215,1
+1.3.4,TID-408,EMB3D,EMB3D threat name withheld,1.15678,1
+1.3.5,T0804,ATT&CK ICS,Inhibit Response Function,2.08754,1
+1.3.5,T0807,ATT&CK ICS,Execution,2.45658,1
+1.3.5,T0809,ATT&CK ICS,Inhibit Response Function,1.82659,1
+1.3.5,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.3.5,T0814,ATT&CK ICS,Inhibit Response Function,3.65318,1
+1.3.5,T0816,ATT&CK ICS,Inhibit Response Function,5.64581,1
+1.3.5,T0820,ATT&CK ICS,Evasion,0.482909,1
+1.3.5,T0822,ATT&CK ICS,Initial Access,0.0538465,1
+1.3.5,T0823,ATT&CK ICS,Execution,2.45658,1
+1.3.5,T0830,ATT&CK ICS,Collection,0.540747,1
+1.3.5,T0834,ATT&CK ICS,Execution,1.40376,1
+1.3.5,T0840,ATT&CK ICS,Discovery,0.0609733,1
+1.3.5,T0842,ATT&CK ICS,Discovery,0.0609733,1
+1.3.5,T0846,ATT&CK ICS,Discovery,0.0609733,1
+1.3.5,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.3.5,T0849,ATT&CK ICS,Evasion,0.241455,1
+1.3.5,T0853,ATT&CK ICS,Execution,2.45658,1
+1.3.5,T0856,ATT&CK ICS,Evasion; Impair Process Control,3.65318,2
+1.3.5,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.84509,2
+1.3.5,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.3.5,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0942312,2
+1.3.5,T0869,ATT&CK ICS,Command and Control,0.0942312,1
+1.3.5,T0871,ATT&CK ICS,Execution,1.40376,1
+1.3.5,T0872,ATT&CK ICS,Evasion,0.422545,1
+1.3.5,T0881,ATT&CK ICS,Inhibit Response Function,1.82659,1
+1.3.5,T0885,ATT&CK ICS,Command and Control,0.0942312,1
+1.3.5,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.0348419,2
+1.3.5,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.3.5,T0890,ATT&CK ICS,Privilege Escalation,0.482909,1
+1.3.5,T0892,ATT&CK ICS,Inhibit Response Function,3.22619,1
+1.3.5,TID-222,EMB3D,EMB3D threat name withheld,3.45352,1
+1.3.5,TID-301,EMB3D,EMB3D threat name withheld,2.68389,1
+1.3.5,TID-310,EMB3D,EMB3D threat name withheld,0.326511,1
+1.3.5,TID-401,EMB3D,EMB3D threat name withheld,1.30605,1
+1.3.5,TID-404,EMB3D,EMB3D threat name withheld,3.45352,1
+1.3.5,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+1.3.5,TID-406,EMB3D,EMB3D threat name withheld,0.161443,1
+1.3.5,TID-407,EMB3D,EMB3D threat name withheld,0.153652,1
+1.3.5,TID-408,EMB3D,EMB3D threat name withheld,0.952644,1
+1.4.1,T0800,ATT&CK ICS,Inhibit Response Function,4.06081,1
+1.4.1,T0801,ATT&CK ICS,Collection,0.219559,1
+1.4.1,T0803,ATT&CK ICS,Inhibit Response Function,1.50148,1
+1.4.1,T0804,ATT&CK ICS,Inhibit Response Function,1.50148,1
+1.4.1,T0805,ATT&CK ICS,Inhibit Response Function,1.50148,1
+1.4.1,T0809,ATT&CK ICS,Inhibit Response Function,2.62759,1
+1.4.1,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+1.4.1,T0814,ATT&CK ICS,Inhibit Response Function,1.97069,1
+1.4.1,T0816,ATT&CK ICS,Inhibit Response Function,4.06081,1
+1.4.1,T0830,ATT&CK ICS,Collection,0.0811818,1
+1.4.1,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+1.4.1,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.422545,2
+1.4.1,T0860,ATT&CK ICS,Initial Access,0.188463,1
+1.4.1,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+1.4.1,T0887,ATT&CK ICS,Collection; Discovery,0.219559,2
+1.4.1,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.653023,2
+1.4.1,TID-101,EMB3D,EMB3D threat name withheld,0.684119,1
+1.4.1,TID-102,EMB3D,EMB3D threat name withheld,0.684119,1
+1.4.1,TID-103,EMB3D,EMB3D threat name withheld,0.207988,1
+1.4.1,TID-105,EMB3D,EMB3D threat name withheld,0.0918276,1
+1.4.1,TID-111,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.1,TID-113,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.1,TID-114,EMB3D,EMB3D threat name withheld,0.0310963,1
+1.4.1,TID-118,EMB3D,EMB3D threat name withheld,0.923968,1
+1.4.1,TID-406,EMB3D,EMB3D threat name withheld,0.00733832,1
+1.4.1,TID-408,EMB3D,EMB3D threat name withheld,0.476322,1
+1.4.2,T0800,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.2,T0801,ATT&CK ICS,Collection,0.125327,1
+1.4.2,T0803,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.2,T0804,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.2,T0805,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.2,T0809,ATT&CK ICS,Inhibit Response Function,2.54548,1
+1.4.2,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.4.2,T0814,ATT&CK ICS,Inhibit Response Function,1.90911,1
+1.4.2,T0816,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.2,T0830,ATT&CK ICS,Collection,0.0463397,1
+1.4.2,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.4.2,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.402424,2
+1.4.2,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.4.2,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.4.2,T0887,ATT&CK ICS,Collection; Discovery,0.125327,2
+1.4.2,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.621926,2
+1.4.2,TID-101,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.2,TID-102,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.2,TID-103,EMB3D,EMB3D threat name withheld,0.198534,1
+1.4.2,TID-105,EMB3D,EMB3D threat name withheld,0.0532463,1
+1.4.2,TID-111,EMB3D,EMB3D threat name withheld,0.621926,1
+1.4.2,TID-113,EMB3D,EMB3D threat name withheld,0.621926,1
+1.4.2,TID-114,EMB3D,EMB3D threat name withheld,0.0310963,1
+1.4.2,TID-118,EMB3D,EMB3D threat name withheld,0.765969,1
+1.4.2,TID-406,EMB3D,EMB3D threat name withheld,0.00733832,1
+1.4.2,TID-408,EMB3D,EMB3D threat name withheld,0.45364,1
+1.4.3,T0800,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.3,T0801,ATT&CK ICS,Collection,0.77835,1
+1.4.3,T0803,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.3,T0804,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.3,T0805,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.3,T0809,ATT&CK ICS,Inhibit Response Function,2.54548,1
+1.4.3,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.4.3,T0814,ATT&CK ICS,Inhibit Response Function,1.90911,1
+1.4.3,T0816,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.3,T0830,ATT&CK ICS,Collection,0.287794,1
+1.4.3,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.4.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.523151,2
+1.4.3,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.4.3,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.4.3,T0887,ATT&CK ICS,Collection; Discovery,0.77835,2
+1.4.3,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.808504,2
+1.4.3,TID-101,EMB3D,EMB3D threat name withheld,1.49262,1
+1.4.3,TID-102,EMB3D,EMB3D threat name withheld,1.49262,1
+1.4.3,TID-103,EMB3D,EMB3D threat name withheld,0.453792,1
+1.4.3,TID-105,EMB3D,EMB3D threat name withheld,0.25178,1
+1.4.3,TID-111,EMB3D,EMB3D threat name withheld,0.808504,1
+1.4.3,TID-113,EMB3D,EMB3D threat name withheld,0.808504,1
+1.4.3,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+1.4.3,TID-118,EMB3D,EMB3D threat name withheld,0.952547,1
+1.4.3,TID-406,EMB3D,EMB3D threat name withheld,0.161443,1
+1.4.3,TID-408,EMB3D,EMB3D threat name withheld,0.589732,1
+1.4.4,T0800,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.4,T0801,ATT&CK ICS,Collection,0.77835,1
+1.4.4,T0803,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.4,T0804,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.4,T0805,ATT&CK ICS,Inhibit Response Function,1.45456,1
+1.4.4,T0809,ATT&CK ICS,Inhibit Response Function,2.54548,1
+1.4.4,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.4.4,T0814,ATT&CK ICS,Inhibit Response Function,1.90911,1
+1.4.4,T0816,ATT&CK ICS,Inhibit Response Function,3.93391,1
+1.4.4,T0830,ATT&CK ICS,Collection,0.287794,1
+1.4.4,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.4.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.523151,2
+1.4.4,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.4.4,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.4.4,T0887,ATT&CK ICS,Collection; Discovery,0.77835,2
+1.4.4,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.808504,2
+1.4.4,TID-101,EMB3D,EMB3D threat name withheld,1.49262,1
+1.4.4,TID-102,EMB3D,EMB3D threat name withheld,1.49262,1
+1.4.4,TID-103,EMB3D,EMB3D threat name withheld,0.453792,1
+1.4.4,TID-105,EMB3D,EMB3D threat name withheld,0.25178,1
+1.4.4,TID-111,EMB3D,EMB3D threat name withheld,0.808504,1
+1.4.4,TID-113,EMB3D,EMB3D threat name withheld,0.808504,1
+1.4.4,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+1.4.4,TID-118,EMB3D,EMB3D threat name withheld,0.952547,1
+1.4.4,TID-406,EMB3D,EMB3D threat name withheld,0.161443,1
+1.4.4,TID-408,EMB3D,EMB3D threat name withheld,0.589732,1
+1.4.5,T0800,ATT&CK ICS,Inhibit Response Function,2.96215,1
+1.4.5,T0801,ATT&CK ICS,Collection,0.125327,1
+1.4.5,T0803,ATT&CK ICS,Inhibit Response Function,1.09525,1
+1.4.5,T0804,ATT&CK ICS,Inhibit Response Function,1.09525,1
+1.4.5,T0805,ATT&CK ICS,Inhibit Response Function,1.09525,1
+1.4.5,T0809,ATT&CK ICS,Inhibit Response Function,1.91669,1
+1.4.5,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.4.5,T0814,ATT&CK ICS,Inhibit Response Function,1.91669,1
+1.4.5,T0816,ATT&CK ICS,Inhibit Response Function,2.96215,1
+1.4.5,T0830,ATT&CK ICS,Collection,0.0463397,1
+1.4.5,T0834,ATT&CK ICS,Execution,0.770786,1
+1.4.5,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.4.5,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.281697,2
+1.4.5,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.4.5,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.4.5,T0871,ATT&CK ICS,Execution,0.770786,1
+1.4.5,T0887,ATT&CK ICS,Collection; Discovery,0.125327,2
+1.4.5,T0888,ATT&CK ICS,Discovery,0.0609733,1
+1.4.5,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.435348,2
+1.4.5,TID-101,EMB3D,EMB3D threat name withheld,0.466445,1
+1.4.5,TID-102,EMB3D,EMB3D threat name withheld,0.466445,1
+1.4.5,TID-103,EMB3D,EMB3D threat name withheld,0.14181,1
+1.4.5,TID-105,EMB3D,EMB3D threat name withheld,0.0532463,1
+1.4.5,TID-222,EMB3D,EMB3D threat name withheld,1.64833,1
+1.4.5,TID-301,EMB3D,EMB3D threat name withheld,0.610488,1
+1.4.5,TID-310,EMB3D,EMB3D threat name withheld,0.108837,1
+1.4.5,TID-401,EMB3D,EMB3D threat name withheld,0.435348,1
+1.4.5,TID-404,EMB3D,EMB3D threat name withheld,1.64833,1
+1.4.5,TID-405,EMB3D,EMB3D threat name withheld,0.0343666,1
+1.4.5,TID-406,EMB3D,EMB3D threat name withheld,0.00366916,1
+1.4.5,TID-407,EMB3D,EMB3D threat name withheld,0.0512175,1
+1.4.5,TID-408,EMB3D,EMB3D threat name withheld,0.317548,1
+1.4.6,T0800,ATT&CK ICS,Inhibit Response Function,3.82873,1
+1.4.6,T0801,ATT&CK ICS,Collection,0.777408,1
+1.4.6,T0803,ATT&CK ICS,Inhibit Response Function,1.41567,1
+1.4.6,T0804,ATT&CK ICS,Inhibit Response Function,1.41567,1
+1.4.6,T0805,ATT&CK ICS,Inhibit Response Function,1.41567,1
+1.4.6,T0809,ATT&CK ICS,Inhibit Response Function,2.47742,1
+1.4.6,T0812,ATT&CK ICS,Lateral Movement,0.093289,1
+1.4.6,T0814,ATT&CK ICS,Inhibit Response Function,1.85807,1
+1.4.6,T0816,ATT&CK ICS,Inhibit Response Function,3.82873,1
+1.4.6,T0830,ATT&CK ICS,Collection,0.287446,1
+1.4.6,T0847,ATT&CK ICS,Initial Access,0.0219504,1
+1.4.6,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.50303,2
+1.4.6,T0860,ATT&CK ICS,Initial Access,0.093289,1
+1.4.6,T0862,ATT&CK ICS,Initial Access,0.0344935,1
+1.4.6,T0887,ATT&CK ICS,Collection; Discovery,0.777408,2
+1.4.6,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.777408,2
+1.4.6,TID-101,EMB3D,EMB3D threat name withheld,1.46153,1
+1.4.6,TID-102,EMB3D,EMB3D threat name withheld,1.46153,1
+1.4.6,TID-103,EMB3D,EMB3D threat name withheld,0.444338,1
+1.4.6,TID-105,EMB3D,EMB3D threat name withheld,0.219805,1
+1.4.6,TID-111,EMB3D,EMB3D threat name withheld,0.777408,1
+1.4.6,TID-113,EMB3D,EMB3D threat name withheld,0.777408,1
+1.4.6,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+1.4.6,TID-118,EMB3D,EMB3D threat name withheld,0.816278,1
+1.4.6,TID-406,EMB3D,EMB3D threat name withheld,0.161443,1
+1.4.6,TID-408,EMB3D,EMB3D threat name withheld,0.56705,1
+1.4.7,T0800,ATT&CK ICS,Inhibit Response Function,3.88317,1
+1.4.7,T0801,ATT&CK ICS,Collection,0.125327,1
+1.4.7,T0803,ATT&CK ICS,Inhibit Response Function,1.4358,1
+1.4.7,T0804,ATT&CK ICS,Inhibit Response Function,1.4358,1
+1.4.7,T0805,ATT&CK ICS,Inhibit Response Function,1.4358,1
+1.4.7,T0809,ATT&CK ICS,Inhibit Response Function,2.51265,1
+1.4.7,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+1.4.7,T0814,ATT&CK ICS,Inhibit Response Function,1.88449,1
+1.4.7,T0816,ATT&CK ICS,Inhibit Response Function,3.88317,1
+1.4.7,T0830,ATT&CK ICS,Collection,0.0463397,1
+1.4.7,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+1.4.7,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.402424,2
+1.4.7,T0860,ATT&CK ICS,Initial Access,0.0942312,1
+1.4.7,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+1.4.7,T0887,ATT&CK ICS,Collection; Discovery,0.125327,2
+1.4.7,T0891,ATT&CK ICS,Lateral Movement; Persistence,0.621926,2
+1.4.7,TID-101,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.7,TID-102,EMB3D,EMB3D threat name withheld,0.653023,1
+1.4.7,TID-103,EMB3D,EMB3D threat name withheld,0.198534,1
+1.4.7,TID-105,EMB3D,EMB3D threat name withheld,0.037822,1
+1.4.7,TID-111,EMB3D,EMB3D threat name withheld,0.621926,1
+1.4.7,TID-113,EMB3D,EMB3D threat name withheld,0.621926,1
+1.4.7,TID-114,EMB3D,EMB3D threat name withheld,0.0310963,1
+1.4.7,TID-118,EMB3D,EMB3D threat name withheld,0.715235,1
+1.4.7,TID-406,EMB3D,EMB3D threat name withheld,0.00733832,1
+1.4.7,TID-408,EMB3D,EMB3D threat name withheld,0.45364,1
+2.1,AML.T0010.002,ATLAS,Initial Access,0.0785528,1
+2.1,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,0.390926,3
+2.1,AML.T0031,ATLAS,Erode ML Model Integrity,1.6379,1
+2.1,AML.T0043,ATLAS,ML Attack Staging,0.0785528,1
+2.1,TID-101,EMB3D,EMB3D threat name withheld,4.78883,1
+2.1,TID-102,EMB3D,EMB3D threat name withheld,4.78883,1
+2.1,TID-103,EMB3D,EMB3D threat name withheld,1.45592,1
+2.1,TID-105,EMB3D,EMB3D threat name withheld,1.32902,1
+2.1,TID-109,EMB3D,EMB3D threat name withheld,2.05236,1
+2.1,TID-113,EMB3D,EMB3D threat name withheld,2.73648,1
+2.1,TID-114,EMB3D,EMB3D threat name withheld,2.05236,1
+2.1,TID-222,EMB3D,EMB3D threat name withheld,8.26236,1
+2.1,TID-301,EMB3D,EMB3D threat name withheld,3.55396,1
+2.1,TID-302,EMB3D,EMB3D threat name withheld,1.36824,1
+2.1,TID-310,EMB3D,EMB3D threat name withheld,2.73648,1
+2.1,TID-326,EMB3D,EMB3D threat name withheld,2.73648,1
+2.1,TID-401,EMB3D,EMB3D threat name withheld,2.73648,1
+2.1,TID-404,EMB3D,EMB3D threat name withheld,8.26236,1
+2.1,TID-405,EMB3D,EMB3D threat name withheld,0.137467,1
+2.1,TID-406,EMB3D,EMB3D threat name withheld,0.968658,1
+2.1,TID-407,EMB3D,EMB3D threat name withheld,0.643877,1
+2.1,TID-408,EMB3D,EMB3D threat name withheld,1.99602,1
+2.2,AML.T0010,ATLAS,Initial Access,0.012476,1
+2.2,AML.T0010.001,ATLAS,Initial Access,0.0392763,1
+2.2,AML.T0010.002,ATLAS,Initial Access,0.157105,1
+2.2,AML.T0010.003,ATLAS,Initial Access,0.0942312,1
+2.2,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,0.621928,3
+2.2,TID-101,EMB3D,EMB3D threat name withheld,3.88704,1
+2.2,TID-102,EMB3D,EMB3D threat name withheld,3.88704,1
+2.2,TID-103,EMB3D,EMB3D threat name withheld,1.18175,1
+2.2,TID-105,EMB3D,EMB3D threat name withheld,1.09879,1
+2.2,TID-113,EMB3D,EMB3D threat name withheld,2.17674,1
+2.2,TID-114,EMB3D,EMB3D threat name withheld,1.7103,1
+2.2,TID-222,EMB3D,EMB3D threat name withheld,6.70436,1
+2.2,TID-301,EMB3D,EMB3D threat name withheld,5.79091,1
+2.2,TID-302,EMB3D,EMB3D threat name withheld,2.17674,1
+2.2,TID-310,EMB3D,EMB3D threat name withheld,2.17674,1
+2.2,TID-326,EMB3D,EMB3D threat name withheld,2.17674,1
+2.2,TID-401,EMB3D,EMB3D threat name withheld,2.17674,1
+2.2,TID-404,EMB3D,EMB3D threat name withheld,6.70436,1
+2.2,TID-405,EMB3D,EMB3D threat name withheld,0.274933,1
+2.2,TID-406,EMB3D,EMB3D threat name withheld,0.807215,1
+2.2,TID-407,EMB3D,EMB3D threat name withheld,0.512175,1
+2.2,TID-408,EMB3D,EMB3D threat name withheld,1.58774,1
+2.3,T0801,ATT&CK ICS,Collection,0.77835,1
+2.3,T0802,ATT&CK ICS,Collection,0.50364,1
+2.3,T0803,ATT&CK ICS,Inhibit Response Function,2.27481,1
+2.3,T0804,ATT&CK ICS,Inhibit Response Function,2.27481,1
+2.3,T0805,ATT&CK ICS,Inhibit Response Function,2.27481,1
+2.3,T0806,ATT&CK ICS,Impair Process Control,2.27481,1
+2.3,T0807,ATT&CK ICS,Execution,2.15552,1
+2.3,T0809,ATT&CK ICS,Inhibit Response Function,3.9809,1
+2.3,T0811,ATT&CK ICS,Collection,0.77835,1
+2.3,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+2.3,T0814,ATT&CK ICS,Inhibit Response Function,2.98568,1
+2.3,T0816,ATT&CK ICS,Inhibit Response Function,6.15229,1
+2.3,T0820,ATT&CK ICS,Evasion,0.517403,1
+2.3,T0823,ATT&CK ICS,Execution,2.15552,1
+2.3,T0830,ATT&CK ICS,Collection,0.287794,1
+2.3,T0834,ATT&CK ICS,Execution,1.23172,1
+2.3,T0840,ATT&CK ICS,Discovery,0.0609733,1
+2.3,T0842,ATT&CK ICS,Discovery,0.0609733,1
+2.3,T0846,ATT&CK ICS,Discovery,0.0609733,1
+2.3,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+2.3,T0848,ATT&CK ICS,Initial Access,0.0538465,1
+2.3,T0849,ATT&CK ICS,Evasion,0.517403,1
+2.3,T0853,ATT&CK ICS,Execution,2.15552,1
+2.3,T0855,ATT&CK ICS,Impair Process Control,1.1374,1
+2.3,T0856,ATT&CK ICS,Evasion; Impair Process Control,3.9809,2
+2.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.905454,2
+2.3,T0861,ATT&CK ICS,Collection,0.77835,1
+2.3,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+2.3,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0942312,2
+2.3,T0867,ATT&CK ICS,Lateral Movement,0.0609733,1
+2.3,T0869,ATT&CK ICS,Command and Control,0.0942312,1
+2.3,T0872,ATT&CK ICS,Evasion,0.905454,1
+2.3,T0878,ATT&CK ICS,Inhibit Response Function,2.27481,1
+2.3,T0881,ATT&CK ICS,Inhibit Response Function,3.9809,1
+2.3,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+2.3,T0885,ATT&CK ICS,Command and Control,0.0942312,1
+2.3,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.0348419,2
+2.3,T0888,ATT&CK ICS,Discovery,0.0609733,1
+2.3,T0890,ATT&CK ICS,Privilege Escalation,0.517403,1
+2.3,T0892,ATT&CK ICS,Inhibit Response Function,3.5156,1
+2.3,T0893,ATT&CK ICS,Collection,0.50364,1
+2.3,T0894,ATT&CK ICS,Evasion,1.02069,1
+2.3,T0895,ATT&CK ICS,Execution,1.90357,1
+2.3,TID-101,EMB3D,EMB3D threat name withheld,2.08345,1
+2.3,TID-102,EMB3D,EMB3D threat name withheld,2.08345,1
+2.3,TID-103,EMB3D,EMB3D threat name withheld,0.633418,1
+2.3,TID-105,EMB3D,EMB3D threat name withheld,0.305802,1
+2.3,TID-109,EMB3D,EMB3D threat name withheld,0.684119,1
+2.3,TID-113,EMB3D,EMB3D threat name withheld,1.39933,1
+2.3,TID-114,EMB3D,EMB3D threat name withheld,0.684119,1
+2.3,TID-301,EMB3D,EMB3D threat name withheld,1.20259,1
+2.3,TID-302,EMB3D,EMB3D threat name withheld,0.699667,1
+2.3,TID-326,EMB3D,EMB3D threat name withheld,0.349834,1
+2.3,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+2.3,TID-408,EMB3D,EMB3D threat name withheld,1.02069,1
+2.4,T0800,ATT&CK ICS,Inhibit Response Function,1.17625,1
+2.4,T0801,ATT&CK ICS,Collection,1.12041,1
+2.4,T0804,ATT&CK ICS,Inhibit Response Function,1.73966,1
+2.4,T0805,ATT&CK ICS,Inhibit Response Function,0.869832,1
+2.4,T0807,ATT&CK ICS,Execution,1.84781,1
+2.4,T0809,ATT&CK ICS,Inhibit Response Function,3.04441,1
+2.4,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+2.4,T0814,ATT&CK ICS,Inhibit Response Function,3.04441,1
+2.4,T0816,ATT&CK ICS,Inhibit Response Function,1.17625,1
+2.4,T0820,ATT&CK ICS,Evasion,0.413922,1
+2.4,T0822,ATT&CK ICS,Initial Access,0.0269232,1
+2.4,T0823,ATT&CK ICS,Execution,1.84781,1
+2.4,T0830,ATT&CK ICS,Collection,0.103568,1
+2.4,T0834,ATT&CK ICS,Execution,1.05589,1
+2.4,T0840,ATT&CK ICS,Discovery,0.0609733,1
+2.4,T0842,ATT&CK ICS,Discovery,0.0304866,1
+2.4,T0846,ATT&CK ICS,Discovery,0.0609733,1
+2.4,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+2.4,T0849,ATT&CK ICS,Evasion,0.413922,1
+2.4,T0853,ATT&CK ICS,Execution,1.84781,1
+2.4,T0856,ATT&CK ICS,Evasion; Impair Process Control,0.761103,2
+2.4,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,0.434916,2
+2.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.724363,2
+2.4,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+2.4,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+2.4,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+2.4,T0871,ATT&CK ICS,Execution,1.05589,1
+2.4,T0872,ATT&CK ICS,Evasion,0.724363,1
+2.4,T0881,ATT&CK ICS,Inhibit Response Function,1.52221,1
+2.4,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+2.4,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+2.4,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.017421,2
+2.4,T0888,ATT&CK ICS,Discovery,0.0609733,1
+2.4,T0890,ATT&CK ICS,Privilege Escalation,0.413922,1
+2.4,T0892,ATT&CK ICS,Inhibit Response Function,2.68857,1
+2.4,TID-101,EMB3D,EMB3D threat name withheld,2.14565,1
+2.4,TID-102,EMB3D,EMB3D threat name withheld,2.14565,1
+2.4,TID-103,EMB3D,EMB3D threat name withheld,0.652326,1
+2.4,TID-105,EMB3D,EMB3D threat name withheld,0.442481,1
+2.4,TID-222,EMB3D,EMB3D threat name withheld,3.10353,1
+2.4,TID-301,EMB3D,EMB3D threat name withheld,2.57489,1
+2.4,TID-310,EMB3D,EMB3D threat name withheld,1.11947,1
+2.4,TID-326,EMB3D,EMB3D threat name withheld,1.11947,1
+2.4,TID-401,EMB3D,EMB3D threat name withheld,1.11947,1
+2.4,TID-404,EMB3D,EMB3D threat name withheld,3.10353,1
+2.4,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+2.4,TID-406,EMB3D,EMB3D threat name withheld,0.484329,1
+2.4,TID-407,EMB3D,EMB3D threat name withheld,0.131702,1
+2.4,TID-408,EMB3D,EMB3D threat name withheld,0.816552,1
+2.4,TID-412,EMB3D,EMB3D threat name withheld,0.612414,1
+2.5,T0800,ATT&CK ICS,Inhibit Response Function,2.12366,1
+2.5,T0801,ATT&CK ICS,Collection,0.77835,1
+2.5,T0803,ATT&CK ICS,Inhibit Response Function,3.14089,1
+2.5,T0804,ATT&CK ICS,Inhibit Response Function,3.14089,1
+2.5,T0805,ATT&CK ICS,Inhibit Response Function,1.57044,1
+2.5,T0806,ATT&CK ICS,Impair Process Control,1.57044,1
+2.5,T0807,ATT&CK ICS,Execution,3.04237,1
+2.5,T0809,ATT&CK ICS,Inhibit Response Function,5.49655,1
+2.5,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+2.5,T0814,ATT&CK ICS,Inhibit Response Function,5.49655,1
+2.5,T0816,ATT&CK ICS,Inhibit Response Function,2.12366,1
+2.5,T0820,ATT&CK ICS,Evasion,0.597888,1
+2.5,T0823,ATT&CK ICS,Execution,3.04237,1
+2.5,T0830,ATT&CK ICS,Collection,0.143897,1
+2.5,T0834,ATT&CK ICS,Execution,1.7385,1
+2.5,T0838,ATT&CK ICS,Inhibit Response Function,0.785222,1
+2.5,T0840,ATT&CK ICS,Discovery,0.0609733,1
+2.5,T0842,ATT&CK ICS,Discovery,0.0152433,1
+2.5,T0846,ATT&CK ICS,Discovery,0.0609733,1
+2.5,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+2.5,T0848,ATT&CK ICS,Initial Access,0.0269232,1
+2.5,T0849,ATT&CK ICS,Evasion,0.597888,1
+2.5,T0852,ATT&CK ICS,Collection,0.50364,1
+2.5,T0853,ATT&CK ICS,Execution,3.04237,1
+2.5,T0855,ATT&CK ICS,Impair Process Control,1.57044,1
+2.5,T0856,ATT&CK ICS,Evasion; Impair Process Control,2.74827,2
+2.5,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,1.57044,2
+2.5,T0859,ATT&CK ICS,Lateral Movement; Persistence,0.261576,2
+2.5,T0861,ATT&CK ICS,Collection,0.194588,1
+2.5,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+2.5,T0863,ATT&CK ICS,Execution,2.21914,1
+2.5,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0471156,2
+2.5,T0869,ATT&CK ICS,Command and Control,0.0471156,1
+2.5,T0871,ATT&CK ICS,Execution,0.434625,1
+2.5,T0872,ATT&CK ICS,Evasion,1.0463,1
+2.5,T0878,ATT&CK ICS,Inhibit Response Function,1.57044,1
+2.5,T0881,ATT&CK ICS,Inhibit Response Function,2.74827,1
+2.5,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+2.5,T0885,ATT&CK ICS,Command and Control,0.0471156,1
+2.5,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.00871048,2
+2.5,T0888,ATT&CK ICS,Discovery,0.0609733,1
+2.5,T0890,ATT&CK ICS,Privilege Escalation,0.597888,1
+2.5,T0892,ATT&CK ICS,Inhibit Response Function,4.85409,1
+2.5,T0893,ATT&CK ICS,Collection,0.50364,1
+2.5,T0894,ATT&CK ICS,Evasion,1.17946,1
+2.5,T0895,ATT&CK ICS,Execution,2.68677,1
+2.5,TID-101,EMB3D,EMB3D threat name withheld,2.30113,1
+2.5,TID-102,EMB3D,EMB3D threat name withheld,2.30113,1
+2.5,TID-103,EMB3D,EMB3D threat name withheld,0.699596,1
+2.5,TID-105,EMB3D,EMB3D threat name withheld,0.338425,1
+2.5,TID-222,EMB3D,EMB3D threat name withheld,4.6698,1
+2.5,TID-301,EMB3D,EMB3D threat name withheld,2.73016,1
+2.5,TID-310,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-311,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-312,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-313,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-314,EMB3D,EMB3D threat name withheld,0.808504,1
+2.5,TID-315,EMB3D,EMB3D threat name withheld,1.21276,1
+2.5,TID-316,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-317,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-318,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-328,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-329,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-330,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-401,EMB3D,EMB3D threat name withheld,1.61701,1
+2.5,TID-404,EMB3D,EMB3D threat name withheld,4.6698,1
+2.5,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+2.5,TID-407,EMB3D,EMB3D threat name withheld,0.380473,1
+2.5,TID-411,EMB3D,EMB3D threat name withheld,0.189917,1
+2.6,T0800,ATT&CK ICS,Inhibit Response Function,3.72154,1
+2.6,T0801,ATT&CK ICS,Collection,1.89876,1
+2.6,T0804,ATT&CK ICS,Inhibit Response Function,2.75207,1
+2.6,T0805,ATT&CK ICS,Inhibit Response Function,1.37603,1
+2.6,T0807,ATT&CK ICS,Execution,3.0517,1
+2.6,T0809,ATT&CK ICS,Inhibit Response Function,4.81612,1
+2.6,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+2.6,T0814,ATT&CK ICS,Inhibit Response Function,4.81612,1
+2.6,T0816,ATT&CK ICS,Inhibit Response Function,3.72154,1
+2.6,T0820,ATT&CK ICS,Evasion,0.609385,1
+2.6,T0822,ATT&CK ICS,Initial Access,0.0538466,1
+2.6,T0823,ATT&CK ICS,Execution,3.0517,1
+2.6,T0830,ATT&CK ICS,Collection,0.351033,1
+2.6,T0834,ATT&CK ICS,Execution,1.74383,1
+2.6,T0840,ATT&CK ICS,Discovery,0.121947,1
+2.6,T0842,ATT&CK ICS,Discovery,0.0609734,1
+2.6,T0846,ATT&CK ICS,Discovery,0.121947,1
+2.6,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+2.6,T0849,ATT&CK ICS,Evasion,0.609385,1
+2.6,T0853,ATT&CK ICS,Execution,3.0517,1
+2.6,T0856,ATT&CK ICS,Evasion; Impair Process Control,2.40806,2
+2.6,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,1.37603,2
+2.6,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.06642,2
+2.6,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+2.6,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0942313,2
+2.6,T0869,ATT&CK ICS,Command and Control,0.0942313,1
+2.6,T0871,ATT&CK ICS,Execution,1.74383,1
+2.6,T0872,ATT&CK ICS,Evasion,1.06642,1
+2.6,T0881,ATT&CK ICS,Inhibit Response Function,2.40806,1
+2.6,T0884,ATT&CK ICS,Command and Control,0.188463,1
+2.6,T0885,ATT&CK ICS,Command and Control,0.0942313,1
+2.6,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.034842,2
+2.6,T0888,ATT&CK ICS,Discovery,0.121947,1
+2.6,T0890,ATT&CK ICS,Privilege Escalation,0.609385,1
+2.6,T0892,ATT&CK ICS,Inhibit Response Function,4.25319,1
+2.6,TID-101,EMB3D,EMB3D threat name withheld,3.3584,1
+2.6,TID-102,EMB3D,EMB3D threat name withheld,3.3584,1
+2.6,TID-103,EMB3D,EMB3D threat name withheld,1.02103,1
+2.6,TID-105,EMB3D,EMB3D threat name withheld,0.626142,1
+2.6,TID-222,EMB3D,EMB3D threat name withheld,4.62108,1
+2.6,TID-301,EMB3D,EMB3D threat name withheld,1.85381,1
+2.6,TID-310,EMB3D,EMB3D threat name withheld,0.412026,1
+2.6,TID-326,EMB3D,EMB3D threat name withheld,1.6481,1
+2.6,TID-401,EMB3D,EMB3D threat name withheld,1.6481,1
+2.6,TID-404,EMB3D,EMB3D threat name withheld,4.62108,1
+2.6,TID-405,EMB3D,EMB3D threat name withheld,0.137467,1
+2.6,TID-406,EMB3D,EMB3D threat name withheld,0.201804,1
+2.6,TID-407,EMB3D,EMB3D threat name withheld,0.193895,1
+2.6,TID-408,EMB3D,EMB3D threat name withheld,1.20215,1
+2.6,TID-412,EMB3D,EMB3D threat name withheld,0.901609,1
+2.7,AML.T0010.003,ATLAS,Initial Access,0.0471156,1
+2.7,AML.T0018,ATLAS,ML Attack Staging; Persistence,0.829517,2
+2.7,AML.T0024.001,ATLAS,Exfiltration,0.515581,1
+2.7,AML.T0024.002,ATLAS,Exfiltration,0.515581,1
+2.7,AML.T0031,ATLAS,Erode ML Model Integrity,4.67537,1
+2.7,AML.T0040,ATLAS,ML Model Access,0.577682,1
+2.7,TID-101,EMB3D,EMB3D threat name withheld,3.70046,1
+2.7,TID-102,EMB3D,EMB3D threat name withheld,3.70046,1
+2.7,TID-103,EMB3D,EMB3D threat name withheld,1.12503,1
+2.7,TID-105,EMB3D,EMB3D threat name withheld,0.803487,1
+2.7,TID-109,EMB3D,EMB3D threat name withheld,1.7103,1
+2.7,TID-222,EMB3D,EMB3D threat name withheld,5.54647,1
+2.7,TID-301,EMB3D,EMB3D threat name withheld,2.31651,1
+2.7,TID-310,EMB3D,EMB3D threat name withheld,1.99016,1
+2.7,TID-326,EMB3D,EMB3D threat name withheld,1.99016,1
+2.7,TID-401,EMB3D,EMB3D threat name withheld,1.99016,1
+2.7,TID-404,EMB3D,EMB3D threat name withheld,5.54647,1
+2.7,TID-405,EMB3D,EMB3D threat name withheld,0.0687333,1
+2.7,TID-406,EMB3D,EMB3D threat name withheld,0.807215,1
+2.7,TID-407,EMB3D,EMB3D threat name withheld,0.468274,1
+2.7,TID-408,EMB3D,EMB3D threat name withheld,1.45165,1
+2.8,AML.T0010,ATLAS,Initial Access,0.00623798,1
+2.8,AML.T0010.002,ATLAS,Initial Access,0.00981908,1
+2.8,AML.T0020,ATLAS,Persistence; Resource Development,0.223581,2
+2.8,AML.T0031,ATLAS,Erode ML Model Integrity,5.0663,1
+2.8,AML.T0043.004,ATLAS,ML Attack Staging,0.0171042,1
+3.1,AML.T0010.002,ATLAS,Initial Access,0.0392763,1
+3.1,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,0.390926,3
+3.1,AML.T0043,ATLAS,ML Attack Staging,0.0392763,1
+3.1,TID-101,EMB3D,EMB3D threat name withheld,5.47295,1
+3.1,TID-102,EMB3D,EMB3D threat name withheld,5.47295,1
+3.1,TID-103,EMB3D,EMB3D threat name withheld,1.6639,1
+3.1,TID-105,EMB3D,EMB3D threat name withheld,1.88593,1
+3.1,TID-109,EMB3D,EMB3D threat name withheld,2.73648,1
+3.1,TID-222,EMB3D,EMB3D threat name withheld,8.82701,1
+3.1,TID-301,EMB3D,EMB3D threat name withheld,8.93973,1
+3.1,TID-310,EMB3D,EMB3D threat name withheld,0.684119,1
+3.1,TID-326,EMB3D,EMB3D threat name withheld,2.73648,1
+3.1,TID-401,EMB3D,EMB3D threat name withheld,2.73648,1
+3.1,TID-404,EMB3D,EMB3D threat name withheld,8.82701,1
+3.1,TID-405,EMB3D,EMB3D threat name withheld,0.0343666,1
+3.1,TID-406,EMB3D,EMB3D threat name withheld,0.322886,1
+3.1,TID-407,EMB3D,EMB3D threat name withheld,0.321938,1
+3.1,TID-408,EMB3D,EMB3D threat name withheld,1.99602,1
+3.1,TID-412,EMB3D,EMB3D threat name withheld,1.49701,1
+3.2,AML.T0010.002,ATLAS,Initial Access,0.0392763,1
+3.2,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,0.444234,3
+3.2,AML.T0043,ATLAS,ML Attack Staging,0.0392763,1
+3.2,TID-101,EMB3D,EMB3D threat name withheld,5.50405,1
+3.2,TID-102,EMB3D,EMB3D threat name withheld,5.50405,1
+3.2,TID-103,EMB3D,EMB3D threat name withheld,1.67336,1
+3.2,TID-105,EMB3D,EMB3D threat name withheld,1.90971,1
+3.2,TID-109,EMB3D,EMB3D threat name withheld,2.39442,1
+3.2,TID-222,EMB3D,EMB3D threat name withheld,10.2035,1
+3.2,TID-301,EMB3D,EMB3D threat name withheld,4.69554,1
+3.2,TID-302,EMB3D,EMB3D threat name withheld,1.55482,1
+3.2,TID-310,EMB3D,EMB3D threat name withheld,3.10963,1
+3.2,TID-326,EMB3D,EMB3D threat name withheld,0.777408,1
+3.2,TID-401,EMB3D,EMB3D threat name withheld,3.10963,1
+3.2,TID-404,EMB3D,EMB3D threat name withheld,2.55087,1
+3.2,TID-405,EMB3D,EMB3D threat name withheld,0.0171833,1
+3.2,TID-406,EMB3D,EMB3D threat name withheld,1.1301,1
+3.2,TID-407,EMB3D,EMB3D threat name withheld,0.365839,1
+3.2,TID-408,EMB3D,EMB3D threat name withheld,2.2682,1
+3.3,AML.T0010.002,ATLAS,Initial Access,0.0392763,1
+3.3,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,0.595274,3
+3.3,AML.T0031,ATLAS,Erode ML Model Integrity,2.48926,1
+3.3,AML.T0043,ATLAS,ML Attack Staging,0.0392763,1
+3.3,T0800,ATT&CK ICS,Inhibit Response Function,8.21487,1
+3.3,T0801,ATT&CK ICS,Collection,2.14659,1
+3.3,T0804,ATT&CK ICS,Inhibit Response Function,3.03744,1
+3.3,T0805,ATT&CK ICS,Inhibit Response Function,3.03744,1
+3.3,T0807,ATT&CK ICS,Execution,3.49013,1
+3.3,T0809,ATT&CK ICS,Inhibit Response Function,5.31552,1
+3.3,T0812,ATT&CK ICS,Lateral Movement,0.0942312,1
+3.3,T0814,ATT&CK ICS,Inhibit Response Function,5.31552,1
+3.3,T0816,ATT&CK ICS,Inhibit Response Function,8.21487,1
+3.3,T0820,ATT&CK ICS,Evasion,0.770355,1
+3.3,T0822,ATT&CK ICS,Initial Access,0.0538465,1
+3.3,T0823,ATT&CK ICS,Execution,3.49013,1
+3.3,T0830,ATT&CK ICS,Collection,0.793699,1
+3.3,T0834,ATT&CK ICS,Execution,1.99436,1
+3.3,T0840,ATT&CK ICS,Discovery,0.0609733,1
+3.3,T0842,ATT&CK ICS,Discovery,0.0609733,1
+3.3,T0846,ATT&CK ICS,Discovery,0.0609733,1
+3.3,T0847,ATT&CK ICS,Initial Access,0.0221721,1
+3.3,T0849,ATT&CK ICS,Evasion,0.770355,1
+3.3,T0853,ATT&CK ICS,Execution,3.49013,1
+3.3,T0856,ATT&CK ICS,Evasion; Impair Process Control,5.31552,2
+3.3,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,3.03744,2
+3.3,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.34812,2
+3.3,T0862,ATT&CK ICS,Initial Access,0.0348419,1
+3.3,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.0942312,2
+3.3,T0869,ATT&CK ICS,Command and Control,0.0942312,1
+3.3,T0871,ATT&CK ICS,Execution,1.99436,1
+3.3,T0872,ATT&CK ICS,Evasion,1.34812,1
+3.3,T0881,ATT&CK ICS,Inhibit Response Function,5.31552,1
+3.3,T0884,ATT&CK ICS,Command and Control,0.0942312,1
+3.3,T0885,ATT&CK ICS,Command and Control,0.0942312,1
+3.3,T0886,ATT&CK ICS,Initial Access; Lateral Movement,0.0348419,2
+3.3,T0888,ATT&CK ICS,Discovery,0.0609733,1
+3.3,T0890,ATT&CK ICS,Privilege Escalation,0.770355,1
+3.3,T0892,ATT&CK ICS,Inhibit Response Function,2.34711,1
+3.3,TID-101,EMB3D,EMB3D threat name withheld,4.13581,1
+3.3,TID-102,EMB3D,EMB3D threat name withheld,4.13581,1
+3.3,TID-103,EMB3D,EMB3D threat name withheld,1.25738,1
+3.3,TID-105,EMB3D,EMB3D threat name withheld,0.964779,1
+3.3,TID-109,EMB3D,EMB3D threat name withheld,2.05236,1
+3.3,TID-222,EMB3D,EMB3D threat name withheld,5.82822,1
+3.3,TID-301,EMB3D,EMB3D threat name withheld,5.25683,1
+3.3,TID-310,EMB3D,EMB3D threat name withheld,0.520863,1
+3.3,TID-326,EMB3D,EMB3D threat name withheld,2.08345,1
+3.3,TID-401,EMB3D,EMB3D threat name withheld,2.08345,1
+3.3,TID-404,EMB3D,EMB3D threat name withheld,5.82822,1
+3.3,TID-405,EMB3D,EMB3D threat name withheld,0.0343666,1
+3.3,TID-406,EMB3D,EMB3D threat name withheld,0.242165,1
+3.3,TID-407,EMB3D,EMB3D threat name withheld,0.245112,1
+3.3,TID-408,EMB3D,EMB3D threat name withheld,1.51969,1
+3.3,TID-412,EMB3D,EMB3D threat name withheld,1.13977,1
+3.4,AML.T0010.002,ATLAS,Initial Access,0.0785528,1
+3.4,AML.T0015,ATLAS,Defense Evasion; Evade ML Model; Initial Access,1.58147,3
+3.4,AML.T0031,ATLAS,Erode ML Model Integrity,6.65091,1
+3.4,AML.T0043,ATLAS,ML Attack Staging,0.0785528,1
+3.4,T0800,ATT&CK ICS,Inhibit Response Function,11.5769,1
+3.4,T0801,ATT&CK ICS,Collection,2.58288,1
+3.4,T0803,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0804,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0805,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0806,ATT&CK ICS,Impair Process Control,4.28054,1
+3.4,T0809,ATT&CK ICS,Inhibit Response Function,7.49094,1
+3.4,T0812,ATT&CK ICS,Lateral Movement,0.188463,1
+3.4,T0814,ATT&CK ICS,Inhibit Response Function,5.61821,1
+3.4,T0816,ATT&CK ICS,Inhibit Response Function,11.5769,1
+3.4,T0820,ATT&CK ICS,Evasion,1.02331,1
+3.4,T0821,ATT&CK ICS,Execution,2.913,1
+3.4,T0830,ATT&CK ICS,Collection,0.955018,1
+3.4,T0834,ATT&CK ICS,Execution,2.913,1
+3.4,T0835,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0838,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0839,ATT&CK ICS,Impair Process Control; Persistence,4.28054,2
+3.4,T0840,ATT&CK ICS,Discovery,0.121947,1
+3.4,T0842,ATT&CK ICS,Discovery,0.121947,1
+3.4,T0843,ATT&CK ICS,Lateral Movement,0.107693,1
+3.4,T0845,ATT&CK ICS,Collection,1.47593,1
+3.4,T0846,ATT&CK ICS,Discovery,0.121947,1
+3.4,T0847,ATT&CK ICS,Initial Access,0.0443442,1
+3.4,T0848,ATT&CK ICS,Initial Access,0.107693,1
+3.4,T0855,ATT&CK ICS,Impair Process Control,2.14027,1
+3.4,T0856,ATT&CK ICS,Evasion; Impair Process Control,7.49094,2
+3.4,T0857,ATT&CK ICS,Inhibit Response Function; Persistence,4.28054,2
+3.4,T0858,ATT&CK ICS,Evasion; Execution,4.5019,2
+3.4,T0859,ATT&CK ICS,Lateral Movement; Persistence,1.79079,2
+3.4,T0861,ATT&CK ICS,Collection,2.58288,1
+3.4,T0862,ATT&CK ICS,Initial Access,0.0696839,1
+3.4,T0866,ATT&CK ICS,Initial Access; Lateral Movement,0.188463,2
+3.4,T0868,ATT&CK ICS,Collection,1.47593,1
+3.4,T0869,ATT&CK ICS,Command and Control,0.188463,1
+3.4,T0871,ATT&CK ICS,Execution,2.913,1
+3.4,T0872,ATT&CK ICS,Evasion,1.79079,1
+3.4,T0877,ATT&CK ICS,Collection,1.67128,1
+3.4,T0878,ATT&CK ICS,Inhibit Response Function,4.28054,1
+3.4,T0881,ATT&CK ICS,Inhibit Response Function,7.49094,1
+3.4,T0884,ATT&CK ICS,Command and Control,0.188463,1
+3.4,T0885,ATT&CK ICS,Command and Control,0.188463,1
+3.4,T0888,ATT&CK ICS,Discovery,0.121947,1
+3.4,T0889,ATT&CK ICS,Persistence,1.58147,1
+3.4,T0890,ATT&CK ICS,Privilege Escalation,1.02331,1
+3.4,T0892,ATT&CK ICS,Inhibit Response Function,6.61538,1
+3.4,TID-101,EMB3D,EMB3D threat name withheld,5.16199,1
+3.4,TID-102,EMB3D,EMB3D threat name withheld,5.16199,1
+3.4,TID-103,EMB3D,EMB3D threat name withheld,1.56936,1
+3.4,TID-105,EMB3D,EMB3D threat name withheld,1.38185,1
+3.4,TID-109,EMB3D,EMB3D threat name withheld,2.39442,1
+3.4,TID-222,EMB3D,EMB3D threat name withheld,8.12519,1
+3.4,TID-301,EMB3D,EMB3D threat name withheld,3.6564,1
+3.4,TID-302,EMB3D,EMB3D threat name withheld,1.38379,1
+3.4,TID-310,EMB3D,EMB3D threat name withheld,2.76757,1
+3.4,TID-326,EMB3D,EMB3D threat name withheld,2.76757,1
+3.4,TID-401,EMB3D,EMB3D threat name withheld,2.76757,1
+3.4,TID-404,EMB3D,EMB3D threat name withheld,8.12519,1
+3.4,TID-405,EMB3D,EMB3D threat name withheld,0.0687334,1
+3.4,TID-406,EMB3D,EMB3D threat name withheld,1.1301,1
+3.4,TID-407,EMB3D,EMB3D threat name withheld,0.651194,1
+3.4,TID-408,EMB3D,EMB3D threat name withheld,2.0187,1

@@ -1,0 +1,165 @@
+{
+  "src_lib_total": {
+    "statements": {
+      "covered": 2387,
+      "total": 5154,
+      "pct": 46.31
+    },
+    "branches": {
+      "covered": 1681,
+      "total": 4169,
+      "pct": 40.32
+    },
+    "functions": {
+      "covered": 627,
+      "total": 1349,
+      "pct": 46.47
+    },
+    "lines": {
+      "covered": 1637,
+      "total": 3329,
+      "pct": 49.17
+    }
+  },
+  "deterministic_core": {
+    "modules": 14,
+    "statements": {
+      "covered": 992,
+      "total": 1056,
+      "pct": 93.94
+    },
+    "branches": {
+      "covered": 653,
+      "total": 861,
+      "pct": 75.84
+    },
+    "functions": {
+      "covered": 285,
+      "total": 297,
+      "pct": 95.96
+    },
+    "lines": {
+      "covered": 624,
+      "total": 642,
+      "pct": 97.2
+    }
+  },
+  "core_modules": {
+    "analysis.ts": {
+      "statements": 95.88,
+      "branches": 86.58,
+      "functions": 88.88,
+      "lines": 95.65
+    },
+    "gapSummary.ts": {
+      "statements": 94.02,
+      "branches": 87.87,
+      "functions": 100,
+      "lines": 97.5
+    },
+    "kbParse.ts": {
+      "statements": 95.89,
+      "branches": 76.04,
+      "functions": 95.23,
+      "lines": 98.03
+    },
+    "provenance.ts": {
+      "statements": 100,
+      "branches": 90.9,
+      "functions": 100,
+      "lines": 100
+    },
+    "extractionHistory.ts": {
+      "statements": 100,
+      "branches": 87.5,
+      "functions": 100,
+      "lines": 100
+    },
+    "extractionPrompt.ts": {
+      "statements": 83.33,
+      "branches": 52.94,
+      "functions": 83.33,
+      "lines": 90
+    },
+    "replay.ts": {
+      "statements": 97.33,
+      "branches": 79.36,
+      "functions": 95.65,
+      "lines": 97.87
+    },
+    "replayFiles.ts": {
+      "statements": 87.17,
+      "branches": 62.5,
+      "functions": 100,
+      "lines": 100
+    },
+    "replayDiff.ts": {
+      "statements": 80.51,
+      "branches": 39.18,
+      "functions": 100,
+      "lines": 85.36
+    },
+    "sha256.ts": {
+      "statements": 100,
+      "branches": 100,
+      "functions": 100,
+      "lines": 100
+    },
+    "baselineDerive.ts": {
+      "statements": 96.15,
+      "branches": 75.75,
+      "functions": 100,
+      "lines": 100
+    },
+    "evaluation.ts": {
+      "statements": 97.39,
+      "branches": 85.71,
+      "functions": 100,
+      "lines": 100
+    },
+    "useCaseReport.ts": {
+      "statements": 96.26,
+      "branches": 65,
+      "functions": 100,
+      "lines": 100
+    },
+    "architecture-parse.ts": {
+      "statements": 84.5,
+      "branches": 62.5,
+      "functions": 100,
+      "lines": 100
+    }
+  },
+  "server_modules": {
+    "extract.server.ts": {
+      "statements": 5.55,
+      "branches": 7.29,
+      "functions": 6.66,
+      "lines": 6.77
+    },
+    "kb.server.ts": {
+      "statements": 4.1,
+      "branches": 0,
+      "functions": 0,
+      "lines": 6
+    },
+    "feed.server.ts": {
+      "statements": 21.49,
+      "branches": 15.99,
+      "functions": 20.15,
+      "lines": 24
+    },
+    "cve.server.ts": {
+      "statements": 23.8,
+      "branches": 42.1,
+      "functions": 25,
+      "lines": 23.07
+    },
+    "threatModel.ts": {
+      "statements": 8.45,
+      "branches": 10,
+      "functions": 4.76,
+      "lines": 11.62
+    }
+  }
+}

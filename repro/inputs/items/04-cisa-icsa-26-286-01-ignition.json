@@ -1,0 +1,102 @@
+{
+  "id": "04-cisa-icsa-26-286-01-ignition",
+  "purpose": "Enterprise-only techniques without a component mapping (control case); one model-proposed ICS equivalent (T1059 -> T0807) has no established equivalence",
+  "source": {
+    "name": "CISA all cybersecurity advisories",
+    "url": "https://cisa.gov/news-events/ics-advisories/icsa-26-286-01",
+    "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "licence": "U.S. Government work authored by CISA, not subject to copyright in the United States (17 U.S.C. § 105); marked TLP:CLEAR.",
+    "published_date": "2026-10-13",
+    "retrieved_from": "Maribly production database via the owner's dataset export"
+  },
+  "title": "Inductive Automation Ignition Software",
+  "content": "View CSAF \nSummary\nSuccessful exploitation of this vulnerability could allow an authenticated low-level user to escalate their privileges to a higher level. \nThe following versions of Inductive Automation Ignition Software are affected:\nIgnition >=8.1.0|<=8.1.54 (CVE-2026-92817)\nIgnition >=8.3.0|<=8.3.8 (CVE-2026-92817)\nCVSS \nVendor \nEquipment \nv3 8.8 \nInductive Automation \nIgnition \n1 Vulnerability \nIncorrect Authorization \nBackground\nCritical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology\nCountries/Areas Deployed: Worldwide\nCompany Headquarters Location: United States\nVulnerabilities\nCVE-2026-92817\nThe Ignition Perspective module does not properly validate session privileges when determining Designer-level access. An authenticated user with access to a Vision project could provide their valid Vision session identifier and gain Designer-level privileges. An attacker could exploit these elevated privileges to execute arbitrary code in the context of the Ignition Gateway process.\nRead More \n2 Affected Products\nInductive Automation Ignition: >=8.1.0|<=8.1.54\nProduct Status: known_affected\nRemediations\nMitigation \nInductive Automation released version 8.3.9 in August 2025 and version 8.1.55 in September 2026 to address this issue. Users are recommended to update to the newest version available.\nMitigation \nFor more information, see the publication at the Inductive Automation Trust Center.\nInductive Automation Ignition: >=8.3.0|<=8.3.8\nProduct Status: known_affected\nRemediations\nMitigation \nInductive Automation released version 8.3.9 in August 2025 and version 8.1.55 in September 2026 to address this issue. Users are recommended to update to the newest version available.\nMitigation \nFor more information, see the publication at the Inductive Automation Trust Center.\nAdditional Metrics\nRelevant CWE: CWE-863 Incorrect Authorization \nCVSS Version \nBase Score \nBase Severity \nVector String \n3.1 \n8.8 \nHIGH \nCVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H \n4.0 \n8.7 \nHIGH \nCVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N \nView CVE Details \nAcknowledgments\nTim Hemingway reported this vulnerability to Inductive Automation.\nLegal Notice and Terms of Use\nThis product is provided subject to this Notification ( https://www.cisa.gov/notification ) and this Privacy & Use policy ( https://www.cisa.gov/privacy-policy ).\nRecommended Practices\nCISA recommends users take defensive measures to minimize the risk of exploitation of this vulnerability.\nMinimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.\nLocate control system networks and remote devices behind firewalls and isolating them from business networks.\nWhen remote access is required, use more secure methods, such as virtual private networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.\nCISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.\nCISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.\nCISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.\nAdditional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.\nOrganizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.\nCISA also recommends users take the following measures to protect themselves from social engineering attacks:\nDo not click web links or open attachments in unsolicited email messages.\nRefer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.\nRefer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.\nNo known public exploitation specifically targeting this vulnerability has been reported to CISA at this time.\nRevision History\nInitial Release Date: 2026-10-13\nDate \nRevision \nSummary \n2026-09-13 \n1 \nInitial Publication \nLegal Notice and Terms of Use",
+  "extraction": {
+    "raw": {
+      "cves": [
+        {
+          "id": "CVE-2026-92817",
+          "evidence_text": "Ignition >=8.1.0|<=8.1.54 (CVE-2026-92817)"
+        },
+        {
+          "id": "CVE-2026-92817",
+          "evidence_text": "Ignition >=8.3.0|<=8.3.8 (CVE-2026-92817)"
+        }
+      ],
+      "ttps": [
+        {
+          "id": "T1068",
+          "name": "Exploitation for Privilege Escalation",
+          "framework": "ATT&CK Enterprise",
+          "rationale": "CVE-2026-92817 allows privilege escalation in Inductive Automation Ignition.",
+          "mapping_type": "explicit",
+          "component_ids": [],
+          "evidence_text": "Successful exploitation of this vulnerability could allow an authenticated low-level user to escalate their privileges to a higher level.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": "T0890"
+        },
+        {
+          "id": "T1059",
+          "name": "Command and Scripting Interpreter",
+          "framework": "ATT&CK Enterprise",
+          "rationale": "Execution of arbitrary code via elevated privileges.",
+          "mapping_type": "inferred",
+          "component_ids": [],
+          "evidence_text": "An attacker could exploit these elevated privileges to execute arbitrary code in the context of the Ignition Gateway process.",
+          "evidence_type": "vulnerability",
+          "ics_equivalent_id": "T0807"
+        }
+      ],
+      "malware": [],
+      "threat_actors": [],
+      "direct_components": [],
+      "affected_technologies": []
+    },
+    "model": "gemini-3.5-flash-lite (openai-compatible; reasoning=low); fallback from gemini-3.8-flash",
+    "app_version": "v1.0.0+ad8d739",
+    "created_at": "2026-10-14T04:01:39.859396+00:00",
+    "updated_at": "2026-10-14T04:01:39.786+00:00",
+    "cve_checks": {
+      "CVE-2026-92817": {
+        "status": "VALID",
+        "description": "The Ignition Perspective module does not properly validate session privileges when determining Designer-level access. An authenticated user with access to a Vision project could provide their valid Vision session identifier and gain Designer-level privileges. An attacker could exploit these elevated privileges to execute arbitrary code in the context of the Ignition Gateway process."
+      }
+    }
+  },
+  "production_validation": {
+    "ttps": [
+      {
+        "framework": "ATT&CK Enterprise",
+        "id": "T1068",
+        "status": "VALID",
+        "evidence_verified": true
+      },
+      {
+        "framework": "ATT&CK Enterprise",
+        "id": "T1059",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "cves": [
+      {
+        "id": "CVE-2026-92817",
+        "status": "VALID",
+        "evidence_verified": true
+      },
+      {
+        "id": "CVE-2026-92817",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "direct_components": []
+  },
+  "provenance": {
+    "export_exported_at": "2026-10-20T08:46:58.974Z",
+    "export_sha256": "e32f3e1bd55500b76ec1a19b6988934411957618c3de3f838a1c331b1f51b153",
+    "report_id": "4bcf9ec7-e902-40f5-9642-46e835162e64",
+    "extraction_id": "132b7fbe-92c1-460c-8cfd-f82fb5bc873d",
+    "content_sha256": "ebdb317fbaa394635700bcacbbf410d47878889c9a6cfb07522f68da71318cdf"
+  }
+}

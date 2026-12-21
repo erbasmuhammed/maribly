@@ -1,0 +1,24 @@
+{
+  "package": {
+    "version": "1.0.3",
+    "doi": "10.5281/zenodo.23159723",
+    "licence": "CC-BY-4.0",
+    "input": "data/02_risk/retained_risk_instances.csv",
+    "input_sha256": "386594fee11b678120ac998542c79fef7738126ccd0c0664741d79088aad518a"
+  },
+  "retained_risk_instances": 1453,
+  "baseline_rows": 1319,
+  "records_sum": 1453,
+  "rows_by_framework": {
+    "ATLAS": 34,
+    "ATT&CK ICS": 844,
+    "EMB3D": 441
+  },
+  "pairs_with_several_consequences": 128,
+  "emb3d_consequence": "replaced by \"EMB3D threat name withheld\" in all 441 EMB3D rows",
+  "components_checked": 34,
+  "components_mismatching_architecture": [],
+  "output": "repro/inputs/baseline/baseline-pasta-v1.0.3.csv",
+  "output_sha256": "f4fa47b5ea161a65ebb06226fe2dc253fe15b40960e730f0c218e2845f94a08a",
+  "unredacted_sha256": "b589d55de5424cf96a95d58d4bdc70dce2a02e0e230f328aadcbba2bd1d71127"
+}

@@ -1,0 +1,21 @@
+{
+  "repo_ref": "phase2/scientific-validation",
+  "commit": "27c679549d3487c2b95f2c574a84d348856e36fb",
+  "date_utc": "2026-10-20T11:17:00Z",
+  "machine": {"os": "Linux 6.18.44-fc-v139", "cpus": 2, "bun": "1.4.2", "node": "v22.22.0"},
+  "environment": "env -i, empty HOME, empty Bun cache, fresh shallow clone, no .env",
+  "tests": "Test Files 40 passed (40); Tests 434 passed (434)",
+  "steps": [
+    {"step":"clone","exit":0,"seconds":1.1},
+    {"step":"install","exit":0,"seconds":15.7},
+    {"step":"typecheck","exit":0,"seconds":39.7},
+    {"step":"lint","exit":0,"seconds":13.2},
+    {"step":"test","exit":0,"seconds":59.9},
+    {"step":"replay","exit":0,"seconds":0.2},
+    {"step":"repro-diff-check","exit":0,"seconds":0.0},
+    {"step":"use-case-pages","exit":0,"seconds":0.3},
+    {"step":"build","exit":0,"seconds":20.4},
+    {"step":"migrations","exit":0,"seconds":2.5}
+  ],
+  "passed": true
+}

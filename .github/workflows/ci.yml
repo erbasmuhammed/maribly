@@ -1,0 +1,101 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+      - run: bun install --frozen-lockfile
+      - name: Lint
+        run: bun run lint
+      - name: Typecheck
+        run: bun run typecheck
+      - name: Tests
+        run: bun run test
+  # Reproducibility package and clean installation on a machine that never saw the development environment.
+  reproducibility:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+      - run: bun install --frozen-lockfile
+      - name: Offline replay of the frozen dataset (byte-identical expected output)
+        run: bun run replay
+      - name: Every difference to the dataset 1.0.0 result is explained
+        run: bun scripts/repro/diff-results.ts --check
+      - name: Use-case pages are up to date
+        run: bun scripts/repro/use-case.ts && git diff --exit-code -- docs/use-cases
+      - name: Determinism (repeated runs and permuted inputs)
+        run: |
+          bun scripts/dev/bench-replay.ts --runs 20 --permutations 50 | tee bench.json
+          grep -q '"permutation_equals_expected": true' bench.json
+          grep -q '"equals_expected": true' bench.json
+      - name: Database migrations on a throw-away PostgreSQL 16 cluster
+        run: |
+          sudo apt-get install -y -q postgresql-16 >/dev/null || true
+          bash scripts/dev/test-migrations.sh
+      - name: Check documentation, metadata and distribution files
+        run: |
+          clean="$(mktemp -d)"
+          git archive HEAD | tar -xf - -C "$clean"
+          python3 scripts/release/check-public-tree.py "$clean"
+          bun scripts/release/check-emb3d-names.ts --root "$clean" --json
+      - name: Production build without secrets
+        run: bun run build
+
+  dependency-audit:
+    timeout-minutes: 8
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      - name: Audit production dependencies
+        run: bun audit --prod --audit-level=low
+      - name: Audit the full lockfile including development dependencies
+        if: always() && !cancelled()
+        run: bun audit --audit-level=low
+      - name: Check the current repository snapshot with redacted output
+        if: always() && !cancelled()
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=8.24.2
+          archive="gitleaks_${version}_linux_x64.tar.gz"
+          scan_dir="$(mktemp -d)"
+          base="https://github.com/gitleaks/gitleaks/releases/download/v$version"
+          curl --fail --silent --show-error --location "$base/$archive" -o "$scan_dir/$archive"
+          curl --fail --silent --show-error --location "$base/gitleaks_${version}_checksums.txt" -o "$scan_dir/checksums.txt"
+          (cd "$scan_dir"; awk -v file="$archive" '$2 == file' checksums.txt | sha256sum --strict --check -)
+          tar -xzf "$scan_dir/$archive" -C "$scan_dir" gitleaks
+          mkdir "$scan_dir/current"
+          git archive HEAD | tar -xf - -C "$scan_dir/current"
+          # The frozen comparison repeats its item identifier in a field named key.
+          # Omit only the byte-identical known line in this disposable copy.
+          fixture="$scan_dir/current/repro/expected/v1-to-v2-differences.json"
+          if [[ -f "$fixture" ]] && [[ "$(sed -n '19p' "$fixture" | sha256sum | cut -d' ' -f1)" == "acc072fbd5f4515152096c1d6b5f395df3ed7c8a7ee175d57f31d7bc61ed09b3" ]]; then
+            sed -i '19s/"key"/"item_id"/' "$fixture"
+          fi
+          "$scan_dir/gitleaks" dir --redact=100 --no-banner --no-color --report-format json --report-path "$scan_dir/result.json" "$scan_dir/current" || {
+            jq -r '.[] | [.File, .RuleID, .StartLine] | @tsv' "$scan_dir/result.json"
+            exit 1
+          }

@@ -1,0 +1,121 @@
+{
+  "by_cause": {
+    "input: item replaced in dataset 1.1.0 (redistribution rights)": 11
+  },
+  "differences": [
+    {
+      "after": "COVERED_BY_EQUIVALENT",
+      "before": "absent",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-arxiv-2610-06258-satbleed",
+      "key": "02-arxiv-2610-06258-satbleed|1.1.3|ATT&CK Enterprise|T1210",
+      "kind": "finding"
+    },
+    {
+      "after": "present",
+      "before": "absent",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-arxiv-2610-06258-satbleed",
+      "key": "02-arxiv-2610-06258-satbleed",
+      "kind": "item"
+    },
+    {
+      "after": "absent",
+      "before": "COVERED_BY_EQUIVALENT",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK Enterprise|T1021.005",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "NEW_TO_MODEL",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK Enterprise|T1110.003",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "ALREADY_MODELLED",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0816",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "NEW_TO_MODEL",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0829",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "NEW_FOR_COMPONENT",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0836",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "NEW_FOR_COMPONENT",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0878",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "NEW_TO_MODEL",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0883",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "ALREADY_MODELLED",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists|1.3.1|ATT&CK ICS|T0892",
+      "kind": "finding"
+    },
+    {
+      "after": "absent",
+      "before": "present",
+      "cause": "input: item replaced in dataset 1.1.0 (redistribution rights)",
+      "item": "02-cisa-aa25-343a-hacktivists",
+      "key": "02-cisa-aa25-343a-hacktivists",
+      "kind": "item"
+    }
+  ],
+  "from": {
+    "dataset_version": "1.0.0",
+    "path": "expected/replay-output.json"
+  },
+  "gap_summary_changes": {
+    "findings": {
+      "after": 7,
+      "before": 12
+    },
+    "newForComponent": {
+      "after": 3,
+      "before": 5
+    },
+    "newToModel": {
+      "after": 4,
+      "before": 7
+    },
+    "total": {
+      "after": 7,
+      "before": 12
+    }
+  },
+  "to": {
+    "path": "expected/replay-output-v2.json"
+  },
+  "unexplained": []
+}

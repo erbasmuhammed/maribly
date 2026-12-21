@@ -1,0 +1,109 @@
+{
+  "id": "12-arxiv-2610-07510-agent-backdoor",
+  "purpose": "arXiv abstract where the model returned an ATLAS name that does not match the knowledge base (NAME_MISMATCH) next to a valid technique",
+  "source": {
+    "name": "arXiv — adversarial attacks on autonomous ships",
+    "url": "https://arxiv.org/abs/2610.07510v2",
+    "publisher": "arXiv (arXiv — adversarial attacks on autonomous ships)",
+    "licence": "arXiv descriptive metadata (title and abstract; the stored text is the first 700 characters of the abstract), CC0 1.0 per the arXiv API Terms of Use (https://info.arxiv.org/help/api/tou.html), which define descriptive metadata as including the abstract. The paper itself keeps its authors' licence and is not included.",
+    "published_date": "2026-10-05",
+    "retrieved_from": "Maribly production database via the owner's dataset export"
+  },
+  "title": "Understanding and Enhancing Backdoor Persistency in LLM Agent Post-Training",
+  "content": "Developers can build LLM agents by adapting third-party models through benign post-training. We study a supply-chain threat in which an attacker supplies a model with a backdoor: hidden behavior that produces malicious outputs when a particular input pattern appears. Focusing on software-engineering agents, we ask whether such backdoors survive the developer's supervised fine-tuning (SFT) and subsequent task-level reinforcement learning (RL). We observe that benign SFT substantially reduces attack success, but subsequent RL often preserves the residual behavior and sometimes even increases attack success. Our analysis of backdoor erosion during SFT identifies two factors that may favor survi…",
+  "extraction": {
+    "raw": {
+      "cves": [],
+      "ttps": [
+        {
+          "id": "AML.T0010.003",
+          "name": "AI Supply Chain Compromise",
+          "framework": "ATLAS",
+          "rationale": "An attacker supplies a third-party model with a backdoor as part of a supply-chain threat.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "2.2",
+            "2.7"
+          ],
+          "evidence_text": "We study a supply-chain threat in which an attacker supplies a model with a backdoor: hidden behavior that produces malicious outputs when a particular input pattern appears.",
+          "evidence_type": "hypothetical_threat",
+          "ics_equivalent_id": null
+        },
+        {
+          "id": "AML.T0018.000",
+          "name": "Poison AI Model",
+          "framework": "ATLAS",
+          "rationale": "The model is supplied with a backdoor representing hidden malicious behavior.",
+          "mapping_type": "explicit",
+          "component_ids": [
+            "2.2",
+            "2.7"
+          ],
+          "evidence_text": "We study a supply-chain threat in which an attacker supplies a model with a backdoor: hidden behavior that produces malicious outputs when a particular input pattern appears.",
+          "evidence_type": "hypothetical_threat",
+          "ics_equivalent_id": null
+        }
+      ],
+      "malware": [],
+      "threat_actors": [],
+      "direct_components": [
+        {
+          "rationale": "The report focuses on LLM agents and post-training adaptation, mapping to the Machine Learning and Adaptive Algorithm Module.",
+          "confidence": 0.9,
+          "component_id": "2.2",
+          "evidence_text": "Developers can build LLM agents by adapting third-party models through benign post-training.",
+          "evidence_type": "hypothetical_threat"
+        },
+        {
+          "rationale": "The targeted model represents the deployed AI/ML model used in autonomous reasoning.",
+          "confidence": 0.9,
+          "component_id": "2.7",
+          "evidence_text": "We study a supply-chain threat in which an attacker supplies a model with a backdoor: hidden behavior that produces malicious outputs when a particular input pattern appears.",
+          "evidence_type": "hypothetical_threat"
+        }
+      ],
+      "affected_technologies": []
+    },
+    "model": "gemini-3.5-flash-lite (openai-compatible; reasoning=low); fallback from gemini-3.8-flash",
+    "app_version": "v1.0.0+588a9ff",
+    "created_at": "2026-10-10T06:33:10.049703+00:00",
+    "updated_at": "2026-10-10T06:33:09.867+00:00",
+    "cve_checks": {}
+  },
+  "production_validation": {
+    "ttps": [
+      {
+        "framework": "ATLAS",
+        "id": "AML.T0010.003",
+        "status": "NAME_MISMATCH",
+        "evidence_verified": true
+      },
+      {
+        "framework": "ATLAS",
+        "id": "AML.T0018.000",
+        "status": "VALID",
+        "evidence_verified": true
+      }
+    ],
+    "cves": [],
+    "direct_components": [
+      {
+        "component_id": "2.2",
+        "component_known": true,
+        "evidence_verified": true
+      },
+      {
+        "component_id": "2.7",
+        "component_known": true,
+        "evidence_verified": true
+      }
+    ]
+  },
+  "provenance": {
+    "export_exported_at": "2026-10-20T08:46:58.974Z",
+    "export_sha256": "e32f3e1bd55500b76ec1a19b6988934411957618c3de3f838a1c331b1f51b153",
+    "report_id": "c8ce4ab6-386c-4b04-97c4-5b2a2f3415ac",
+    "extraction_id": "22528e41-b474-4685-8f75-f2c891c494f5",
+    "content_sha256": "a5165c3b7c9545613581bbd356fbe6d06afccaa88abede06871460af250db1a8"
+  }
+}

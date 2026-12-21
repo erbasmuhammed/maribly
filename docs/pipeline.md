@@ -2,6 +2,9 @@
 
 1. **Schedule** — pg_cron calls `POST /api/public/hooks/feed-ingest` hourly with a bearer token from
    `cron_tokens`. Scheduled runs closer than 30 minutes to the previous scheduled run are refused and logged.
+   Full scans normally run every three hours. Between scans, the scheduler processes the oldest eligible
+   reports within the daily cap and reserves capacity for later scans. Full runs alternate priority work
+   with the oldest eligible reports. The run history identifies interrupted and partial runs separately.
    Hand-started runs are logged as MANUAL and excluded from live latency.
 2. **Fetch** — Each due source is fetched (RSS/Atom, CISA KEV, NVD, GHSA, arXiv, OpenAlex, Semantic Scholar and
    Crossref paper queries, CSAF advisory directories (`csaf_dir`), ransomware.live claims filtered to
@@ -21,7 +24,8 @@
    with the reason, with a 5% audit sample to estimate filter recall. A one-off owner action (Settings → Sources,
    "Filter earlier news") applies the same rule to items collected before the filter existed.
 6. **AI triage** (prompt `triage-v5`, given the ship's component list; relevance must name a listed part) — batches of 10, relevance 0-1 + criterion: *maritime* (cyber security
-   concerning ships, ports, maritime navigation/communication) or *technology* (an attack, vulnerability or
+   concerning ships, ports, maritime navigation/communication), *shore* (incidents or claims involving maritime
+   organisations on land), or *technology* (an attack, vulnerability or
    research on technology an autonomous ship runs on: AI/ML and its supply chain, perception and sensor fusion,
    robotics/autonomy software, ICS/embedded). Bounded by a persisted daily cap.
 7. **AI extraction** — forced tool call returning techniques, CVEs, actors, malware, technologies and direct

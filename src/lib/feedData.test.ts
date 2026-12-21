@@ -34,3 +34,17 @@ describe("schedule health", () => {
     await expect(fetchScheduleHealth()).rejects.toThrow("permission denied");
   });
 });
+
+it("keeps a recovered scan out of last success even if a queue call succeeds afterwards", async () => {
+  const time = (m: number) => new Date(Date.now() - m * 60_000).toISOString();
+  const ok = { trigger: "schedule", started_at: time(200), finished_at: time(198), summary: { extracted: 2 } };
+  const recovered = { ...ok, started_at: time(75), summary: { error: "Stopped before it finished (most likely the 300 s function time limit)." } };
+  const queue = { ...ok, trigger: "schedule_queue", started_at: time(10) };
+  from.mockReset().mockReturnValueOnce(reply({ value: "https://example.com/hook" }))
+    .mockReturnValueOnce(reply([recovered, ok])).mockReturnValueOnce(reply([queue, recovered, ok])).mockReturnValueOnce(reply([]));
+  const result = await fetchScheduleHealth();
+  expect(result.last).toBe(ok.started_at);
+  expect(result.attention).toBe(true);
+  expect(result.recent.map(r => r.status)).toEqual(["ok", "interrupted", "ok"]);
+  expect(result.problems.join(" ")).toContain("interrupted");
+});

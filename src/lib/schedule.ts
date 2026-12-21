@@ -36,3 +36,46 @@ export function analysisLane(start: number, position: number) {
   const turn = Math.floor(start / (SCHEDULE_EVERY_H * H)) + position;
   return (["maritime", "priority", "oldest", "priority"] as const)[turn % 4]!;
 }
+
+/** Catch-up calls drain the oldest eligible reports. Full scans still rotate priority and maritime coverage. */
+export function scheduledLane(start: number, position: number, queueOnly: boolean) {
+  return queueOnly || position % 2 === 1 ? "oldest" : analysisLane(start, position / 2);
+}
+
+/** Spread catch-up work across the remaining UTC hours. Keep one slot per remaining
+ * source scan so a backlog cannot consume the entire day before fresh reports arrive. */
+export function queueAllowance(now: Date, remaining: number) {
+  const hours = 24 - now.getUTCHours();
+  const scans = Math.floor((hours - 1) / SCHEDULE_EVERY_H);
+  return Math.max(0, Math.min(remaining - scans, Math.ceil(remaining / hours)));
+}
+
+type RunSummary = {
+  error?: string; interrupted?: boolean; triageError?: string; extracted?: number;
+  extractionErrors?: string[]; sources?: { status?: string; source?: string }[];
+};
+type RunRow = { started_at: string; finished_at: string | null; trigger: string; summary: unknown };
+
+export function runStatus(row: RunRow, now = Date.now()) {
+  const sm = (row.summary ?? {}) as RunSummary;
+  if (row.trigger === "schedule_skipped") return "refused";
+  if (row.trigger.endsWith("_failed")) return "failed";
+  if (!row.finished_at) return now - Date.parse(row.started_at) >= 20 * 60_000 ? "interrupted" : "running";
+  // Older recovered runs have only the message. A recovery timestamp is not success.
+  if (sm.interrupted || sm.error?.startsWith("Stopped before it finished")) return "interrupted";
+  if (sm.error) return "failed";
+  if (sm.triageError || sm.extractionErrors?.length || sm.sources?.some(s => s.status === "error")) return "partial";
+  return "ok";
+}
+
+export function describeRun(row: RunRow) {
+  const status = runStatus(row);
+  const sm = (row.summary ?? {}) as RunSummary;
+  const sources = (sm.sources ?? []).filter(s => s.status === "error").map(s => s.source);
+  const detail = [
+    sm.error, sm.triageError ? "Triage interrupted" : "",
+    sources.length ? "Source errors: " + sources.join(", ") : "",
+    row.finished_at && !sm.error ? (sm.extracted ?? 0) + " analysed · " + (sm.extractionErrors?.length ?? 0) + " analysis errors" : "",
+  ].filter(Boolean).join(" · ");
+  return { at: row.started_at, status, queue: row.trigger.startsWith("schedule_queue"), error: detail };
+}

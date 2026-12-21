@@ -3,12 +3,12 @@ import { sourceHealth } from "./retiredFeeds";
 import { readerRows, cappedRows, type ExtractionRow } from "./data";
 import { supabase } from "@/integrations/supabase/client";
 import { DEFAULT_FEED_SETTINGS, type FeedSettings } from "./feed";
-import { SCHEDULE_EVERY_H, nextScheduleSlot } from "@/lib/schedule";
+import { SCHEDULE_EVERY_H, nextScheduleSlot, describeRun, runStatus } from "@/lib/schedule";
 
 export type FeedSource = { id: string; name: string; kind: string; url: string; fallback_url: string | null; content_policy: string; schedule_hours: number; enabled: boolean; is_seed: boolean; last_fetch_at: string | null; last_status: string; last_error: string | null; last_item_count: number; item_count: number; created_at: string; monitoring_started_at: string; category?: string };
 export type FeedItem = {
   /** English display text for an item in another language, and the publisher's own title when it is shown. */
-  title_en?: string | null; summary_en?: string | null; title_original?: string; screenedForReader?: boolean;
+  title_en?: string | null; summary_en?: string | null; title_original?: string; screenedForReader?: boolean; vesselSubject?: boolean;
   date_flag?: string | null; id: string; source_id: string; url: string; title: string; summary: string; published_at: string | null; fetched_at: string; status: string;
   keyword_score: number | null; relevance: number | null; relevance_reason: string | null; ai_summary: string | null; triage_model: string | null; triaged_at: string | null;
   duplicate_of: string | null; also_reported_by: string[]; report_id: string | null; extraction_model: string | null; prompt_version: string | null;
@@ -132,46 +132,49 @@ export async function fetchScheduleHealth() {
   if (destination.error) throw new Error(destination.error.message);
   const configured = typeof destination.data?.value === "string" && /^https?:\/\//.test(destination.data.value);
   const [r, h, fs] = await Promise.all([
-    supabase.from("feed_runs").select("started_at,finished_at").eq("trigger", "schedule").not("finished_at", "is", null).order("started_at", { ascending: false }).limit(1),
-    supabase.from("feed_runs").select("started_at,finished_at,trigger,summary").in("trigger", ["schedule", "schedule_skipped", "schedule_failed"]).order("started_at", { ascending: false }).limit(5),
+    supabase.from("feed_runs").select("started_at,finished_at,trigger,summary").eq("trigger", "schedule").not("finished_at", "is", null).order("started_at", { ascending: false }).limit(10),
+    supabase.from("feed_runs").select("started_at,finished_at,trigger,summary").in("trigger", ["schedule", "schedule_skipped", "schedule_failed", "schedule_queue", "schedule_queue_failed"]).order("started_at", { ascending: false }).limit(32),
     supabase.from("feed_sources").select("name,url,enabled,last_status,last_error").eq("enabled", true).in("last_status", ["error", "blocked", "retrying"]),
   ]);
-  const last = r.data?.[0]?.started_at ?? null;
+  const error = r.error ?? h.error ?? fs.error;
+  if (error) throw new Error(error.message);
+  const last = r.data?.find(row => runStatus(row) === "ok")?.started_at ?? null;
   const next = nextScheduleSlot();
 
   // Until the schedule has been called once it is waiting for its first run, not delayed.
   const awaitingFirstRun = configured && !last && !(h.data?.length);
   const stale = configured && !awaitingFirstRun && (!last || Date.now() - Date.parse(last) > (2 * SCHEDULE_EVERY_H + 1) * 3600e3);
-  const recent = (h.data ?? []).map((x) => {
-    const sm = (x.summary ?? {}) as { error?: string; extracted?: number; extractionErrors?: string[]; triageError?: string; sources?: { status?: string; source?: string }[] };
-    const status = x.trigger === "schedule_skipped" ? "refused" : x.trigger === "schedule_failed" ? "failed" : x.finished_at ? "ok" : "running";
-    const errs = (sm.sources ?? []).filter((s) => s.status === "error").map((s) => s.source).join(", ");
-    const detail = [sm.error, sm.triageError ? "Triage interrupted" : "", errs ? `Source errors: ${errs}` : "",
-      x.trigger === "schedule" && x.finished_at ? `${sm.extracted ?? 0} analysed · ${sm.extractionErrors?.length ?? 0} analysis errors` : ""].filter(Boolean).join(" · ");
-    return { at: x.started_at, status, error: detail };
-  });
+  // Inspect the full window before limiting display to five calls.
+  const history = (h.data ?? []).map(describeRun);
+  const recent = history.slice(0, 5);
   // Full-run slots in the last three periods with no call at all received.
   const missed: string[] = [];
   for (let k = 1; k <= 3; k++) {
     const slot = new Date(next.getTime() - k * SCHEDULE_EVERY_H * 3600e3);
     if (slot.getTime() > Date.now() - 10 * 60e3) continue;
-    const hit = recent.some((r) => Math.abs(Date.parse(r.at) - slot.getTime()) < 10 * 60e3);
+    const hit = history.some((r) => !r.queue && r.status !== "refused" && Math.abs(Date.parse(r.at) - slot.getTime()) < 10 * 60e3);
     if (!hit && (h.data?.length ?? 0) > 0) missed.push(slot.toISOString());
   }
-  // Auto-resolve: a missed or failed slot is resolved once a later scheduled run succeeded.
-  const lastOk = recent.find((r) => r.status === "ok")?.at;
-  const resolved = (iso: string) => !!lastOk && Date.parse(lastOk) > Date.parse(iso);
+  // An analysis-only call cannot repair a missed source scan.
+  const lastOk = history.find(r => !r.queue && r.status === "ok")?.at;
+  const lastQueueOk = history.find(r => r.queue && r.status === "ok")?.at;
+  const resolved = (iso: string, queue = false) => {
+    const ok = queue ? lastQueueOk : lastOk;
+    return !!ok && Date.parse(ok) > Date.parse(iso);
+  };
   const openMissed = configured ? missed.filter((m) => !resolved(m)) : [];
-  const failed = configured ? recent.filter((r) => r.status === "failed" && Date.now() - Date.parse(r.at) < 24 * 3600e3 && !resolved(r.at)) : [];
+  const failed = configured ? history.filter(r =>
+    ["failed", "partial", "interrupted"].includes(r.status) &&
+    Date.now() - Date.parse(r.at) < 24 * 3600e3 && !resolved(r.at, r.queue)) : [];
   const problems = [
     ...openMissed.map((m) => `Missed scheduled run at ${new Date(m).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} — no call received`),
-    ...failed.map((f) => `Scheduled run at ${new Date(f.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} failed: ${f.error || "unknown error"}`),
+    ...failed.map((f) => `Scheduled run at ${new Date(f.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} ${f.status}${f.error ? " · " + f.error : ""}`),
   ];
-  // Pill state: amber only when the latest scheduled run failed or the most recent slot had no call.
+  // Keep the warning through an unrelated successful queue call.
   const lastSlot = new Date(next.getTime() - SCHEDULE_EVERY_H * 3600e3);
   const lastHourMissed = openMissed.some((m) => Date.parse(m) === lastSlot.getTime());
-  const latestFailed = configured && recent[0]?.status === "failed";
-  const attention = latestFailed || lastHourMissed;
+  const latestFailed = configured && ["failed", "interrupted"].includes(recent[0]?.status ?? "");
+  const attention = failed.length > 0 || openMissed.length > 0;
   // Degraded: enabled sources whose most recent fetch failed. Publishers that block automated requests and feeds
   // the publisher retired are listed separately: they are not a fault in the pipeline.
   const rows = (fs.data ?? []) as { name: string; url: string; enabled: boolean; last_status: string; last_error: string | null }[];

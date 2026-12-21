@@ -252,7 +252,7 @@ export type ReplayState = ReturnType<typeof gnssState> & {
 function replayRaw(kind: ScenarioKind, t: number) {
   const def = SCENARIOS[kind];
   const tt = Math.max(0, Math.min(def.duration, Number.isFinite(t) ? t : 0));
-  const onset = def.duration * scenarioExperience(kind).timing[0];
+  const onset = Math.round(def.duration * scenarioExperience(kind).timing[0]);
   const p = smooth((tt - onset) / (def.duration - onset));
   // Explicit mechanisms replace the former shared "turn 700 m into the same ship" animation.
   const drift = kind === "steering_tampering" ? 410 * p * p
@@ -265,7 +265,7 @@ function replayRaw(kind: ScenarioKind, t: number) {
   const slowing = ["propulsion_tampering", "gnss_jamming", "ais_disruption", "sensor_disruption", "communication_denial"].includes(kind);
   const loss = kind === "propulsion_tampering" ? 0.9 : 0.55;
   const lostDistance = slowing ? 6 * loss * elapsed * elapsed / (2 * span) : 0;
-  return { t: tt, p, drift, own: { x: 6 * tt - lostDistance, y: -drift }, other: { x: 6 * def.duration + 5 * (def.duration - tt), y: -GNSS_SCENARIO.offset } };
+  return { t: tt, started: tt >= onset, p, drift, own: { x: 6 * tt - lostDistance, y: -drift }, other: { x: 6 * def.duration + 5 * (def.duration - tt), y: -GNSS_SCENARIO.offset } };
 }
 
 /** Shared replay contract: each family has different effects and readouts, with GNSS motion unchanged. */
@@ -274,7 +274,7 @@ function directState(kind: ScenarioKind, t: number): ReplayState {
   if (kind === "gnss_spoofing") {
     const s = gnssState(Number.isFinite(t) ? t : 0);
     return { ...s, progress: smooth((s.t - def.onset) / (def.duration - def.onset)), worstCase: s.t >= def.duration,
-      showOwnGhost: s.drift > 25, showTargetGhost: false, targetShown: s.other, status: s.impact ? "Collision" : s.drift > 25 ? "Position integrity lost" : "Normal transit", incident: s.impact ? "collision" : undefined, incidentProgress: s.impact ? 1 : 0, branch: "direct",
+      showOwnGhost: s.drift > 25, showTargetGhost: false, targetShown: s.other, status: s.impact ? "Collision" : s.drift > 25 ? "Position integrity lost" : s.t >= def.onset ? "Spoofed signal takes over" : "Normal transit", incident: s.impact ? "collision" : undefined, incidentProgress: s.impact ? 1 : 0, branch: "direct",
       readouts: [{ label: "Off planned track", value: `${Math.round(s.drift)} m`, warn: s.drift > 100 }, { label: "Heading error", value: `${s.headingError.toFixed(1)}°`, warn: s.headingError > 3 }, { label: "Passing distance on screen", value: `${s.cpaShown} m`, hint: "From the spoofed own position and the other ship's AIS report." }, { label: "Real passing distance", value: `${Math.round(s.cpaTrue)} m`, warn: s.cpaTrue < 300, hint: "Straight-line extrapolation of both real tracks." }] };
   }
   const a = replayRaw(kind, t), b = replayRaw(kind, Math.min(def.duration, a.t + 1));
@@ -283,7 +283,7 @@ function directState(kind: ScenarioKind, t: number): ReplayState {
   const vx = (b.other.x - b.own.x) - rx, vy = (b.other.y - b.own.y) - ry;
   const vv = vx * vx + vy * vy, tc = vv > 0 ? Math.max(0, -(rx * vx + ry * vy) / vv) : 0;
   const cpa = Math.hypot(rx + vx * tc, ry + vy * tc);
-  const degraded = a.p > 0, worstCase = a.t >= def.duration;
+  const degraded = a.started, worstCase = a.t >= def.duration;
   const level = Math.round(a.p * 100);
   const status = !degraded ? "Normal operation" : def.effect?.status ?? (def.mode === "confidentiality" ? "Data disclosure" : def.mode === "link" ? "Link unavailable" : def.mode === "blind" ? "Observations unavailable" : def.mode === "stop" ? "Service degraded" : def.mode === "model" ? "Untrusted model output" : "Integrity lost");
   const first: ScenarioReadout = def.effect ? { label: def.effect.label, value: degraded ? def.effect.affected : def.effect.normal, warn: degraded }

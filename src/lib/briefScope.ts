@@ -1,4 +1,5 @@
 import type { FeedCard } from "./useFeed";
+import { newsKind } from "./newsKind";
 import { readerStory } from "./shipThreat";
 import { isUnverifiedClaim } from "./feedViews";
 
@@ -7,6 +8,12 @@ export const inWindow=(date:string, win:{from:number;to:number})=>{
   return ms>=win.from && ms<win.to;
 };
 export const briefingItem=(c:FeedCard)=>readerStory(c)&&!isUnverifiedClaim(c);
+/** Keep the report archive intact. Overview highlights only analysed maritime security news. */
+export function relevantReportIds(cards: FeedCard[]) {
+  return new Set(cards.flatMap(c => c.item.report_id && briefingItem(c) && newsKind(c.ext?.validated) !== "general"
+    ? [c.item.report_id] : []));
+}
+
 export const briefingWindow=(cards:FeedCard[],win:{from:number;to:number})=>cards.filter(c=>inWindow(c.date,win)&&briefingItem(c));
 
 export function changes(previous:FeedCard,current:FeedCard){

@@ -5,6 +5,7 @@ import type { ExtractionRow, Report } from "./data";
 import type { FeedItem, FeedSource } from "./feedData";
 import type { MemberIndex } from "./accessMode";
 import { gpsUrl, lwipTitle, paperKey } from "./paperExamples";
+import { hasVesselSubject } from "./topicFilter";
 import { readerStory } from "./shipThreat";
 
 // Fixed read models, never a forwarding proxy for PostgREST parameters.
@@ -76,7 +77,8 @@ async function listStories(reportId?:string){
     const ext=row.report_id?latest.get(row.report_id):undefined;
     if(!ext)continue;
     const title=row.title_en || row.title;
-    if(!paperKey({url:row.url,title}) && !readerStory({item:{title,summary:row.summary_en||row.summary,status:row.status,triage_criterion:row.triage_criterion} as FeedItem,ext}))continue;
+    const screenedForReader = readerStory({item:{title,summary:row.summary_en||row.summary,status:row.status,triage_criterion:row.triage_criterion} as FeedItem,ext});
+    if(!paperKey({url:row.url,title}) && !screenedForReader)continue;
     const source=row.feed_sources;
     if(!source || source.kind==="manual" || row.reports?.is_synthetic!==false) continue;
     sources.set(row.source_id,{id:row.source_id,name:source.name,kind:source.kind,category:source.category,monitoring_started_at:source.monitoring_started_at,
@@ -84,7 +86,7 @@ async function listStories(reportId?:string){
     entries.push({
       ...pick(row,["id","source_id","report_id","url","published_at","fetched_at","integrated_at","triage_criterion","relevance","status"]),
       image_url:row.image_url?.startsWith("https://")?row.image_url:null,title,
-      screenedForReader:true,summary:"",ai_summary:row.ai_summary?.slice(0,reportId?1800:240)??null,
+      screenedForReader,vesselSubject:hasVesselSubject(`${title}\n${row.summary_en || row.summary || ""}`),summary:"",ai_summary:row.ai_summary?.slice(0,reportId?1800:240)??null,
       is_read:false,starred:false,also_reported_by:[],matched_terms:[],
       keyword_score:null,relevance_reason:null,triage_model:null,triaged_at:null,duplicate_of:null,
       extraction_model:null,prompt_version:null,processing_started_at:null,processed_at:null,processing_ms:null,

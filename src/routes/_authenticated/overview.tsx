@@ -23,7 +23,7 @@ import { useNovelty } from "@/lib/useNovelty";
 import { FeedDigest } from "@/components/FeedDigest";
 import { itemSummary } from "@/lib/plain";
 import { useT } from "@/lib/i18n";
-import { briefingItem,briefingWindow } from "@/lib/briefScope";
+import { briefingItem,briefingWindow,relevantReportIds } from "@/lib/briefScope";
 import {weekWindow} from "@/lib/weekly";
 import { threatensShip } from "@/lib/shipThreat";
 import { isNewItem } from "@/lib/feed";
@@ -114,14 +114,18 @@ function Dashboard() {
     const ranked = [...hit.entries()].sort((a, b) => b[1].direct * 2 + b[1].downstream - (a[1].direct * 2 + a[1].downstream)).slice(0, 8);
     return { analysed: latest.length, ttps, cves, pending, ranked, latest: latestByReport(ex.data ?? []) };
   }, [ex.data, rv.data, reports.data]);
+  const feed = useFeed();
   const visibleReports = reports.data ?? [];
+  const relevant = useMemo(() => {
+    const ids = relevantReportIds(feed.cards);
+    return (reports.data ?? []).filter(r => ids.has(r.id));
+  }, [feed.cards, reports.data]);
   const name = (id: string) => comps.data?.find((c) => c.id === id)?.name ?? id;
   const navigate = useNavigate();
   const dark = useIsDark();
   const reduced = useReducedMotion();
   const [mounted, setMounted] = useState(false); const [webgl, setWebgl] = useState(false);
   useEffect(() => { setMounted(true); try { const c = document.createElement("canvas"); setWebgl(!!(c.getContext("webgl2") || c.getContext("webgl"))); } catch { setWebgl(false); } }, []);
-  const feed = useFeed();
   const { isOwner } = useRole();
   const queue = useQuery({ enabled: isOwner, queryKey: ["queue_health"], queryFn: fetchQueueHealth, refetchInterval: 5 * 60_000 });
   const sched = useQuery({ enabled: isOwner, queryKey: ["schedule_health"], queryFn: fetchScheduleHealth, refetchInterval: 5 * 60_000 });
@@ -209,12 +213,12 @@ function Dashboard() {
       <div className="grid gap-6 lg:grid-cols-5">
         <div className="lg:col-span-3"><PriorityWidget /></div>
         <Section title="Latest relevant reports" className="lg:col-span-2" action={<Link to="/reports" className="flex items-center gap-1 text-xs font-normal text-primary hover:underline">All reports <ArrowRight className="h-3 w-3" /></Link>}>
-          {loading ? <div className="space-y-2 p-4">{[0, 1, 2].map((i) => <Skeleton key={i} className="h-10" />)}</div> :
-            visibleReports.length === 0 ? (
-              <EmptyState icon={<FileText className="h-5 w-5" />} title="No reports yet"><Button asChild size="sm" className="mt-2"><Link to="/reports/new">Add your first report</Link></Button></EmptyState>
+          {feed.error || reports.error ? <p role="alert" className="p-4 text-destructive">{(feed.error || reports.error)?.message}</p> : loading || feed.loading ? <div className="space-y-2 p-4">{[0, 1, 2].map((i) => <Skeleton key={i} className="h-10" />)}</div> :
+            relevant.length === 0 ? (
+              <EmptyState icon={<FileText className="h-5 w-5" />} title="No relevant reports yet" />
             ) : (
               <ul className="divide-y">
-                {[...visibleReports].sort((a, b) => (b.published_date ?? b.created_at).localeCompare(a.published_date ?? a.created_at)).slice(0, 5).map((r) => {
+                {[...relevant].sort((a, b) => (b.published_date ?? b.created_at).localeCompare(a.published_date ?? a.created_at)).slice(0, 5).map((r) => {
                   const e = stats.latest.get(r.id);
                   return (
                     <li key={r.id}>

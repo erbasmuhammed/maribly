@@ -88,11 +88,20 @@ export function topicFilter(text: string, group: TopicGroup, technology = false)
   };
 }
 
+/** Geographic context alone is insufficient to attribute an observed event to a ship.
+ * Evaluate publisher text before the member view removes the summary. */
+export function hasVesselSubject(text: string): boolean {
+  return /\b(?:ships?|shipboard|vessels?|mariners?|seafarers?|sailors?|tankers?|freighters?|ferr(?:y|ies)|containerships?|bulk carriers?|warships?|submarines?|frigates?|tugboats?|fishing boats?|patrol boats?|sailing yachts?|shipborne|ecdis|gmdss|voyage data recorders?|bridge systems?|automatic identification system)\b/i.test(text)
+    || /\b(?:AIS|NMEA)\b/.test(text);
+}
+
 /** Require a maritime security verdict and evidence in the original headline or summary for the News reader. */
 export function isMaritimeCyberNews(item: { title: string; summary?: string | null; triage_criterion?: string | null; screenedForReader?: boolean }) {
   if (item.triage_criterion !== "maritime" && item.triage_criterion !== "shore") return false;
   // Only the server projection sets this after screening the full publisher summary.
   if(item.screenedForReader === true) return true;
-  const { maritime, cyber } = topicTerms(`${item.title}\n${item.summary ?? ""}`);
+  const text = `${item.title}\n${item.summary ?? ""}`;
+  if (item.triage_criterion === "maritime" && /\b(?:aircraft|airlines?|aviation|airports?|flights?|pilots?|airplanes?)\b/i.test(text) && !hasVesselSubject(text)) return false;
+  const { maritime, cyber } = topicTerms(text);
   return maritime.length > 0 && cyber.length > 0;
 }

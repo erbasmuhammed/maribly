@@ -40,3 +40,72 @@ it("a second worker cannot extract an item that has already left the queue",asyn
   expect(claim).toHaveBeenCalledOnce();
   expect((await import("./extract.server")).extractReport).not.toHaveBeenCalled();
 });
+
+type Row = Record<string, unknown>;
+// Apply filters before writes, including the claim timestamp and status guards.
+function itemDatabase(failure: "link" | "done" | "no-row" | "usage" | "none") {
+  const item: Row = { id: "item", status: "relevant", title: "Test", attempts: 0, report_id: null };
+  const reports: Row[] = [];
+  const usage: Row = {};
+  const pause: Row = {};
+  const db = {
+    from(table: string) {
+      let row: Row | undefined = table === "feed_items" ? item : undefined;
+      let patch: Row | undefined;
+      const query = {
+        select: () => query,
+        eq: (k: string, v: unknown) => { if (row && row[k] !== v) row = undefined; return query; },
+        insert: (value: Row) => { row = { ...value, id: "report" }; reports.push(row); return query; },
+        update: (value: Row) => { patch = value; return query; },
+        upsert: async (value: Row) => {
+          if (table === "feed_ai_usage" && failure === "usage") return { error: { message: "offline" } };
+          Object.assign(table === "feed_ai_usage" ? usage : pause, value);
+          return { error: null };
+        },
+        single: async () => ({ data: row ? { ...row } : null, error: null }),
+        maybeSingle: async () => {
+          if (failure === "link" && patch?.["report_id"] && !patch["status"] || failure === "done" && patch?.["status"] === "done")
+            return { data: null, error: { message: "write failed" } };
+          if (failure === "no-row" && patch?.["status"] === "done") return { data: null, error: null };
+          if (patch && row) Object.assign(row, patch);
+          return { data: row ?? null, error: null };
+        },
+      };
+      return query;
+    },
+  } as unknown as FakeDb;
+  return { db, item, reports, usage, pause };
+}
+
+it("does not call the model or use a slot if the report link fails", async () => {
+  const { db, item, usage } = itemDatabase("link");
+  const extract = vi.mocked((await import("./extract.server")).extractReport).mockClear();
+  expect(await processItem(db, "item")).toMatchObject({ ok: false, error: "write failed" });
+  expect(extract).not.toHaveBeenCalled();
+  expect(item).toMatchObject({ status: "failed", report_id: "report" });
+  expect(usage).toEqual({});
+});
+
+it.each(["no-row", "done"] as const)("handles a failed completion (%s) and retries without another extraction", async (failure) => {
+  const { db, item, reports, usage } = itemDatabase(failure);
+  const extract = vi.mocked((await import("./extract.server")).extractReport).mockReset();
+  extract.mockResolvedValue({ model: "model", promptTag: "template" } as never);
+  expect(await processItem(db, "item", "schedule")).toMatchObject({ ok: false });
+  expect(item).toMatchObject({ status: "failed", report_id: "report", integrated_at: null });
+  expect(usage).toEqual({});
+  const retry = itemDatabase("none");
+  Object.assign(retry.item, item, { status: "relevant" });
+  expect(await processItem(retry.db, "item", "schedule")).toEqual({ ok: true });
+  expect(retry.item).toMatchObject({ status: "done", report_id: "report", prompt_version: "template" });
+  expect(retry.usage["extractions"]).toBe(1);
+  expect(reports.length + retry.reports.length).toBe(1);
+  expect(extract).toHaveBeenCalledOnce();
+});
+
+it("stops further work on a failed usage write without discarding the integrated result", async () => {
+  const { db, item, pause } = itemDatabase("usage");
+  vi.mocked((await import("./extract.server")).extractReport).mockResolvedValue({ model: "model", promptTag: "template" } as never);
+  expect(await processItem(db, "item")).toMatchObject({ ok: false, transient: true });
+  expect(item["status"]).toBe("done");
+  expect(pause["key"]).toBe("feed_pause");
+});

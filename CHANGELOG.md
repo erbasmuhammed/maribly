@@ -1,8 +1,19 @@
 # Changelog
 
+## 1.1.1 (21 December 2026)
+
+- Process the oldest eligible reports between source scans and reserve capacity for upcoming scans within the daily cap.
+- Verify report links and completion writes. Retry integration of a saved extraction without repeating the model call when recovery metadata is available.
+- Distinguish partial, interrupted and failed runs from successful scans and queue calls.
+- Require ship context for vessel incidents, filter general guidance and fleet studies, and limit the overview to relevant security reports.
+- Align replay status with the exact start of the selected stage across all 39 scenarios.
+- Show vulnerability and threat actor counts after loading completes.
+
+The offline comparison and dataset 1.2.0 are unchanged. The [release notes](RELEASE.md) identify the source of the original measurements.
+
 ## 1.1.0
 
-The [research edition](RELEASE.md) includes the offline demo, four matching modes, a revised scenario viewer and the worldwide AIS map. The notes below trace changes during development.
+The [research edition](https://github.com/erbasmuhammed/maribly/blob/f48564b60f91342d605a80fca601ea66cba144ed/RELEASE.md) includes the offline demo, four matching modes, a revised scenario viewer and the worldwide AIS map. The notes below trace changes during development.
 ### Added and changed since the 21 October release candidate (still 1.1.0)
 - **From news to the ship.** Every analysed item says what it means for a ship: the ship systems involved, an urgency (*look now*, *keep an eye on*, background) from fixed rules, the hypothetical what-if of its scenario and what to check. *This week at sea* ranks the week's items by those rules, at most two per ship system. A simple reading level hides analyst detail.
 - **Incidents and shore incidents.** Triage prompt `triage-v5` adds criterion *shore*: a named cyber incident at a maritime organisation on shore (shipping company, port, terminal, shipyard, classification society, maritime software provider). *Incidents* lists attacks that actually happened, one entry per event. A one-off owner action re-checks recently rejected items with the new rule.

@@ -51,3 +51,14 @@ it("does nothing before the migration is applied", async () => {
   const r = await translateShown(database([], { message: 'column feed_items.lang does not exist' }) as any);
   expect(r.note).toMatch(/migration 20261123000000_english_titles/);
 });
+
+it("defers translation near the hard stop and caps model time at the remaining budget", async () => {
+  const rows = [{ id: "a", status: "done", title: "Cibersegurança no transporte marítimo: o ataque à MSC em abril de 2020", summary: "Este artigo analisa o ataque de malware.", lang: null }];
+  completion.mockClear();
+  const result = await translateShown(database(rows) as never, 20, Date.now() + 1000);
+  expect(result.note).toMatch(/deferred/);
+  expect(completion).not.toHaveBeenCalled();
+  completion.mockResolvedValueOnce('{"items":[]}');
+  await translateShown(database(rows) as never, 20, Date.now() + 25_000);
+  expect(completion.mock.calls[0]![0].timeoutMs).toBeLessThanOrEqual(25_000);
+});

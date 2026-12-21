@@ -1,4 +1,5 @@
-import { analysisLane } from "./schedule";
+import type { TablesUpdate } from "@/integrations/supabase/types";
+import { queueAllowance, scheduledLane } from "./schedule";
 import { chainOutcome, isTransientAiFailure } from "./reportText";
 import { serverDb } from "./db.server";
 import { fetchPublicSource, providerUrl } from "./source-http.server";
@@ -481,9 +482,11 @@ export async function settings(sb: Sb): Promise<FeedSettings> {
 }
 export async function bumpUsage(sb: Sb, patch: { triage_calls?: number; triaged_items?: number; extractions?: number }) {
   const day = today();
-  const { data } = await sb.from("feed_ai_usage").select("*").eq("day", day).maybeSingle();
+  const { data, error } = await sb.from("feed_ai_usage").select("*").eq("day", day).maybeSingle();
+  if (error) throw new Error("Cannot verify daily usage.");
   const cur = data ?? { day, triage_calls: 0, triaged_items: 0, extractions: 0 };
-  await sb.from("feed_ai_usage").upsert({ day, triage_calls: cur.triage_calls + (patch.triage_calls ?? 0), triaged_items: cur.triaged_items + (patch.triaged_items ?? 0), extractions: cur.extractions + (patch.extractions ?? 0) });
+  const saved = await sb.from("feed_ai_usage").upsert({ day, triage_calls: cur.triage_calls + (patch.triage_calls ?? 0), triaged_items: cur.triaged_items + (patch.triaged_items ?? 0), extractions: cur.extractions + (patch.extractions ?? 0) });
+  if (saved.error) throw new Error("Cannot save daily usage.");
 }
 async function pause(sb: Sb, reason: string) { await sb.from("app_meta").upsert({ key: "feed_pause", value: { reason, at: new Date().toISOString() } as never }); }
 export async function pausedReason(sb: Sb) {
@@ -560,10 +563,14 @@ export function triagePromptTag() {
 /** Updates one feed item; a column added by a later migration is dropped (and retried) when the database lacks it. */
 async function updateItem(sb: Sb, id: string, patch: Record<string, unknown>, optional: string[] = []) {
   const r = await sb.from("feed_items").update(patch as never).eq("id", id);
-  if (r.error && isMissingColumnError(r.error) && optional.some((k) => k in patch)) {
+  if (!r.error) return;
+  if (isMissingColumnError(r.error) && optional.some((k) => k in patch)) {
     const rest = Object.fromEntries(Object.entries(patch).filter(([k]) => !optional.includes(k)));
-    await sb.from("feed_items").update(rest as never).eq("id", id);
+    const fallback = await sb.from("feed_items").update(rest as never).eq("id", id);
+    if (fallback.error) throw new Error(fallback.error.message);
+    return;
   }
+  throw new Error(r.error.message);
 }
 export function shortHash(s: string) {
   // FNV-1a 64-bit (sync, runtime-independent) rendered as 12 hex chars.
@@ -636,7 +643,7 @@ async function aiTriage(items: { id: string; title: string; text: string; tech: 
  * summary) for display; the stored original is kept. Language is detected without AI, so only those items cost a
  * model call: one small batch per run. Needs migration 20261123000000_english_titles; before it is applied this
  * step reports that and does nothing. */
-export async function translateShown(sb: Sb, max = 20): Promise<{ checked: number; translated: number; note?: string }> {
+export async function translateShown(sb: Sb, max = 20, deadline = Infinity): Promise<{ checked: number; translated: number; note?: string }> {
   const { detectLanguage } = await import("./language");
   const { data, error } = await sb.from("feed_items").select("id,title,summary,ai_summary").in("status", ["relevant", "extracting", "done"]).is("lang", null).order("fetched_at", { ascending: false }).limit(200);
   if (error) return { checked: 0, translated: 0, note: /lang|column/i.test(error.message) ? "English titles need migration 20261123000000_english_titles." : error.message };
@@ -653,13 +660,16 @@ export async function translateShown(sb: Sb, max = 20): Promise<{ checked: numbe
   const prompt = `Translate each item's title, and its summary when one is given, into plain English for a maritime cyber-security news reader. Keep names of organisations, vessels, products, CVE and technique identifiers and acronyms as written. Do not add or drop information and do not comment. Return summary_en as an empty string when no summary is given.\n\n${JSON.stringify(todo.map((r) => ({ id: r.id, title: r.title.slice(0, 400), ...(r.ai_summary ? {} : { summary: (r.summary ?? "").slice(0, 900) }) })))}`;
   let text = "";
   for (const model of triageModels()) {
-    try { text = await jsonCompletion({ model, prompt, name: "translation", schema }); break; }
+    const remaining = deadline - Date.now();
+    if (remaining < 15_000) return { checked: rows.length, translated: 0, note: "Translation deferred to the next run." };
+    try { text = await jsonCompletion({ model, prompt, name: "translation", schema, timeoutMs: Math.min(60_000, remaining) }); break; }
     catch (e) { if (!(e instanceof LlmError) || (!shouldTryNextModel(e.status) && e.status !== 0)) return { checked: rows.length, translated: 0, note: `Translation skipped: ${(e as Error).message}` }; }
   }
   if (!text) return { checked: rows.length, translated: 0, note: "Translation skipped: no model answered." };
   const out = (JSON.parse(text) as { items: { id: string; title_en: string; summary_en: string }[] }).items;
   let translated = 0;
   for (const r of todo) {
+    if (Date.now() >= deadline) break;
     const t = out.find((x) => x.id === r.id);
     if (!t?.title_en?.trim()) continue; // asked again next run
     await sb.from("feed_items").update({ lang: r.lang, title_en: t.title_en.trim().slice(0, 500), summary_en: t.summary_en?.trim() ? t.summary_en.trim().slice(0, 1200) : null }).eq("id", r.id);
@@ -693,7 +703,7 @@ async function termMatchers(sb: Sb) {
   return { profiles, terms, technology };
 }
 
-export async function prefilterQueue(sb: Sb, maxItems = 5000) {
+export async function prefilterQueue(sb: Sb, maxItems = 5000, until = Infinity) {
   const { profiles, terms, technology } = await termMatchers(sb);
   const { data: srcs } = await sb.from("feed_sources").select("id,category,kind,url");
   const groups = new Map((srcs ?? []).map((x) => [x.id, topicGroup(x)] as const));
@@ -703,6 +713,7 @@ export async function prefilterQueue(sb: Sb, maxItems = 5000) {
     const { data: q } = await sb.from("feed_items").select("id,source_id,url,title,summary,content").eq("status", "queued").is("keyword_score", null).order("published_at", { ascending: false, nullsFirst: false }).order("id").range(0, pageSize - 1);
     if (!q?.length) break;
     for (const it of q) {
+      if (Date.now() >= until) return { rejected, kept };
       const text = `${it.title}\n${it.summary || (it.content ?? "").slice(0, 1500)}`;
       const kw = maritimeKeywordScore(text);
       const tech = matchTech(text, profiles).map((m) => m.term);
@@ -755,7 +766,7 @@ export async function refilterNewsItems(sb: Sb, max = 4000) {
 }
 
 export async function triage(sb: Sb, cfg: FeedSettings, maxItems = 200, until = Infinity, hardEnd = Infinity) {
-  const pre = await prefilterQueue(sb, maxItems * 4);
+  const pre = await prefilterQueue(sb, maxItems * 4, until);
   // AI queue: newest first, then by pre-filter score.
   const { data: q } = await sb.from("feed_items").select("id,title,summary,content,keyword_score,matched_terms,error").eq("status", "queued").not("keyword_score", "is", null).order("published_at", { ascending: false, nullsFirst: false }).order("keyword_score", { ascending: false }).limit(maxItems);
   let passed = 0, ai = 0, passedTech = 0;
@@ -764,6 +775,7 @@ export async function triage(sb: Sb, cfg: FeedSettings, maxItems = 200, until = 
   const { data: comps } = await sb.from("components").select("id,name,short_name,tech_profile");
   const profiles = (comps ?? []).map((c) => ({ id: c.id, tech_profile: c.tech_profile as TechProfile }));
   for (const it of q ?? []) {
+    if (Date.now() >= until) break;
     const text = `${it.title}\n${it.content || it.summary}`;
     const tech = matchTech(text, profiles).map((m) => m.term);
     if (tech.length) await sb.from("feed_items").update({ matched_terms: [...new Set([...(it.matched_terms ?? []), ...tech])].slice(0, 12) }).eq("id", it.id);
@@ -774,7 +786,7 @@ export async function triage(sb: Sb, cfg: FeedSettings, maxItems = 200, until = 
   }
   for (let i = 0; i < forAi.length; i += 10) {
     // Out of time: the rest stays queued for the next run (a batch can take up to a minute per model).
-    if (Date.now() > until) break;
+    if (Date.now() >= until) break;
     const batch = forAi.slice(i, i + 10);
     await sb.from("feed_items").update({ status: "triaging", processing_started_at: new Date().toISOString() }).in("id", batch.map((b) => b.id));
     let out: Awaited<ReturnType<typeof aiTriage>>;
@@ -885,38 +897,60 @@ export async function retriageOld(sb: Sb, max = 30) {
 /** `deadline`: a scheduled run's hard limit. The model call must end ANALYSIS_TAIL_MS before it, CVE lookups
  * 10 s before it, so saving the result still fits inside the serverless function. */
 export async function processItem(sb: Sb, id: string, trigger = "manual", deadline?: number) {
-  const { extractReport, extractionPromptTag } = await import("./extract.server");
+  const { extractReport } = await import("./extract.server");
   const { data: it } = await sb.from("feed_items").select("*, feed_sources(name)").eq("id", id).single();
   if (!it) throw new Error("Item not found");
   const started = Date.now();
-  const claim=await sb.from("feed_items").update({ status: "extracting", processing_started_at: new Date().toISOString(), attempts: it.attempts + 1, error: null })
+  const claimTime = new Date(started).toISOString();
+  const claim=await sb.from("feed_items").update({ status: "extracting", processing_started_at: claimTime, attempts: it.attempts + 1, error: null })
     .eq("id",id).eq("status",trigger==="manual" && it.status==="queued" ? "queued" : "relevant").select("id").maybeSingle();
   if (claim.error || !claim.data) return { ok:false, error:"Report is no longer available for processing." };
+  // A stale worker must never overwrite a later claim or another worker's completed result.
+  const saveClaim = async (patch: TablesUpdate<"feed_items">) => {
+    const saved = await sb.from("feed_items").update(patch).eq("id", id).eq("status", "extracting")
+      .eq("processing_started_at", claimTime).select("id").maybeSingle();
+    if (saved.error || !saved.data) throw new Error(saved.error?.message ?? "Analysis claim no longer active.");
+  };
+  let reportId = it.report_id;
+  // A stored extraction awaiting integration needs only a metadata retry, never another model call.
+  let output = reportId && it.processed_at && !it.integrated_at && it.extraction_model && it.prompt_version
+    ? { processed_at: it.processed_at, extraction_model: it.extraction_model, prompt_version: it.prompt_version } : null;
   try {
-    let reportId = it.report_id;
     if (!reportId) {
       const { data: rep, error } = await sb.from("reports").insert({ title: it.title, source: (it.feed_sources as { name: string } | null)?.name ?? "Feed", url: it.url, published_date: it.published_at?.slice(0, 10) ?? null, content: it.content || it.summary }).select("id").single();
-      if (error) throw new Error(error.message);
+      if (error || !rep) throw new Error(error?.message ?? "Report could not be saved.");
       reportId = rep.id;
-      await sb.from("feed_items").update({ report_id: reportId }).eq("id", id);
+      await saveClaim({ report_id: reportId });
     }
-    const { model, promptTag } = await extractReport(reportId, deadline ? { deadline: deadline - ANALYSIS_TAIL_MS, finishBy: deadline - 10_000 } : {});
-    await bumpUsage(sb, { extractions: 1 });
-    await sb.from("feed_items").update({ status: "done", processed_at: new Date().toISOString(), integrated_at: new Date().toISOString(), processing_ms: Date.now() - started, extraction_model: model, prompt_version: promptTag, integrated_trigger: trigger }).eq("id", id);
-    return { ok: true };
+    if (!output) {
+      const { model, promptTag } = await extractReport(reportId, deadline ? { deadline: deadline - ANALYSIS_TAIL_MS, finishBy: deadline - 10_000 } : {});
+      output = { processed_at: new Date().toISOString(), extraction_model: model, prompt_version: promptTag };
+    }
+    await saveClaim({ ...output, status: "done", integrated_at: new Date().toISOString(), processing_ms: Date.now() - started, integrated_trigger: trigger });
   } catch (e) {
-    const msg = (e as Error).message.slice(0, 500);
+    const msg = (e instanceof Error ? e.message : String(e)).slice(0, 500);
     // A chain failure says itself whether it needs a person (every model refused for billing or access).
     const flagged = (e as { aiPause?: boolean }).aiPause;
     if (flagged ?? (/AI error 40[23]/.test(msg) && !/Tried:/.test(msg))) await pause(sb, msg);
-    if ((e as { transient?: boolean }).transient) {
-      // All models were rate-limited or overloaded: the item goes back to the queue and the attempt is not counted.
-      await sb.from("feed_items").update({ status: "relevant", attempts: it.attempts, error: msg, processing_ms: Date.now() - started }).eq("id", id);
-      return { ok: false, error: msg, transient: true };
+    const transient = !!(e as { transient?: boolean }).transient;
+    try {
+      // Keep the new report link even if its first write failed. A partial write is never success.
+      await saveClaim({ report_id: reportId, ...(output ? { ...output, integrated_at: null } : {}),
+        ...(transient ? { status: "relevant", attempts: it.attempts } : { status: "failed" }),
+        error: msg, processing_ms: Date.now() - started });
+    } catch (writeError) {
+      return { ok: false, error: msg + " (recovery: " + (writeError as Error).message + ")", transient: true };
     }
-    await sb.from("feed_items").update({ status: "failed", error: msg, processing_ms: Date.now() - started }).eq("id", id);
-    return { ok: false, error: msg };
+    return { ok: false, error: msg, transient };
   }
+  // The result is durable. A usage error must stop new work without re-queuing the saved analysis.
+  try { await bumpUsage(sb, { extractions: 1 }); }
+  catch (e) {
+    const error = (e as Error).message;
+    await pause(sb, error);
+    return { ok: false, error, transient: true };
+  }
+  return { ok: true };
 }
 
 export async function extractionsLeftToday(sb: Sb) {
@@ -939,7 +973,7 @@ const STALE_MS = 20 * 60e3;
 export async function recoverInterrupted(sb: Sb, now = Date.now()) {
   const stale = new Date(now - STALE_MS).toISOString();
   const { data: runs } = await sb.from("feed_runs").select("id").is("finished_at", null).lt("started_at", stale);
-  for (const r of runs ?? []) await sb.from("feed_runs").update({ finished_at: new Date(now).toISOString(), summary: { error: "Stopped before it finished (most likely the 300 s function time limit). Items it left half-processed were put back in the queue." } as never }).eq("id", r.id);
+  for (const r of runs ?? []) await sb.from("feed_runs").update({ finished_at: new Date(now).toISOString(), summary: { interrupted: true, error: "Stopped before it finished. Incomplete work is eligible for recovery." } as never }).eq("id", r.id);
   const recent = new Date(now - 10 * 60e3).toISOString();
   const { data: tri } = await sb.from("feed_items").select("id,processing_started_at").eq("status", "triaging");
   const triIds = (tri ?? []).filter((r) => !r.processing_started_at || r.processing_started_at < recent).map((r) => r.id);
@@ -972,7 +1006,7 @@ export async function runIngestion(opts: { trigger: string; force: boolean; maxE
   const { data: run } = await sb.from("feed_runs").insert({ trigger: opts.trigger }).select("id").single();
   if (!run) throw new Error("Unable to record the ingestion run.");
   const queueOnly = opts.trigger === "schedule_queue";
-  const summary: { sources: SourceResult[]; triage?: Awaited<ReturnType<typeof triage>>; triageError?: string; translation?: { checked: number; translated: number; note?: string }; extracted: number; extractionErrors: string[]; paused?: string | null } = { sources: [], extracted: 0, extractionErrors: [] };
+  const summary: { error?: string; sources: SourceResult[]; triage?: Awaited<ReturnType<typeof triage>>; triageError?: string; translation?: { checked: number; translated: number; note?: string }; extracted: number; extractionErrors: string[]; paused?: string | null } = { sources: [], extracted: 0, extractionErrors: [] };
   try {
     const cfg = await settings(sb);
     if (!queueOnly) {
@@ -1015,10 +1049,11 @@ export async function runIngestion(opts: { trigger: string; force: boolean; maxE
       const { data: stuck } = await sb.from("feed_items").select("id,error").eq("status", "failed").not("triaged_at", "is", null).lt("attempts", 6).gte("relevance", cfg.threshold).limit(200);
       const transientIds = (stuck ?? []).filter((r) => isTransientAiFailure(r.error)).map((r) => r.id);
       if (transientIds.length) await sb.from("feed_items").update({ status: "relevant" }).in("id", transientIds);
-      let left = Math.min(opts.maxExtractions, await extractionsLeftToday(sb));
+      const remaining = await extractionsLeftToday(sb);
+      let left = Math.min(opts.maxExtractions, queueOnly ? queueAllowance(new Date(t0), remaining) : remaining);
       let position = 0;
       while (left-- > 0 && inBudget() && !(await pausedReason(sb))) {
-        const lane = queueOnly && position === 0 ? "oldest" : analysisLane(t0, position);
+        const lane = scheduledLane(t0, position, queueOnly);
         position++;
         const pick = async (maritime: boolean) => {
           // A transient failure must not monopolise the next scheduled run.
@@ -1041,12 +1076,23 @@ export async function runIngestion(opts: { trigger: string; force: boolean; maxE
       }
       // Optional display translation uses spare time after analysis.
       if (!queueOnly && (!opts.budgetMs || inBudget()) && !summary.extractionErrors.length && !(await pausedReason(sb))) {
-        try { summary.translation = await translateShown(sb); } catch (e) { summary.translation = { checked: 0, translated: 0, note: (e as Error).message }; }
+        try { summary.translation = await translateShown(sb, 20, deadline - 10_000); } catch (e) { summary.translation = { checked: 0, translated: 0, note: (e as Error).message }; }
       }
     }
     return summary;
+  } catch (e) {
+    summary.error = (e instanceof Error ? e.message : String(e)).slice(0, 500);
+    throw e;
   } finally {
-    if (run) await sb.from("feed_runs").update({ finished_at: new Date().toISOString(), summary: summary as never }).eq("id", run.id);
+    await finishRun(sb, run.id, summary);
+  }
+}
+
+async function finishRun(sb: Sb, id: string, summary: unknown) {
+  const saved = await sb.from("feed_runs").update({ finished_at: new Date().toISOString(), summary: summary as never })
+    .eq("id", id).select("id").maybeSingle();
+  if (saved.error || !saved.data) {
+    throw new Error("Unable to record the ingestion result.");
   }
 }
 

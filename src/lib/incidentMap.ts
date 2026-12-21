@@ -35,10 +35,16 @@ const NON_EVENT = /\b(?:webinars?|conferences?|summit|podcast|expo|exhibition|aw
 const PRODUCT = /\b(?:strengthen(?:s|ed|ing)?|enhanc(?:es|ed|ing)|improv(?:es|ed|ing)|boost(?:s|ed)?|bolster(?:s|ed)?|fusion|solutions?|partner(?:s|ed|ship)?|selects?|selected|introduc(?:es|ed)|releases?|announc(?:es|ed)|contracts?|agreements?|MoU|funding|raises?|acquir(?:es|ed)|acquisition|certif\w*|approval in principle|integrat(?:es|ed|ion))\b/i;
 const HAPPENED = /\b(?:attack\w*|hack\w*|breach\w*|ransomware|jamm\w*|spoof\w*|outages?|disrupt\w*|incidents?|compromis\w*|leak\w*|stolen|steal\w*|interference|intrusions?|extort\w*|malware|phishing|lost|loses?)\b/i;
 
+// Advice, fleet-wide studies and commentary can cite real threats without describing
+// a distinct incident. Keep reports where the headline also states a specific impact.
+const CONTEXT = /\b(?:advis(?:es?|ed|ing)\s+(?:shipping|ships?|vessels?|mariners?|crews?|operators?)|urg(?:e|es|ed)\b.{0,65}\bto (?:prepare|review|plan|guard|check|protect)|(?:issues?|publishes?|updates?) (?:new )?(?:guidance|recommendations)|(?:study|survey|analysis)\b.{0,80}\b(?:hot ?spots?|trends?|patterns?|risk areas?)|(?:jamming|spoofing|interference)\b.{0,60}\bdemands? (?:a|an|more|better)|(?:insurers?|shipowners?) brace for)\b/i;
+const SPECIFIC_IMPACT = /\b(?:after|following|amid) (?:an? |the )?(?:[\w-]+ ){0,3}(?:attack|breach|outage|grounding|collision|incident)\b|\b(?:hit|hits|lost|loses|suffered|suffers|halted|forced|disrupted|disabled|grounded|collided|hacked|breached|stole|confirms?)\b/i;
+
 /** Whether a headline is about a product, an event, a publication or a business deal rather than an incident. */
 export function isNonEventHeadline(title: string): boolean {
   const infrastructurePlan = /\b(?:plans?|proposes?|approves?|funds?|to build|to install)\b/i.test(title)
     && /\b(?:stations?|backups?|eLoran|infrastructure|resilience|upgrades?)\b/i.test(title);
+  if (CONTEXT.test(title) && !SPECIFIC_IMPACT.test(title)) return true;
   return isSectorTrend(title) || infrastructurePlan || NON_EVENT.test(title) || (PRODUCT.test(title) && !HAPPENED.test(title));
 }
 

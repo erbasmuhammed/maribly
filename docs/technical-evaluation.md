@@ -1,6 +1,6 @@
 # Technical evaluation
 
-For the manuscript measurements, see [Maribly 1.1.0](../RELEASE.md) and [the archived observations](evaluation-data/bench-replay-94ab715.json). The historical runs below document earlier development builds.
+For the manuscript measurements, see [Maribly 1.1.0](https://github.com/erbasmuhammed/maribly/blob/f48564b60f91342d605a80fca601ea66cba144ed/RELEASE.md) and [the archived observations](evaluation-data/bench-replay-94ab715.json). The historical runs below document earlier development builds.
 
 This page covers reproducibility, installation, automated testing, execution performance and deterministic output consistency. Every number below was measured on 2026-10-20 with the commands given. The raw outputs are in [`docs/evaluation-data/`](evaluation-data/).
 

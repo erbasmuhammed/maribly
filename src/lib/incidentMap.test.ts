@@ -41,3 +41,22 @@ describe("what goes on the incident map", () => {
     expect(isMapIncident("Spoofing hits receivers", "ships near the port reported it", "technology", words)).toBe(true);
   });
 });
+
+it.each([
+  "UK Govt Advises Shipping on GNSS-denied Ops",
+  "Britain urges ships to prepare for life without reliable GPS",
+  "367,000-Ship Study, 22 GPS Spoofing Hot Spots",
+  "GPS Jamming in Contested Waters Demands an All-Source Operational Maritime Picture",
+  "Insurers brace for mega-claims as jamming and spoofing incidents ramp up",
+])("keeps context in the archive and out of discrete incident counts: %s", title => {
+  expect(isNonEventHeadline(title)).toBe(true);
+});
+
+it.each([
+  "Seven Shadow Fleet Tankers Spoof AIS to Hide Novorossiysk Voyages",
+  "Fugro Arms Survey Fleet Against GPS Jamming After $28M Earnings Hit",
+  "Coast guard advises vessels after a ransomware attack at a terminal",
+  "Study of GPS spoofing hot spots confirms tanker grounded near port",
+])("preserves reported events alongside guidance or analysis: %s", title => {
+  expect(isNonEventHeadline(title)).toBe(false);
+});

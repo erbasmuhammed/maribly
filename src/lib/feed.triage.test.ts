@@ -184,3 +184,11 @@ it("reads the whole entries of a feed that was cut at the size limit", async () 
   expect(feedCutShort(cut)).toBe(true);
   expect(parseFeed(cut, "summary").map((r) => r.title)).toEqual(["Bulletin 1", "Bulletin 2"]);
 });
+
+it("leaves items untouched when screening would take the reserved analysis time", async () => {
+  const items = [{ id: "x", title: "Maritime GPS jamming", status: "queued", keyword_score: null }];
+  completion.mockClear();
+  await triage(database(items, []) as never, { threshold: 0.5 } as never, 10, Date.now() - 1);
+  expect(items[0]).toMatchObject({ status: "queued", keyword_score: null });
+  expect(completion).not.toHaveBeenCalled();
+});

@@ -4,7 +4,7 @@ const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
 
 // Scheduled ingestion. Requires the server-only secret token in the Authorization header,
-// does a full run every 3 hours (other hourly calls return at once),
+// does a full run every 3 hours (intervening calls process the backlog),
 // refuses to run more than once per 30 minutes, and stays bounded by the daily AI cap.
 export const Route = createFileRoute("/api/public/hooks/feed-ingest")({
   server: {
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/api/public/hooks/feed-ingest")({
             if (!waiting.data?.length || await pausedReason(sb) || await extractionsLeftToday(sb) < 1)
               return json({ skipped: "No work available within the current analysis budget." });
             return json(await runIngestion({ trigger: "schedule_queue", force: false, maxSources: 0,
-              maxTriageItems: 0, maxExtractions: 4, budgetMs: 155_000 }));
+              maxTriageItems: 0, maxExtractions: 8, budgetMs: 155_000 }));
           }
           // One shared run for every user: fetch due sources, AI-check new items, then analyse the most relevant
           // ones until the daily cap or a time budget well inside the 300 s function limit.

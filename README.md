@@ -1,8 +1,8 @@
 # Maribly — Maritime CTI mapper
 
-**Software 1.1.0** · [Dataset 1.2.0](https://doi.org/10.5281/zenodo.25367749) · [Installation](#installation) · [User guide](docs/user-guide.md) · [Reproduce the results](docs/reproducibility.md)
+**Software 1.1.1** · [Dataset 1.2.0](https://doi.org/10.5281/zenodo.25367749) · [Installation](#installation) · [User guide](docs/user-guide.md) · [Reproduce the results](docs/reproducibility.md)
 
-This edition accompanies *Maribly: Mapping maritime cyber threat intelligence to component-based threat models of autonomous ships*. The application and comparison code come from development build `94ab715`. The [release notes](RELEASE.md) identify the exact source, the dataset and the tests.
+This edition accompanies *Maribly: Mapping maritime cyber threat intelligence to component-based threat models of autonomous ships*. This release incorporates the application fixes from development build `f17e0c1`. The paper reports timings measured on Maribly 1.1.0, build `94ab715`. The offline comparison code and reference results are unchanged. The [release notes](RELEASE.md) identify the exact source, the dataset and the tests.
 
 Maribly is a news reader for maritime and autonomous-ship cyber threat intelligence. Open any item to see
 what happened, which parts of a 34-component reference ship it relates to (highlighted in 3D), why, which
@@ -30,7 +30,7 @@ who are not threat modellers. The interface is available in English, Turkish and
 - **Follow the reported attack path.** View the validated techniques in MITRE phase order and replay them on the ship. Quotes support the reported steps; dashed dependency context shows parts that could be reached next.
 - **Explore a hypothetical outcome.** Eligible items offer a separate training scenario with a family selector when several attacks match, a 3D replay, clickable timeline, play/pause, restart, a time slider, readouts, assumptions and countermeasures.
 - **Compare with the threat model.** Review new attack paths, priorities and technique coverage. The imported baseline describes expected threats; only qualified direct findings contribute to gaps.
-- **See what happened at sea.** *Incidents* lists attacks that actually happened, one entry per event, including incidents at maritime organisations on shore (*Shore & company*). *This week at sea* ranks the week's items by fixed rules (look now, keep an eye on), at most two per ship system. The *incident map* places items in the sea area or port their text names, on a map with optional AIS traffic and a separate layer of 20 well-documented past incidents (2017–2025) with their public sources.
+- **See what happened at sea.** *Incidents* groups reports of observed events affecting vessels or maritime organisations on shore (*Shore & company*). Ship incidents require a vessel or shipboard system in the source text. The filters exclude general guidance and fleet studies unless the headline also indicates a specific impact. *This week at sea* ranks the week's items by fixed rules (look now, keep an eye on), at most two per ship system. The *incident map* places items in the sea area or port their text names, on a map with optional AIS traffic and a separate layer of 20 well-documented past incidents (2017–2025) with their public sources.
 
 ### A news item
 
@@ -250,7 +250,7 @@ This measures reproducibility, not AI accuracy. See:
 | `KB_PINNED` | `true` = sync the pinned MITRE releases (hash-checked) instead of the latest upstream data; use for research runs |
 | `KB_AUTO_SYNC` | `false` = scheduled runs never change the knowledge base |
 
-Every analysed item stores the model, the prompt version with the SHA-256 of the rendered prompt (`extract-v5#sha256:…`), the knowledge-base versions and the app version + commit (`v1.1.0+<commit>`). Re-analysis adds a new extraction version and keeps the earlier ones.
+Every analysed item stores the model, the prompt version with the SHA-256 of the rendered prompt (`extract-v5#sha256:…`), the knowledge-base versions and the app version + commit (`v1.1.1+<commit>`). Re-analysis adds a new extraction version and keeps the earlier ones.
 
 ## Data sources and licences
 
@@ -325,7 +325,7 @@ The optional Vercel configuration checks the commit subject for that marker.
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) for Maribly 1.1.0. If you reuse the examples or measurements, also cite the dataset.
+Use [CITATION.cff](CITATION.cff) for Maribly 1.1.1. If you reuse the examples or measurements, also cite the dataset.
 
 Erbas, M., Tsiopoulos, L., & Vaarandi, R. (2026). *Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components* (Version 1.2.0) [Dataset]. Zenodo. [10.5281/zenodo.25367749](https://doi.org/10.5281/zenodo.25367749).
 

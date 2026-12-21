@@ -62,7 +62,7 @@ function VulnPage() {
         <label className="inline-flex items-center gap-2"><input type="checkbox" checked={kevOnly} onChange={(e) => setKevOnly(e.target.checked)} />{t("Known exploited only")}</label>
         <label className="inline-flex items-center gap-2"><input type="checkbox" checked={mapped} onChange={(e)=>setMapped(e.target.checked)}/>{t("Mapped systems only")}</label>
         {vessel.data?.equipment.length?<label className="inline-flex items-center gap-2"><input type="checkbox" checked={installed} onChange={()=>setInstalled(!installed)}/>{t("Article mentions my equipment")}</label>:<Link to="/vessel" className="text-primary">{t("My ship")} ↗</Link>}
-        <span className="text-muted-foreground">{t("{n} CVEs", { n: shown.length })}{epss.isError ? ` · ${t("EPSS unavailable right now")}` : ""}</span>
+        {!loading && !feedError && <span className="text-muted-foreground">{t("{n} CVEs", { n: shown.length })}{epss.isError ? ` · ${t("EPSS unavailable right now")}` : ""}</span>}
         {(q||mapped||kevOnly||installed)&&<ResetFilters onReset={()=>{setQ("");setMapped(false);setKevOnly(false);setInstalled(false);}}/>}
       </div>
       {feedError ? <p role="alert" className="p-3 text-destructive">{feedError.message}</p> : loading ? <Skeleton className="h-80 rounded-xl" /> : !shown.length ? <div className="card-surface"><EmptyState title={t("No vulnerabilities")}>{t("No analysed article names a confirmed CVE that matches.")}</EmptyState></div> : (

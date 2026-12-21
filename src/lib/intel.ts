@@ -8,7 +8,7 @@ import type { FeedCard } from "./useFeed";
 import { isPaperSource, isUnverifiedClaim } from "./feedViews";
 import { groupStories } from "./stories";
 import { storyDoc } from "./storyCards";
-import { topicTerms } from "./topicFilter";
+import { hasVesselSubject, topicTerms } from "./topicFilter";
 import { isNonEventHeadline } from "./incidentMap";
 
 const DAY = 86400e3;
@@ -88,8 +88,11 @@ export type Incident = { key: string; lead: FeedCard; items: FeedCard[]; sources
  * different outlets naming the same organisation within 4 days). The grouping is shown, not hidden. */
 export function reportedIncident(c: FeedCard): boolean {
   if (kindOf(c) !== "observed_attack" || isPaperSource(c.source) || isUnverifiedClaim(c) || isNonEventHeadline(c.item.title)) return false;
-  const terms = topicTerms(`${c.item.title}\n${c.item.summary ?? ""}`);
-  return terms.maritime.length > 0 && terms.cyber.length > 0 && c.item.triage_criterion !== "technology";
+  if (c.item.triage_criterion === "technology") return false;
+  const text = `${c.item.title}\n${c.item.summary ?? ""}`;
+  const terms = topicTerms(text);
+  if (!c.item.screenedForReader && (!terms.maritime.length || !terms.cyber.length)) return false;
+  return c.item.triage_criterion === "shore" || (c.item.vesselSubject ?? hasVesselSubject(text));
 }
 
 export function incidents(cards: FeedCard[]): Incident[] {

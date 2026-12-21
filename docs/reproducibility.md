@@ -1,6 +1,6 @@
 # Reproducibility
 
-This guide covers Maribly **1.1.0**, build `94ab715`, and the [version 1.2.0 dataset](https://doi.org/10.5281/zenodo.25367749). See [release provenance](../RELEASE.md) for the archived benchmark and software version.
+This guide covers Maribly **1.1.1** and the [version 1.2.0 dataset](https://doi.org/10.5281/zenodo.25367749). The offline comparison code is unchanged from Maribly 1.1.0, build `94ab715`, which produced the archived benchmark. See [release provenance](../RELEASE.md).
 
 Maribly has two kinds of stages:
 

@@ -218,3 +218,15 @@ describe("coverage of attack news", () => {
     expect(pickScenarios({ evidence: [id], mentioned: [], text }).map((p) => p.kind)).toContain(kind);
   });
 });
+
+it.each(SCENARIO_KINDS)("%s changes status at the exact second selected by Next stage", (kind) => {
+  const marker = scenarioSteps(kind, (id) => id)[1]!.at;
+  const normal = scenarioState(kind, 0).status;
+  expect(scenarioState(kind, marker - 0.01).status).toBe(normal);
+  for (const branch of ["direct", "escalation"] as const) {
+    expect(scenarioState(kind, marker, branch).status).not.toBe(normal);
+  }
+  if (kind !== "gnss_spoofing") {
+    expect(scenarioState(kind, marker).readouts.at(-1)?.value).toBe("Required");
+  }
+});

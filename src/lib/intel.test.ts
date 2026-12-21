@@ -1,3 +1,4 @@
+import { relevantReportIds } from "./briefScope";
 import { describe, expect, it } from "vitest";
 import { compliance, entities, equipmentMatches, incidents, trends, vulnerabilities } from "./intel";
 import type { FeedCard } from "./useFeed";
@@ -24,6 +25,27 @@ describe("derived intel views", () => {
     const inc = incidents([a, b, c]);
     expect(inc).toHaveLength(1);
     expect(inc[0]!.items).toHaveLength(2);
+  });
+  it("does not turn a sea name into a ship incident and preserves mixed and shore reports", () => {
+    const incident = (title: string, summary: string, criterion = "maritime") =>
+      ({ ...a, item: { ...a.item, title, summary, triage_criterion: criterion } });
+    const air = incident("European and Med Jamming", "Commercial aircraft over the Mediterranean experienced GPS jamming.");
+    expect(incidents([air])).toHaveLength(0);
+    expect(incidents([incident("Baltic GPS jamming", "Regional interference")])).toHaveLength(0);
+    expect(incidents([incident("Baltic GPS jamming", "Aircraft and vessels reported interference.")])[0]?.shore).toBe(false);
+    expect(incidents([incident("Ransomware hits port of Tallinn", "", "shore")])[0]?.shore).toBe(true);
+    expect(incidents([{ ...air, item: { ...air.item, summary: "", screenedForReader: true, vesselSubject: false } }])).toHaveLength(0);
+    expect(incidents([{ ...air, item: { ...air.item, summary: "", screenedForReader: true, vesselSubject: true } }])).toHaveLength(1);
+  });
+  it("excludes general engineering papers, aviation and unverified claims from Overview", () => {
+    const entry = (base: FeedCard, report_id: string, title: string) =>
+      ({ ...base, item: { ...base.item, report_id, title, triage_criterion: "maritime" } });
+    const paper = card("ev", { title: "Integration of digital twin models for intelligent fault detection in EV drive systems", date: 1 });
+    expect(relevantReportIds([
+      entry(paper, "ev", paper.item.title), entry(paper, "empty", "Cybersecurity for ships"),
+      entry(a, "air", "Aircraft face GPS jamming over the Mediterranean"),
+      entry(a, "claim", "Ransomware claim (unverified) on ships"), entry(a, "good", a.item.title)
+    ])).toEqual(new Set(["good"]));
   });
   it("merges actor names case-insensitively", () => {
     expect(entities([a, b])).toEqual([expect.objectContaining({ name: "Sandworm", type: "actor" })]);

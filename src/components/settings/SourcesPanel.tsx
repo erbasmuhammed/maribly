@@ -1,3 +1,4 @@
+import { runStatus } from "@/lib/schedule";
 import { sourceHealth } from "@/lib/retiredFeeds";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
@@ -109,7 +110,7 @@ export function SourcesPanel() {
         <p className="mr-auto max-w-2xl text-sm text-muted-foreground">{sched.isLoading ? "Checking automatic ingestion…" : sched.error ? "Automatic ingestion status is unavailable right now." : sched.data?.configured ? "Automatic ingestion is connected; sources are checked every 3 hours." : "Automatic ingestion is not connected."} Fetch now checks up to 3 sources and triages up to 10 items per click, continuing with the oldest checked sources. For full analysis, expand a Feed card and choose Analyse now, or choose Analyse queue from the Feed menu. Government sources store full text; news sources store only title, link, date and summary.</p>
         <Button onClick={run} disabled={busy || !!checking}>{busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <RefreshCw className="h-4 w-4" />}Fetch now</Button>
       </div>
-      {sched.data ? <div className="flex flex-wrap gap-x-6 gap-y-1 text-xs"><span>Last scheduled run: <strong>{sched.data.last ? new Date(sched.data.last).toLocaleString() : "none yet"}</strong></span><span>Next scheduled run: <strong>{sched.data.configured ? new Date(sched.data.next).toLocaleString() : "not connected"}</strong></span></div>
+      {sched.data ? <div className="flex flex-wrap gap-x-6 gap-y-1 text-xs"><span>Last successful full run: <strong>{sched.data.last ? new Date(sched.data.last).toLocaleString() : "none yet"}</strong></span><span>Next scheduled run: <strong>{sched.data.configured ? new Date(sched.data.next).toLocaleString() : "not connected"}</strong></span></div>
         : sched.isLoading ? <div aria-busy className="flex flex-wrap gap-x-6 gap-y-1 text-xs"><span className="h-3.5 w-48 animate-pulse rounded bg-muted" /><span className="h-3.5 w-48 animate-pulse rounded bg-muted" /></div> : null}
       {queue.error && <p role="alert" className="text-sm text-destructive">{queue.error.message}</p>}
       {queue.data && <div role="status" className={cn("rounded-md border p-3 text-xs", queue.data.overdue > 0 && "border-warning/50 bg-warning/10")}>
@@ -119,7 +120,7 @@ export function SourcesPanel() {
       </div>}
       {sched.data && <div className="rounded-md border p-3 text-xs"><div className="mb-1 font-medium">Last 5 scheduler calls</div>
         {sched.data.recent.length === 0 ? <div className="text-muted-foreground">No scheduled calls recorded yet.</div> :
-        <ul className="space-y-0.5">{sched.data.recent.map((r) => <li key={r.at} className="flex gap-3"><span className="w-44 shrink-0 tabular-nums">{new Date(r.at).toLocaleString()}</span><span className={r.status === "ok" ? "text-primary" : "text-destructive"}>{r.status}</span><span className="text-muted-foreground">{r.error}</span></li>)}</ul>}
+        <ul className="space-y-0.5">{sched.data.recent.map((r) => <li key={r.at} className="flex gap-3"><span className="w-44 shrink-0 tabular-nums">{new Date(r.at).toLocaleString()}</span><span className={r.status === "ok" ? "text-primary" : "text-destructive"}>{r.queue ? "Queue" : "Scan"} · {r.status}</span><span className="text-muted-foreground">{r.error}</span></li>)}</ul>}
         {sched.data.missed.length > 0 && <div className="mt-1 text-muted-foreground">No call received for: {sched.data.missed.map((m) => new Date(m).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })).join(", ")}</div>}
       </div>}
       {sched.data?.stale && <div role="alert" className="rounded-md border border-warning/50 bg-warning/10 p-3 text-xs">No recent scheduled run has completed. Automatic ingestion may be stuck — use Fetch now meanwhile.</div>}
@@ -217,13 +218,15 @@ export function SourcesPanel() {
         <Section title="Recent runs" count={runs.data?.length ?? 0}>
           <ul className="divide-y text-xs">
             {(runs.data ?? []).map((r) => {
-              const s = (r.summary ?? {}) as { sources?: { inserted: number; status: string }[]; triage?: { passed: number; ai: number; gated: number }; extracted?: number; triageError?: string; error?: string };
+              const status = runStatus(r);
+              const s = (r.summary ?? {}) as { extractionErrors?: string[]; sources?: { inserted: number; status: string }[]; triage?: { passed: number; ai: number; gated: number }; extracted?: number; triageError?: string; error?: string };
               const unfinished = !r.finished_at && Date.now() - Date.parse(r.started_at) > 20 * 60_000;
               return (
                 <li key={r.id} className="p-3">
-                  <div className="flex gap-2"><Badge>{r.trigger.toUpperCase()}</Badge><span>{new Date(r.started_at).toLocaleString()}</span>{!r.finished_at && <Badge tone={unfinished ? "mismatch" : "info"}>{unfinished ? "unfinished (over 20 min)" : "running"}</Badge>}</div>
+                  <div className="flex gap-2"><Badge>{r.trigger.toUpperCase()}</Badge><span>{new Date(r.started_at).toLocaleString()}</span><Badge tone={status === "ok" || status === "running" ? "info" : "mismatch"}>{status}</Badge></div>
                   <div className="mt-1 text-muted-foreground">
                     {unfinished ? "Run did not record completion; totals are unavailable. The next run closes it and puts half-processed items back in the queue." : s.error && !s.sources ? null : <>{s.sources?.reduce((n, x) => n + x.inserted, 0) ?? 0} new · {s.sources?.filter((x) => x.status === "error").length ?? 0} source errors · triage {s.triage ? `${s.triage.ai} by AI, ${s.triage.gated} keyword-filtered, ${s.triage.passed} passed` : "—"} · {s.extracted ?? 0} analysed</>}
+                    {!!s.extractionErrors?.length && <div className="text-destructive">{s.extractionErrors.length} analysis errors</div>}
                     {s.triageError && <div className="text-destructive">{s.triageError}</div>}
                     {s.error && <div className="text-destructive">{s.error}</div>}
                   </div>

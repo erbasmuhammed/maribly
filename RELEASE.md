@@ -2,11 +2,11 @@
 
 | Resource | Version or identifier |
 | --- | --- |
-| [Maribly source](https://github.com/erbasmuhammed/maribly/tree/v1.1.1) | 1.1.1 |
+| [Maribly source](https://github.com/erbasmuhammed/maribly/tree/v1.1.1) | 1.1.1 · [`3e9b9a4`](https://github.com/erbasmuhammed/maribly/commit/3e9b9a438872c84f70cd9352e42b3e802c75057f) |
 | Development build for the application fixes | `f17e0c1a005d1614633891cc4700d9420f69ff83` |
 | [Software used for the archived measurements](https://github.com/erbasmuhammed/maribly/tree/f48564b60f91342d605a80fca601ea66cba144ed) | 1.1.0 |
 | Development build used for the measurements | `94ab7157cc982a88108681bd70aa4335f6e175f4` |
-| [Reproducibility dataset](https://doi.org/10.5281/zenodo.25367749) | 1.2.0 · 10.5281/zenodo.25367749 |
+| [Reproducibility dataset](https://doi.org/10.5281/zenodo.25544108) | 1.3.0 · 10.5281/zenodo.25544108 |
 | [Reference architecture and original risk data](https://doi.org/10.5281/zenodo.23159723) | PASTA package 1.0.3 |
 | [Software licence](LICENSE.txt) | AGPL-3.0-or-later |
 | [Data credits and third-party terms](NOTICE.md) | Terms vary by component |
@@ -28,4 +28,8 @@ The [reference output](repro/expected/replay-output-v3.json) covers 12 reports a
 
 For a separate offline check, extract `Maribly-Replay-1.2.0.zip` from the linked dataset. Run `python3 verify.py` in the extracted directory with Node.js 24 available. The archive contains the comparison code and minimal type declarations for that task. The [installation guide](README.md#installation) covers the demo and full application.
 
-Cite the software and the dataset separately. The dataset DOI identifies the examples and measurements.
+## Live monitoring
+
+Dataset 1.3.0 adds `Maribly-Live-Monitoring-2026-12-22.zip` alongside the unchanged offline replay archive. It covers 22 November to 21 December 2026 (UTC). See the [reproducibility guide](docs/reproducibility.md) for the observation time and database requirements. The archive includes the counting rules.
+
+Cite the software and the dataset separately. The dataset DOI identifies the examples, measurements and monitoring results.

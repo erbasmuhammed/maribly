@@ -1,6 +1,11 @@
 # Reproducibility
 
-This guide covers Maribly **1.1.1** and the [version 1.2.0 dataset](https://doi.org/10.5281/zenodo.25367749). The offline comparison code is unchanged from Maribly 1.1.0, build `94ab715`, which produced the archived benchmark. See [release provenance](../RELEASE.md).
+This guide covers Maribly **1.1.1** and the [version 1.3.0 dataset](https://doi.org/10.5281/zenodo.25544108). The offline comparison code is unchanged from Maribly 1.1.0, build `94ab715`, which produced the archived benchmark. See [release provenance](../RELEASE.md).
+
+Zenodo published dataset 1.3.0 on 22 December 2026. Choose the archive for the analysis you want to check.
+
+- **Offline comparison.** Extract `Maribly-Replay-1.2.0.zip` and run `python3 verify.py` in the extracted directory with Node.js 24 available. The archive is unchanged. The instructions below also cover replay from the source repository.
+- **Live monitoring.** Open `Maribly-Live-Monitoring-2026-12-22.zip` for counts by processing status, shipboard component and architectural layer from 22 November to 21 December 2026 (UTC). The counts reflect the database on 22 December 2026 at 07:29:56 UTC. The archive includes the counting rules and two PostgreSQL queries. The queries require a Maribly database. Their results depend on the database contents.
 
 Maribly has two kinds of stages:
 
@@ -16,7 +21,7 @@ Maribly has two kinds of stages:
 
 The reproducibility package in [`repro/`](../repro) freezes stored model outputs together with every other input. The offline replay recomputes the deterministic stages with the same functions the web app uses.
 
-The current dataset is **1.2.0**, the redistributable version. It withholds EMB3D threat names (see [EMB3D names](#emb3d-names-dataset-120)) and is otherwise 1.1.1 unchanged. Its reference result is `repro/expected/replay-output-v3.json`, produced with the Phase 2 validation rules ([scientific-validation.md](scientific-validation.md)).
+The offline replay dataset remains at **1.2.0**. It withholds EMB3D threat names (see [EMB3D names](#emb3d-names-dataset-120)) and otherwise retains the data from version 1.1.1. Its reference result is `repro/expected/replay-output-v3.json`, produced with the Phase 2 validation rules ([scientific-validation.md](scientific-validation.md)).
 
 Earlier reference results are kept unchanged, and every difference is explained (see [Versions of the reference result](#versions-of-the-reference-result)):
 
@@ -92,7 +97,7 @@ bun run replay
 | EMB3D | 2.0.1, 81 threats (**identifiers and name hashes only**) | `mitre/emb3d` commit `0d7c25bb…`, `assets/emb3d-stix-2.0.1.json`, SHA-256 `3fed4b36…cebc1d8` |
 | Equivalences | 1 curated pair (`repro/inputs/equivalences-curated.json`) plus 37 same-name pairs derived from the pinned KB | — |
 | Items | 12 items; stored text and LLM output from the production export of 2026-10-20T08:46:58Z; EMB3D names in the model output replaced by their SHA-256 (items 01, 03, 05) | Export file SHA-256 `e32f3e1b…f51b153` (the export itself is not redistributed). Each item records its report id, extraction id and content SHA-256, and `provenance.redaction` where a name was withheld. |
-| Expected output (current, dataset 1.2.0) | `repro/expected/replay-output-v3.json`, schema `maribly-replay-output/2` | SHA-256 `bc59986d5cb562c1fe9bc8f108cfc2cd538ebfac373f6197a2b5f13461d31bd9` |
+| Expected output (offline replay 1.2.0) | `repro/expected/replay-output-v3.json`, schema `maribly-replay-output/2` | SHA-256 `bc59986d5cb562c1fe9bc8f108cfc2cd538ebfac373f6197a2b5f13461d31bd9` |
 | Expected output (datasets 1.1.0 / 1.1.1, kept) | `repro/expected/replay-output-v2.json`, manifest `repro/history/v1.1.1/MANIFEST.json`, produced by commit `f0782bc` | SHA-256 `9f439b9bec12c2b675d3754db7c755d88ae160ea1824cd15ceb25576b3906140` |
 | Expected output (dataset 1.0.0, kept) | `repro/expected/replay-output.json`, manifest `repro/history/v1.0.0/MANIFEST.json`, produced by commit `de2cf57` | SHA-256 `0fece98b6c208d207b3a8f49af5e4753fd447ed67da0f021e8be57e6d0ac141d` |
 

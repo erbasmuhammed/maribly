@@ -31,9 +31,9 @@ keywords:
 references:
   - type: data
     title: "Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components"
-    version: "1.2.0"
+    version: "1.3.0"
     year: 2026
-    doi: 10.5281/zenodo.25367749
+    doi: 10.5281/zenodo.25544108
     authors:
       - given-names: "Muhammed"
         family-names: "Erbas"

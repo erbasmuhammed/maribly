@@ -1,6 +1,6 @@
 # Maribly — Maritime CTI mapper
 
-**Software 1.1.1** · [Dataset 1.2.0](https://doi.org/10.5281/zenodo.25367749) · [Installation](#installation) · [User guide](docs/user-guide.md) · [Reproduce the results](docs/reproducibility.md)
+**Software 1.1.1** · [Dataset 1.3.0](https://doi.org/10.5281/zenodo.25544108) · [Installation](#installation) · [User guide](docs/user-guide.md) · [Reproduce the results](docs/reproducibility.md)
 
 This edition accompanies *Maribly: Mapping maritime cyber threat intelligence to component-based threat models of autonomous ships*. This release incorporates the application fixes from development build `f17e0c1`. The paper reports timings measured on Maribly 1.1.0, build `94ab715`. The offline comparison code and reference results are unchanged. The [release notes](RELEASE.md) identify the exact source, the dataset and the tests.
 
@@ -195,7 +195,9 @@ To reproduce the manuscript examples, use Bun 1.4.2 at the repository root. Run 
 
 For a controlled comparison, keep the supplied files unchanged, copy the baseline CSV outside `repro/`, edit the copy, and run `bun scripts/replay.ts --baseline my.csv --out comparison.json`. This evaluates the modified baseline without replacing the archived output. See the [replay guide](docs/reproducibility.md) for the CSV schema.
 
-`repro/` contains a frozen illustrative dataset (version 1.2.0, redistributable). It holds:
+The [Zenodo dataset](https://doi.org/10.5281/zenodo.25544108) includes two archives. Use `Maribly-Replay-1.2.0.zip` for the offline comparison and `Maribly-Live-Monitoring-2026-12-22.zip` for the 30-day monitoring results and counting rules. Running the two PostgreSQL queries in the monitoring archive requires a Maribly database.
+
+`repro/` contains the frozen inputs for offline replay 1.2.0, including
 
 - 12 openly licensed CTI items with their stored LLM output;
 - ATT&CK v20.0 and ATLAS 2026.09, pinned by commit and hash;
@@ -327,7 +329,7 @@ The optional Vercel configuration checks the commit subject for that marker.
 
 Use [CITATION.cff](CITATION.cff) for Maribly 1.1.1. If you reuse the examples or measurements, also cite the dataset.
 
-Erbas, M., Tsiopoulos, L., & Vaarandi, R. (2026). *Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components* (Version 1.2.0) [Dataset]. Zenodo. [10.5281/zenodo.25367749](https://doi.org/10.5281/zenodo.25367749).
+Erbas, M., Tsiopoulos, L., & Vaarandi, R. (2026). *Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components* (Version 1.3.0) [Dataset]. Zenodo. [10.5281/zenodo.25544108](https://doi.org/10.5281/zenodo.25544108).
 
 ## Licence
 
